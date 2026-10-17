@@ -1,6 +1,6 @@
 import { useState } from "react";
 import heroImg from "@/assets/hero.jpg";
-import heroVideo from "@/assets/hero.mp4";
+import heroVideo from "@/assets/newhero.mp4";
 import { Phone, CheckCircle2, ChevronRight } from "lucide-react";
 import { motion } from "framer-motion";
 import { Nav } from "./Nav";
