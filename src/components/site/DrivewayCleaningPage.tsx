@@ -143,14 +143,17 @@ const drivewayProcess = [
 ];
 
 const serviceTowns = [
+  "Denver, NC",
+  "Lake Norman",
+  "Lake Hickory",
+  "Sherrills Ford",
+  "Hickory",
   "Mooresville",
-  "Troutman",
-  "Statesville",
   "Cornelius",
   "Davidson",
   "Huntersville",
-  "Lake Norman",
-  "Denver, NC",
+  "Troutman",
+  "Statesville",
 ];
 
 const desktopPositions = [
@@ -692,7 +695,7 @@ export function DrivewayCleaningPage() {
       <section className="py-12 bg-white border-b border-slate-100">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 text-center">
           <p className="text-xs font-extrabold uppercase tracking-widest text-slate-400 mb-4">
-            Serving Driveway &amp; Pavement Cleaning Clients Across Mooresville &amp; Surrounding Region
+            Serving Driveway &amp; Pavement Cleaning Clients Across Denver, Lake Norman &amp; Lake Hickory
           </p>
           <div className="flex flex-wrap justify-center gap-3">
             {serviceTowns.map((town) => (
@@ -778,7 +781,7 @@ export function DrivewayCleaningPage() {
             transition={{ duration: 0.6, delay: 0.2 }}
             className="text-sm sm:text-base text-white/90 max-w-2xl leading-relaxed font-medium drop-shadow-[0_1px_6px_rgba(0,0,0,0.9)]"
           >
-            Don't let stained pavement be the first thing you—or your guests—see. Serving residential and commercial clients throughout Mooresville, Troutman, Statesville, Cornelius, Davidson, Huntersville, and our 50-mile service radius.
+            Don't let stained pavement be the first thing you—or your guests—see. Serving residential and commercial clients throughout Denver, Lake Norman, Lake Hickory, Sherrills Ford, Hickory, Mooresville, and our 50-mile service radius.
           </motion.p>
 
           <motion.div

@@ -47,15 +47,16 @@ export interface ServiceDetailConfig {
 }
 
 const serviceAreas = [
-  { name: "Mooresville, NC", href: "/service-areas/mooresville-nc" },
+  { name: "Denver, NC", href: "/service-areas/denver-nc" },
   { name: "Lake Norman, NC", href: "/service-areas/lake-norman-nc" },
+  { name: "Lake Hickory, NC", href: "/service-areas/lake-hickory-nc" },
+  { name: "Sherrills Ford, NC", href: "/service-areas/sherrills-ford-nc" },
+  { name: "Mooresville, NC", href: "/service-areas/mooresville-nc" },
   { name: "Cornelius, NC", href: "/service-areas/cornelius-nc" },
   { name: "Davidson, NC", href: "/service-areas/davidson-nc" },
   { name: "Huntersville, NC", href: "/service-areas/huntersville-nc" },
   { name: "Troutman, NC", href: "/service-areas/troutman-nc" },
   { name: "Statesville, NC", href: "/service-areas/statesville-nc" },
-  { name: "Denver, NC", href: "/service-areas/denver-nc" },
-  { name: "Sherrills Ford, NC", href: "/service-areas/sherrills-ford-nc" },
   { name: "Mount Mourne, NC", href: "/service-areas/mount-mourne-nc" },
 ];
 
@@ -89,15 +90,17 @@ export function ServiceDetailPageTemplate({ config }: { config: ServiceDetailCon
       }
     },
     "areaServed": [
-      { "@type": "City", "name": "Mooresville, NC" },
+      { "@type": "City", "name": "Denver, NC" },
       { "@type": "Place", "name": "Lake Norman, NC" },
+      { "@type": "Place", "name": "Lake Hickory, NC" },
+      { "@type": "City", "name": "Hickory, NC" },
+      { "@type": "City", "name": "Sherrills Ford, NC" },
+      { "@type": "City", "name": "Mooresville, NC" },
       { "@type": "City", "name": "Cornelius, NC" },
       { "@type": "City", "name": "Davidson, NC" },
       { "@type": "City", "name": "Huntersville, NC" },
       { "@type": "City", "name": "Troutman, NC" },
-      { "@type": "City", "name": "Statesville, NC" },
-      { "@type": "City", "name": "Denver, NC" },
-      { "@type": "City", "name": "Sherrills Ford, NC" }
+      { "@type": "City", "name": "Statesville, NC" }
     ],
     "hasOfferCatalog": {
       "@type": "OfferCatalog",
@@ -285,10 +288,10 @@ export function ServiceDetailPageTemplate({ config }: { config: ServiceDetailCon
             <div className="lg:col-span-5 bg-slate-900/80 border border-slate-800 rounded-3xl p-7">
               <h3 className="text-lg font-bold text-white mb-4 flex items-center gap-2">
                 <MapPin className="h-5 w-5 text-sky-400" />
-                Proudly Serving Across Lake Norman
+                Proudly Serving Denver, Lake Norman &amp; Lake Hickory
               </h3>
               <p className="text-xs text-slate-400 mb-6">
-                We provide fast, reliable dispatch to all communities within a 50-mile radius of Mooresville, NC:
+                We provide fast, reliable dispatch across Denver, Lake Norman, Lake Hickory, and all communities within a 50-mile radius:
               </p>
               <div className="grid grid-cols-2 gap-2.5">
                 {serviceAreas.map((area) => (
@@ -434,7 +437,7 @@ export function ServiceDetailPageTemplate({ config }: { config: ServiceDetailCon
             100% Free, No-Obligation Quotes
           </span>
           <h2 className="text-2xl sm:text-4xl font-extrabold text-white mb-4 tracking-tight">
-            Schedule Your {config.serviceName} in Mooresville or Lake Norman Today
+            Schedule Your {config.serviceName} in Denver, Lake Norman &amp; Lake Hickory Today
           </h2>
           <p className="text-sm sm:text-base text-slate-300 mb-8 max-w-2xl mx-auto leading-relaxed">
             Call owner David Hudson directly or request your itemized digital estimate online. We respond fast and deliver guaranteed results.

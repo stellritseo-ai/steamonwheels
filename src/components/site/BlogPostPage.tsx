@@ -154,7 +154,7 @@ export function BlogPostPage({ post }: { post: BlogPost }) {
               </span>
               <h3 className="text-lg font-bold text-white mb-2">{post.author.name}</h3>
               <p className="text-xs text-slate-400 leading-relaxed font-medium">
-                David Hudson is the founder and hands-on lead technician at Steam On Wheels LLC with over 15 years of exterior pressure washing and soft washing expertise across Mooresville and Lake Norman, NC.
+                David Hudson is the founder and hands-on lead technician at Steam On Wheels LLC with over 15 years of exterior pressure washing and soft washing expertise across Denver, Lake Norman, and Lake Hickory, NC.
               </p>
             </div>
           </div>
@@ -206,7 +206,7 @@ export function BlogPostPage({ post }: { post: BlogPost }) {
             Get Your Free Exterior Cleaning Estimate Today
           </h2>
           <p className="text-xs sm:text-sm text-slate-300 mb-8 max-w-xl mx-auto leading-relaxed">
-            Speak directly with owner David Hudson at (704) 516-9509 or request your online estimate. We serve Mooresville and the entire Lake Norman region.
+            Speak directly with owner David Hudson at (704) 516-9509 or request your online estimate. We serve Denver, Lake Norman, Lake Hickory, and surrounding communities.
           </p>
           <div className="flex flex-wrap justify-center gap-4">
             <a

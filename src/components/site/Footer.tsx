@@ -52,15 +52,16 @@ const servicesLinks = [
 
 const serviceAreaLinks = [
   { label: "All Service Areas", href: "/service-areas" },
-  { label: "Mooresville, NC", href: "/service-areas/mooresville-nc" },
+  { label: "Denver, NC", href: "/service-areas/denver-nc" },
   { label: "Lake Norman, NC", href: "/service-areas/lake-norman-nc" },
+  { label: "Lake Hickory, NC", href: "/service-areas/lake-hickory-nc" },
+  { label: "Sherrills Ford, NC", href: "/service-areas/sherrills-ford-nc" },
+  { label: "Mooresville, NC", href: "/service-areas/mooresville-nc" },
   { label: "Cornelius, NC", href: "/service-areas/cornelius-nc" },
   { label: "Davidson, NC", href: "/service-areas/davidson-nc" },
   { label: "Huntersville, NC", href: "/service-areas/huntersville-nc" },
   { label: "Troutman, NC", href: "/service-areas/troutman-nc" },
   { label: "Statesville, NC", href: "/service-areas/statesville-nc" },
-  { label: "Denver, NC", href: "/service-areas/denver-nc" },
-  { label: "Sherrills Ford, NC", href: "/service-areas/sherrills-ford-nc" },
   { label: "Mount Mourne, NC", href: "/service-areas/mount-mourne-nc" },
 ];
 
@@ -88,7 +89,7 @@ export function Footer() {
             </div>
 
             <p className="mt-6 text-xs sm:text-sm text-slate-400 leading-relaxed font-semibold">
-              Premium exterior cleaning, hot-water pressure washing, and gentle soft washing across Mooresville, Lake Norman, and surrounding North Carolina communities. Licensed, insured, and owner-operated.
+              Premium exterior cleaning, hot-water pressure washing, and gentle soft washing across Denver, Lake Norman, Lake Hickory, and surrounding North Carolina communities. Licensed, insured, and owner-operated.
             </p>
 
             {/* Socials row */}

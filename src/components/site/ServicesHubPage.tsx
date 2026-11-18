@@ -165,7 +165,7 @@ export function ServicesHubPage() {
             <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight text-white leading-tight mb-6">
               Professional Pressure Washing &amp; Exterior Cleaning Services in{" "}
               <span className="text-transparent bg-clip-text bg-gradient-to-r from-sky-400 to-blue-500">
-                Mooresville &amp; Lake Norman, NC
+                Denver, Lake Norman &amp; Lake Hickory, NC
               </span>
             </h1>
 
@@ -339,7 +339,7 @@ export function ServicesHubPage() {
             Ready to Restore Your Property’s Exterior?
           </h2>
           <p className="text-sm sm:text-base text-slate-300 mb-8 max-w-2xl mx-auto">
-            Get an instant, transparent quote with zero hidden fees. We provide free property walkthroughs and fast scheduling across Mooresville, Lake Norman, and surrounding areas.
+            Get an instant, transparent quote with zero hidden fees. We provide free property walkthroughs and fast scheduling across Denver, Lake Norman, Lake Hickory, and surrounding areas.
           </p>
           <div className="flex flex-wrap justify-center gap-4">
             <a

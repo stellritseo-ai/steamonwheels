@@ -8,13 +8,13 @@ export const Route = createFileRoute("/privacy")({
       {
         name: "description",
         content:
-          "Read the official Privacy Policy for Steam On Wheels LLC in Mooresville NC. Learn how we collect, protect & respect your personal information.",
+          "Read the official Privacy Policy for Steam On Wheels LLC serving Denver, Lake Norman, Lake Hickory & North Carolina. Learn how we collect, protect & respect your personal information.",
       },
       { property: "og:title", content: "Privacy Policy | Steam On Wheels NC" },
       {
         property: "og:description",
         content:
-          "Privacy Policy and data protection terms for Steam On Wheels LLC in Mooresville & Lake Norman NC.",
+          "Privacy Policy and data protection terms for Steam On Wheels LLC across Denver, Lake Norman & Lake Hickory, NC.",
       },
       { property: "og:type", content: "website" },
       { property: "og:url", content: "https://steamonwheelsnc.com/privacy" },

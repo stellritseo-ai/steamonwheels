@@ -8,13 +8,13 @@ export const Route = createFileRoute("/terms")({
       {
         name: "description",
         content:
-          "Review the official Terms & Conditions and service agreement for Steam On Wheels LLC pressure washing & exterior cleaning in Mooresville NC.",
+          "Review the official Terms & Conditions and service agreement for Steam On Wheels LLC pressure washing & exterior cleaning in Denver, Lake Norman, Lake Hickory & North Carolina.",
       },
       { property: "og:title", content: "Terms & Conditions | Steam On Wheels NC" },
       {
         property: "og:description",
         content:
-          "Service terms, satisfaction guarantee and licensing policy for Steam On Wheels LLC in Mooresville & Lake Norman NC.",
+          "Service terms, satisfaction guarantee and licensing policy for Steam On Wheels LLC in Denver, Lake Norman & Lake Hickory, NC.",
       },
       { property: "og:type", content: "website" },
       { property: "og:url", content: "https://steamonwheelsnc.com/terms" },

@@ -139,17 +139,31 @@
   </url>
 
   <url>
-    <loc>https://steamonwheelsnc.com/service-areas/mooresville-nc</loc>
-    <lastmod>2026-10-08</lastmod>
+    <loc>https://steamonwheelsnc.com/service-areas/denver-nc</loc>
+    <lastmod>2026-11-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
   </url>
 
   <url>
     <loc>https://steamonwheelsnc.com/service-areas/lake-norman-nc</loc>
-    <lastmod>2026-10-08</lastmod>
+    <lastmod>2026-11-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
+  </url>
+
+  <url>
+    <loc>https://steamonwheelsnc.com/service-areas/lake-hickory-nc</loc>
+    <lastmod>2026-11-18</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+  </url>
+
+  <url>
+    <loc>https://steamonwheelsnc.com/service-areas/mooresville-nc</loc>
+    <lastmod>2026-11-18</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
   </url>
 
   <url>
@@ -182,13 +196,6 @@
 
   <url>
     <loc>https://steamonwheelsnc.com/service-areas/huntersville-nc</loc>
-    <lastmod>2026-10-08</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-
-  <url>
-    <loc>https://steamonwheelsnc.com/service-areas/denver-nc</loc>
     <lastmod>2026-10-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>

@@ -281,7 +281,7 @@ export function GalleryPage() {
             transition={{ duration: 0.8, delay: 0.2, ease: "easeOut" }}
             className="text-xs sm:text-sm md:text-base text-slate-300 font-medium leading-relaxed max-w-2xl text-center"
           >
-            Explore over {allMediaItems.length} authentic photos and HD video clips from real residential and commercial pressure washing, soft roof cleaning, and exterior painting projects across Mooresville NC &amp; Lake Norman.
+            Explore over {allMediaItems.length} authentic photos and HD video clips from real residential and commercial pressure washing, soft roof cleaning, and exterior painting projects across Denver, Lake Norman &amp; Lake Hickory, NC.
           </motion.p>
 
           {/* CTAs */}
@@ -353,7 +353,7 @@ export function GalleryPage() {
               Explore Our Complete Photo &amp; Video Collection
             </h2>
             <p className="text-xs sm:text-sm text-slate-500 font-medium leading-relaxed max-w-xl mx-auto mt-2">
-              Filter by category or watch live action videos of our equipment restoring homes and businesses in Mooresville &amp; Lake Norman.
+              Filter by category or watch live action videos of our equipment restoring homes and businesses in Denver, Lake Norman &amp; Lake Hickory.
             </p>
           </motion.div>
 
@@ -799,7 +799,7 @@ export function GalleryPage() {
             Ready to See Your Property Transformed Like This?
           </h2>
           <p className="text-xs sm:text-sm text-slate-300 max-w-xl mx-auto leading-relaxed">
-            Get your 100% free, no-obligation estimate from David Hudson today. Fast response across Mooresville, Cornelius, Davidson, Huntersville &amp; Lake Norman.
+            Get your 100% free, no-obligation estimate from David Hudson today. Fast response across Denver, Lake Norman, Lake Hickory, Sherrills Ford &amp; surrounding NC communities.
           </p>
 
           <div className="flex flex-wrap items-center justify-center gap-4 pt-2">

@@ -137,14 +137,17 @@ const roofProcess = [
 ];
 
 const serviceTowns = [
+  "Denver, NC",
+  "Lake Norman",
+  "Lake Hickory",
+  "Sherrills Ford",
+  "Hickory",
   "Mooresville",
-  "Troutman",
-  "Statesville",
   "Cornelius",
   "Davidson",
   "Huntersville",
-  "Lake Norman",
-  "Denver, NC",
+  "Troutman",
+  "Statesville",
 ];
 
 const desktopPositions = [
@@ -543,7 +546,7 @@ export function RoofWashingPage() {
               <span className="text-[10px] sm:text-xs font-bold uppercase tracking-wider text-slate-700">Self-Inspection Checklist</span>
             </div>
             <h2 className="text-slate-900 tracking-tight text-[30px] sm:text-[38px] md:text-[44px] leading-tight max-w-3xl mx-auto font-extrabold" style={{ fontWeight: 800 }}>
-              5 Signs Your Mooresville Roof <span className="text-[#0ea5e9]">Needs Soft Washing</span>
+              5 Signs Your Lake Norman or Lake Hickory Roof <span className="text-[#0ea5e9]">Needs Soft Washing</span>
             </h2>
           </motion.div>
 
@@ -769,7 +772,7 @@ export function RoofWashingPage() {
       <section className="py-12 bg-white border-b border-slate-100">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 text-center">
           <p className="text-xs font-extrabold uppercase tracking-widest text-slate-400 mb-4">
-            Serving Roof Soft Washing Clients Across Mooresville &amp; Surrounding Region
+            Serving Roof Soft Washing Clients Across Denver, Lake Norman &amp; Lake Hickory
           </p>
           <div className="flex flex-wrap justify-center gap-3">
             {serviceTowns.map((town) => (
@@ -855,7 +858,7 @@ export function RoofWashingPage() {
             transition={{ duration: 0.6, delay: 0.2 }}
             className="text-sm sm:text-base text-white/90 max-w-2xl leading-relaxed font-medium drop-shadow-[0_1px_6px_rgba(0,0,0,0.9)]"
           >
-            Don't let roof stains shorten the life of your biggest asset. Trust the safe, professional soft wash experts at Steam On Wheels. We serve residential and commercial properties in Mooresville, Troutman, Statesville, Cornelius, Davidson, Huntersville, and beyond.
+            Don't let roof stains shorten the life of your biggest asset. Trust the safe, professional soft wash experts at Steam On Wheels. We serve residential and commercial properties in Denver, Lake Norman, Lake Hickory, Sherrills Ford, Hickory, Mooresville, and beyond.
           </motion.p>
 
           <motion.div

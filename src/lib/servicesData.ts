@@ -11,13 +11,13 @@ export const servicesData: Record<string, ServiceDetailConfig> = {
   "pressure-washing": {
     slug: "/services/pressure-washing",
     serviceName: "Pressure Washing",
-    h1Title: "Pressure Washing in Mooresville, NC",
-    metaTitle: "Pressure Washing Mooresville NC | Steam On Wheels",
-    metaDescription: "Top-rated pressure washing services in Mooresville & Lake Norman, NC. Hot & cold power washing for residential & commercial properties. Call (704) 516-9509.",
+    h1Title: "Pressure Washing in Denver, Lake Norman & Lake Hickory, NC",
+    metaTitle: "Pressure Washing Denver, Lake Norman & Lake Hickory NC | Steam On Wheels",
+    metaDescription: "Top-rated pressure washing services in Denver, Lake Norman & Lake Hickory, NC. Hot & cold power washing for residential & commercial properties. Call (704) 516-9509.",
     heroBadge: "High-Pressure Restoration",
     tagline: "Commercial-Grade Power Washing & Degreasing",
     heroImage: svcPressureWash,
-    description: "Steam On Wheels provides professional high-pressure washing for durable residential flatwork, commercial facilities, industrial warehouses, and masonry across Mooresville and the greater Lake Norman region.",
+    description: "Steam On Wheels provides professional high-pressure washing for durable residential flatwork, commercial facilities, industrial warehouses, and masonry across Denver, Lake Norman, Lake Hickory, and surrounding NC communities.",
     secondaryParagraph: "Equipped with variable PSI commercial rigs capable of delivering hot-water washing up to 200°F and 4,000 PSI, we dissolve heavy motor oil, grease stains, industrial soot, and deep-set grime that conventional cold-water washers cannot touch.",
     serviceType: "PressureWashingService",
     keyStats: [
@@ -34,11 +34,11 @@ export const servicesData: Record<string, ServiceDetailConfig> = {
       { title: "Sidewalks & Walkways", desc: "Rotary surface cleaning that delivers streak-free, uniform brightening for homeowner and retail sidewalks." },
       { title: "Loading Docks & Industrial Floors", desc: "Heavy equipment tire mark removal, diesel exhaust cleaning, and safety-compliant surface restoration." }
     ],
-    localRelevanceTitle: "Why Mooresville Properties Require Professional Pressure Washing",
+    localRelevanceTitle: "Why Denver, Lake Norman & Lake Hickory Properties Require Professional Pressure Washing",
     localRelevanceContent: [
-      "North Carolina's Piedmont region features a unique combination of high summer humidity, dense pine pollen in the spring, and heavy iron-rich red clay. Over time, moisture promotes the rapid growth of black algae (Gloeocapsa magma), moss, and slippery lichen across exterior concrete and brick surfaces.",
-      "In Lake Norman waterfront communities, frequent morning fog and moisture accelerate organic accumulation on hardscapes. Brute force washing can etch concrete or damage mortar joints; our calibrated pressure washing utilizes specialized rotary surface cleaners to ensure an even, non-destructive, showroom-grade finish.",
-      "Whether you are maintaining an HOA property in The Point, preparing a home for sale in Cornelius, or managing a commercial storefront in Mooresville, our pressure washing protects your curb appeal and preserves your investment."
+      "North Carolina's Piedmont and Catawba Valley region features a unique combination of high summer humidity, dense pine pollen in the spring, and heavy iron-rich red clay. Over time, moisture promotes the rapid growth of black algae (Gloeocapsa magma), moss, and slippery lichen across exterior concrete and brick surfaces.",
+      "In Lake Norman and Lake Hickory waterfront communities, frequent morning fog and moisture accelerate organic accumulation on hardscapes. Brute force washing can etch concrete or damage mortar joints; our calibrated pressure washing utilizes specialized rotary surface cleaners to ensure an even, non-destructive, showroom-grade finish.",
+      "Whether you are maintaining an HOA property in Sailview or Westport in Denver, preparing a waterfront home for sale on Lake Hickory, or managing a commercial storefront along Highway 16, our pressure washing protects your curb appeal and preserves your investment."
     ],
     serviceProcess: [
       { step: "01", title: "Site Inspection & Pressure Calibration", desc: "We evaluate the substrate, measure square footage, and select optimal nozzle angles and PSI settings." },
@@ -62,9 +62,9 @@ export const servicesData: Record<string, ServiceDetailConfig> = {
   "house-washing": {
     slug: "/services/house-washing",
     serviceName: "House Washing",
-    h1Title: "House Washing in Mooresville, NC",
-    metaTitle: "House Washing Mooresville NC | Steam On Wheels",
-    metaDescription: "Gentle soft-wash house washing in Mooresville & Lake Norman NC. Safe for vinyl siding, Hardie board, brick & stucco. Eliminates mold & algae. Call (704) 516-9509.",
+    h1Title: "House Washing in Denver, Lake Norman & Lake Hickory, NC",
+    metaTitle: "House Washing Denver, Lake Norman & Lake Hickory NC | Steam On Wheels",
+    metaDescription: "Gentle soft-wash house washing in Denver, Lake Norman & Lake Hickory, NC. Safe for vinyl siding, Hardie board, brick & stucco. Eliminates mold & algae. Call (704) 516-9509.",
     heroBadge: "Low-Pressure Siding Restoration",
     tagline: "Gentle, Non-Destructive Exterior Siding Washing",
     heroImage: svcResidential,
@@ -85,11 +85,11 @@ export const servicesData: Record<string, ServiceDetailConfig> = {
       { title: "Fascia, Soffits & Gutters", desc: "Brightens gutter faces (tiger-stripe removal) and cleans vented soffits safely." },
       { title: "Window Frames & Sills", desc: "Rinses away insect nests, dirt tracks, and pollen residue without seal compromise." }
     ],
-    localRelevanceTitle: "Why Lake Norman Homes Develop Rapid Siding Algae",
+    localRelevanceTitle: "Why Lake Norman & Lake Hickory Homes Develop Rapid Siding Algae",
     localRelevanceContent: [
-      "In Mooresville, Cornelius, Denver, and across Lake Norman, shaded north-facing siding walls and heavy humidity create an ideal incubator for Gloeocapsa magma algae, mildew, and airborne spores. In addition, spring brings dense yellow pine pollen that adheres to siding surfaces.",
+      "In Denver, Sherrills Ford, Lake Hickory, and across Lake Norman, shaded north-facing siding walls and heavy lake humidity create an ideal incubator for Gloeocapsa magma algae, mildew, and airborne spores. In addition, spring brings dense yellow pine pollen that adheres to siding surfaces.",
       "Standard pressure washing merely shears off the surface layer of algae, allowing it to regrow within months. Our soft wash system treats siding with active sanitizing solutions that penetrate microscopic pores and kill the spores completely.",
-      "Our house washing complies with all local Homeowners Association (HOA) cleanliness guidelines across communities like The Point, Morrison Plantation, Curtis Pond, and River Run."
+      "Our house washing complies with all local Homeowners Association (HOA) cleanliness guidelines across communities like Sailview, Westport, Verdict Ridge, Viewmont, and River Run."
     ],
     serviceProcess: [
       { step: "01", title: "Plant & Property Protection", desc: "We tape external electronics, cover sensitive fixtures, and saturate all adjacent plants with freshwater." },
@@ -113,9 +113,9 @@ export const servicesData: Record<string, ServiceDetailConfig> = {
   "soft-washing": {
     slug: "/services/soft-washing",
     serviceName: "Soft Washing",
-    h1Title: "Soft Washing in Mooresville, NC",
-    metaTitle: "Soft Washing Mooresville NC | Steam On Wheels",
-    metaDescription: "Low-pressure soft washing in Mooresville & Lake Norman NC. Safe chemical treatment for roofs, siding, stucco & fences. 15+ yrs experience. Call (704) 516-9509.",
+    h1Title: "Soft Washing in Denver, Lake Norman & Lake Hickory, NC",
+    metaTitle: "Soft Washing Denver, Lake Norman & Lake Hickory NC | Steam On Wheels",
+    metaDescription: "Low-pressure soft washing in Denver, Lake Norman & Lake Hickory, NC. Safe chemical treatment for roofs, siding, stucco & fences. 15+ yrs experience. Call (704) 516-9509.",
     heroBadge: "Modern Low-Pressure Science",
     tagline: "Eco-Safe Cleansers with Zero High-Pressure Damage Risk",
     heroImage: svcSiding,
@@ -138,7 +138,7 @@ export const servicesData: Record<string, ServiceDetailConfig> = {
     ],
     localRelevanceTitle: "The Science of Soft Washing in the Piedmont Climate",
     localRelevanceContent: [
-      "The warm, humid climate of Lake Norman and Iredell County accelerates the growth of micro-organisms like Gloeocapsa magma (cyanobacteria), green algae, and Aspergillus niger mold on building exteriors.",
+      "The warm, humid climate of Lake Norman, Lake Hickory, Lincoln County, and Catawba County accelerates the growth of micro-organisms like Gloeocapsa magma (cyanobacteria), green algae, and Aspergillus niger mold on building exteriors.",
       "High-pressure washing is purely mechanical—it blasts away visible organic growth but leaves microscopic roots intact inside porous siding and roofing materials, causing algae to return quickly.",
       "Soft washing combines gentle water pressure (under 100 PSI) with specialized sodium hypochlorite solutions and surfactants. This sanitizes the substrate completely, neutralizing bacteria and giving homeowners results that last significantly longer."
     ],
@@ -164,13 +164,13 @@ export const servicesData: Record<string, ServiceDetailConfig> = {
   "roof-cleaning": {
     slug: "/services/roof-cleaning",
     serviceName: "Roof Cleaning",
-    h1Title: "Roof Cleaning in Mooresville, NC",
-    metaTitle: "Roof Cleaning Mooresville NC | Steam On Wheels",
-    metaDescription: "Safe soft-wash roof cleaning in Mooresville & Lake Norman NC. Eliminates black algae streaks, moss & lichen without shingle damage. Call (704) 516-9509.",
+    h1Title: "Roof Cleaning in Denver, Lake Norman & Lake Hickory, NC",
+    metaTitle: "Roof Cleaning Denver, Lake Norman & Lake Hickory NC | Steam On Wheels",
+    metaDescription: "Safe soft-wash roof cleaning in Denver, Lake Norman & Lake Hickory, NC. Eliminates black algae streaks, moss & lichen without shingle damage. Call (704) 516-9509.",
     heroBadge: "ARMA-Compliant Roof Care",
     tagline: "Eradicate Black Algae Streaks & Extend Roof Lifespan",
     heroImage: svcRoof,
-    description: "Steam On Wheels delivers professional soft wash roof cleaning across Mooresville, Lake Norman, and surrounding North Carolina communities, restoring the appearance and thermal efficiency of your asphalt shingle or metal roof.",
+    description: "Steam On Wheels delivers professional soft wash roof cleaning across Denver, Lake Norman, Lake Hickory, and surrounding North Carolina communities, restoring the appearance and thermal efficiency of your asphalt shingle or metal roof.",
     secondaryParagraph: "Those ugly black streaks on your roof are not dirt—they are Gloeocapsa magma, an invasive cyanobacteria that feeds on the limestone filler in asphalt shingles. Our gentle soft-wash treatment kills 100% of organic growth without stripping granules.",
     serviceType: "RoofCleaningService",
     keyStats: [
@@ -215,13 +215,13 @@ export const servicesData: Record<string, ServiceDetailConfig> = {
   "concrete-cleaning": {
     slug: "/services/concrete-cleaning",
     serviceName: "Concrete Cleaning",
-    h1Title: "Concrete Cleaning in Mooresville, NC",
-    metaTitle: "Concrete Cleaning Mooresville NC | Steam On Wheels",
-    metaDescription: "Professional concrete cleaning & power washing in Mooresville & Lake Norman NC. Flatwork, patios, sidewalks & pool decks. Call David Hudson: (704) 516-9509.",
+    h1Title: "Concrete Cleaning in Denver, Lake Norman & Lake Hickory, NC",
+    metaTitle: "Concrete Cleaning Denver, Lake Norman & Lake Hickory NC | Steam On Wheels",
+    metaDescription: "Professional concrete cleaning & power washing in Denver, Lake Norman & Lake Hickory, NC. Flatwork, patios, sidewalks & pool decks. Call David Hudson: (704) 516-9509.",
     heroBadge: "Deep Pore Flatwork Restoration",
     tagline: "Commercial Rotary Surface Washing for Pristine Patios & Walkways",
     heroImage: svcConcrete,
-    description: "Steam On Wheels provides industrial concrete cleaning and pressure washing services throughout Mooresville and the Lake Norman area, eliminating dark algae, slip hazards, red clay, and ground-in grime.",
+    description: "Steam On Wheels provides industrial concrete cleaning and pressure washing services throughout Denver, Lake Norman, and the Lake Hickory area, eliminating dark algae, slip hazards, red clay, and ground-in grime.",
     secondaryParagraph: "Using professional-grade rotary surface cleaners and high-output commercial pressure washing equipment, we clean wide expanses of concrete uniformly without leaving the unsightly zebra stripes that standard wand cleaning produces.",
     serviceType: "ConcreteCleaningService",
     keyStats: [
@@ -266,13 +266,13 @@ export const servicesData: Record<string, ServiceDetailConfig> = {
   "driveway-cleaning": {
     slug: "/services/driveway-cleaning",
     serviceName: "Driveway Cleaning",
-    h1Title: "Driveway Cleaning in Mooresville, NC",
-    metaTitle: "Driveway Cleaning Mooresville NC | Steam On Wheels",
-    metaDescription: "Expert driveway cleaning in Mooresville & Lake Norman NC. Eradicate oil stains, tire marks & NC red clay. 15+ years experience. Call (704) 516-9509.",
+    h1Title: "Driveway Cleaning in Denver, Lake Norman & Lake Hickory, NC",
+    metaTitle: "Driveway Cleaning Denver, Lake Norman & Lake Hickory NC | Steam On Wheels",
+    metaDescription: "Expert driveway cleaning in Denver, Lake Norman & Lake Hickory, NC. Eradicate oil stains, tire marks & NC red clay. 15+ years experience. Call (704) 516-9509.",
     heroBadge: "Driveway Curb Appeal Revival",
     tagline: "Stain Extraction, Degreasing & Carolina Red Clay Removal",
     heroImage: svcDriveway,
-    description: "Steam On Wheels offers specialized driveway cleaning and power washing services across Mooresville, Cornelius, Davidson, Huntersville, and the Lake Norman region, restoring dirty, stained driveways to showroom condition.",
+    description: "Steam On Wheels offers specialized driveway cleaning and power washing services across Denver, Sherrills Ford, Lake Norman, Lake Hickory, and surrounding communities, restoring dirty, stained driveways to showroom condition.",
     secondaryParagraph: "Your driveway is the first feature visitors and neighbors see. We utilize professional hot-water washing, specialized degreasers, and rust/clay extractors to remove motor oil stains, tire rubber, and persistent North Carolina red clay.",
     serviceType: "DrivewayCleaningService",
     keyStats: [
@@ -317,13 +317,13 @@ export const servicesData: Record<string, ServiceDetailConfig> = {
   "commercial-pressure-washing": {
     slug: "/services/commercial-pressure-washing",
     serviceName: "Commercial Pressure Washing",
-    h1Title: "Commercial Pressure Washing in Mooresville, NC",
-    metaTitle: "Commercial Pressure Washing Mooresville NC | Steam On Wheels",
-    metaDescription: "Professional commercial pressure washing in Mooresville & Lake Norman NC. Storefronts, warehouses, dumpster pads & parking lots. Call (704) 516-9509.",
+    h1Title: "Commercial Pressure Washing in Denver, Lake Norman & Lake Hickory, NC",
+    metaTitle: "Commercial Pressure Washing Denver, Lake Norman & Lake Hickory NC | Steam On Wheels",
+    metaDescription: "Professional commercial pressure washing in Denver, Lake Norman & Lake Hickory, NC. Storefronts, warehouses, dumpster pads & parking lots. Call (704) 516-9509.",
     heroBadge: "Commercial & Industrial Facility Care",
     tagline: "Showcase a Pristine, Professional Image for Your Business",
     heroImage: svcCommercial,
-    description: "Steam On Wheels provides commercial exterior pressure washing and building washing across Mooresville, Statesville, Huntersville, Hickory, and Lake Norman for businesses, property managers, and retail centers.",
+    description: "Steam On Wheels provides commercial exterior pressure washing and building washing across Denver, Lake Norman, Lake Hickory, Hickory, and Mooresville for businesses, property managers, and retail centers.",
     secondaryParagraph: "We understand that clean storefronts, grease-free dumpster pads, and spotless walkways directly influence customer perception and safety compliance. We offer flexible off-hours and weekend scheduling to ensure zero disruption to your business operations.",
     serviceType: "CommercialCleaningService",
     keyStats: [
@@ -340,9 +340,9 @@ export const servicesData: Record<string, ServiceDetailConfig> = {
       { title: "Office Buildings & Medical Centers", desc: "Multi-story soft washing of brick, glass, aluminum composite panels, and concrete walkways." },
       { title: "HOA Common Areas & Clubhouses", desc: "Cleans community pools, tennis courts, entry monument signs, and subdivision sidewalks." }
     ],
-    localRelevanceTitle: "Commercial Property Maintenance Across the I-77 Corridor",
+    localRelevanceTitle: "Commercial Property Maintenance Across Highway 16, I-40 & Lake Norman",
     localRelevanceContent: [
-      "Commercial properties along I-77 in Mooresville, Huntersville, and Statesville face intense vehicle traffic, diesel particulate settling, and heavy foot traffic. Dirty sidewalks and stained facades can deter prospective customers and lower commercial property values.",
+      "Commercial properties along Highway 16 in Denver, US-321 and I-40 near Lake Hickory, and the Lake Norman corridor face intense vehicle traffic, diesel particulate settling, and heavy foot traffic. Dirty sidewalks and stained facades can deter prospective customers and lower commercial property values.",
       "Furthermore, grease and algae on commercial sidewalks create severe slip-and-fall liability hazards for retail tenants and property managers.",
       "Steam On Wheels is fully equipped with industrial hot-water power washing trailers, high-capacity water tanks, and commercial-grade reclaim compliance capabilities. We carry $2,000,000 in general liability insurance and provide comprehensive vendor documentation."
     ],
@@ -368,13 +368,13 @@ export const servicesData: Record<string, ServiceDetailConfig> = {
   "emergency-service": {
     slug: "/services/emergency-service",
     serviceName: "24/7 Emergency Service",
-    h1Title: "24/7 Emergency Pressure Washing in Mooresville, NC",
-    metaTitle: "24/7 Emergency Pressure Washing Mooresville NC | Steam On Wheels",
-    metaDescription: "24/7 emergency pressure washing & exterior cleaning in Mooresville & Lake Norman NC. Urgent spill cleanup, graffiti removal & storm cleanup. Call (704) 516-9509.",
+    h1Title: "24/7 Emergency Pressure Washing in Denver, Lake Norman & Lake Hickory, NC",
+    metaTitle: "24/7 Emergency Pressure Washing Denver & Lake Norman NC | Steam On Wheels",
+    metaDescription: "24/7 emergency pressure washing & exterior cleaning in Denver, Lake Norman & Lake Hickory, NC. Urgent spill cleanup, graffiti removal & storm cleanup. Call (704) 516-9509.",
     heroBadge: "24/7 Immediate Dispatch",
     tagline: "Rapid Response Exterior Cleaning & Spill Containment",
     heroImage: svcPressureWash,
-    description: "Steam On Wheels provides 24/7 emergency exterior pressure washing and cleanup services across Mooresville, Lake Norman, and surrounding North Carolina counties for critical situations that cannot wait.",
+    description: "Steam On Wheels provides 24/7 emergency exterior pressure washing and cleanup services across Denver, Lake Norman, Lake Hickory, and surrounding North Carolina counties for critical situations that cannot wait.",
     secondaryParagraph: "Whether your business faces an urgent commercial grease or oil spill, graffiti vandalism before opening hours, pre-inspection health code emergencies, or post-storm debris hazards, owner David Hudson is ready to dispatch immediately.",
     serviceType: "EmergencyCleaningService",
     keyStats: [
@@ -391,11 +391,11 @@ export const servicesData: Record<string, ServiceDetailConfig> = {
       { title: "Pre-Inspection Urgent Cleanups", desc: "Rapid cleaning for urgent real estate closings, municipal inspections, or corporate VIP visits." },
       { title: "Emergency Slip-and-Fall Hazard Remediation", desc: "Quick removal of slick algae or chemical slicks from high-traffic pedestrian walkways." }
     ],
-    localRelevanceTitle: "When You Need Immediate Pressure Washing in Lake Norman",
+    localRelevanceTitle: "When You Need Immediate Pressure Washing in Denver, Lake Norman & Lake Hickory",
     localRelevanceContent: [
       "Property emergencies don't wait for standard business hours. An unexpected hydraulic fluid leak on a commercial parking deck, offensive graffiti on a storefront, or a major kitchen grease spill outside a restaurant requires immediate professional intervention.",
       "Steam On Wheels maintains a dedicated emergency response unit equipped with self-contained commercial hot-water pressure washing trailers, high-temperature boilers, and eco-safe degreasers.",
-      "We serve commercial property owners, restaurant operators, industrial plant managers, and residential estates with round-the-clock emergency support across Mooresville, Cornelius, Huntersville, Statesville, and Lake Norman."
+      "We serve commercial property owners, restaurant operators, industrial plant managers, and residential estates with round-the-clock emergency support across Denver, Lake Norman, Lake Hickory, Hickory, Sherrills Ford, and Mooresville."
     ],
     serviceProcess: [
       { step: "01", title: "Emergency Phone Call & Immediate Intake", desc: "Call owner David Hudson directly at (704) 516-9509. We assess the emergency and mobilize immediately." },

@@ -4,14 +4,14 @@ import { SidingCleaningPage } from "@/components/site/SidingCleaningPage";
 export const Route = createFileRoute("/siding-cleaning")({
   head: () => ({
     meta: [
-      { title: "House Washing Services Mooresville NC | Gentle Soft Wash Siding Cleaning" },
+      { title: "House Washing Services Denver, Lake Norman & Lake Hickory NC | Gentle Soft Wash Siding Cleaning" },
       {
         name: "description",
         content:
-          "Safely clean vinyl siding, brick, stucco, hardie board & wood exteriors with damage-free soft wash technology in Mooresville & Lake Norman NC. Call (704) 516-9509.",
+          "Safely clean vinyl siding, brick, stucco, hardie board & wood exteriors with damage-free soft wash technology in Denver, Lake Norman & Lake Hickory, NC. Call (704) 516-9509.",
       },
-      { name: "keywords", content: "House Washing Services Mooresville NC, Siding Cleaning NC, Vinyl Siding Soft Wash, Mold Removal Siding, Exterior House Washing Lake Norman" },
-      { property: "og:title", content: "House Washing Services Mooresville NC | Gentle Soft Wash Siding Cleaning" },
+      { name: "keywords", content: "House Washing Services Denver NC, Siding Cleaning Lake Hickory NC, Vinyl Siding Soft Wash, Mold Removal Siding, Exterior House Washing Lake Norman" },
+      { property: "og:title", content: "House Washing Services Denver, Lake Norman & Lake Hickory NC | Gentle Soft Wash Siding Cleaning" },
       {
         property: "og:description",
         content:

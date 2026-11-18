@@ -4,14 +4,14 @@ import { ConcreteCleaningPage } from "@/components/site/ConcreteCleaningPage";
 export const Route = createFileRoute("/concrete-cleaning")({
   head: () => ({
     meta: [
-      { title: "Concrete Cleaning Mooresville NC | Steam On Wheels" },
+      { title: "Concrete Cleaning Denver, Lake Norman & Lake Hickory NC | Steam On Wheels" },
       {
         name: "description",
         content:
-          "Restore driveways, garage floors, sidewalks & patios with commercial hot-water pressure washing & oil stain removal by Steam On Wheels in Mooresville & Lake Norman NC. Call (704) 516-9509.",
+          "Restore driveways, garage floors, sidewalks & patios with commercial hot-water pressure washing & oil stain removal by Steam On Wheels in Denver, Lake Norman & Lake Hickory, NC. Call (704) 516-9509.",
       },
-      { name: "keywords", content: "Concrete Cleaning Mooresville NC, Concrete Cleaning Experts, Driveway Cleaning NC, Patio Pressure Washing, Sidewalk Cleaning Lake Norman" },
-      { property: "og:title", content: "Concrete Cleaning Mooresville NC | Steam On Wheels" },
+      { name: "keywords", content: "Concrete Cleaning Denver NC, Concrete Cleaning Lake Hickory NC, Driveway Cleaning NC, Patio Pressure Washing, Sidewalk Cleaning Lake Norman" },
+      { property: "og:title", content: "Concrete Cleaning Denver, Lake Norman & Lake Hickory NC | Steam On Wheels" },
       {
         property: "og:description",
         content:

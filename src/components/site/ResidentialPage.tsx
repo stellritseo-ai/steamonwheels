@@ -154,7 +154,7 @@ const whyTrustUs = [
   {
     icon: MapPin,
     title: "Deep Local Experience",
-    desc: "With 15 years serving Mooresville and surrounding Lake Norman communities, we know the specific environmental factors affecting local homes.",
+    desc: "With 15 years serving Denver, Lake Norman, and Lake Hickory communities, we know the specific environmental factors affecting local homes.",
   },
 ];
 
@@ -182,14 +182,17 @@ const homeownerProcess = [
 ];
 
 const serviceTowns = [
+  "Denver, NC",
+  "Lake Norman",
+  "Lake Hickory",
+  "Sherrills Ford",
+  "Hickory",
   "Mooresville",
-  "Troutman",
-  "Statesville",
   "Cornelius",
   "Davidson",
   "Huntersville",
-  "Lake Norman",
-  "Denver, NC",
+  "Troutman",
+  "Statesville",
 ];
 
 const desktopPositions = [
@@ -314,7 +317,7 @@ export function ResidentialPage() {
                 backgroundClip: "text",
               }}
             >
-              Your Mooresville Home.
+              Your Lake Norman &amp; Lake Hickory Home.
             </span>
           </h1>
 
@@ -325,7 +328,7 @@ export function ResidentialPage() {
             transition={{ duration: 0.8, delay: 0.3, ease: "easeOut" }}
             className="text-xs sm:text-sm md:text-base text-neutral-300 font-medium leading-relaxed max-w-2xl drop-shadow-[0_1px_4px_rgba(0,0,0,0.3)] text-center"
           >
-            Your home is more than an investment; it’s your sanctuary. For over 15 years, Steam On Wheels has provided professional residential exterior cleaning across Mooresville and Lake Norman that restores beauty, enhances curb appeal, and protects your property.
+            Your home is more than an investment; it’s your sanctuary. For over 15 years, Steam On Wheels has provided professional residential exterior cleaning across Denver, Lake Norman, and Lake Hickory that restores beauty, enhances curb appeal, and protects your property.
           </motion.p>
 
           {/* CTAs */}
@@ -434,7 +437,7 @@ export function ResidentialPage() {
                     backgroundClip: "text",
                   }}
                 >
-                  Built for Mooresville.
+                  Built for Denver &amp; Lake Norman.
                 </span>
               </motion.h2>
 
@@ -621,7 +624,7 @@ export function ResidentialPage() {
           >
             <div className="inline-flex items-center gap-2 bg-white border border-slate-200/80 px-4 py-1.5 rounded-full shadow-sm mb-4">
               <span className="h-2 w-2 rounded-full bg-emerald-500 animate-pulse" />
-              <span className="text-[10px] sm:text-xs font-bold uppercase tracking-wider text-slate-700">Why Mooresville Homeowners Trust Us</span>
+              <span className="text-[10px] sm:text-xs font-bold uppercase tracking-wider text-slate-700">Why Lakefront Homeowners Trust Us</span>
             </div>
             <h2 className="text-slate-900 tracking-tight text-[30px] sm:text-[38px] md:text-[44px] leading-tight max-w-3xl mx-auto font-extrabold" style={{ fontWeight: 800 }}>
               6 Reasons Neighbors Choose <span className="text-[#0ea5e9]">Steam On Wheels</span>
@@ -809,7 +812,7 @@ export function ResidentialPage() {
       <section className="py-12 bg-white border-b border-slate-100">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 text-center">
           <p className="text-xs font-extrabold uppercase tracking-widest text-slate-400 mb-4">
-            Proudly Serving Residential Homeowners Across Lake Norman &amp; Surrounding Areas
+            Proudly Serving Residential Homeowners Across Denver, Lake Norman &amp; Lake Hickory
           </p>
           <div className="flex flex-wrap justify-center gap-3">
             {serviceTowns.map((town) => (
@@ -895,7 +898,7 @@ export function ResidentialPage() {
             transition={{ duration: 0.6, delay: 0.2 }}
             className="text-sm sm:text-base text-white/90 max-w-2xl leading-relaxed font-medium drop-shadow-[0_1px_6px_rgba(0,0,0,0.9)]"
           >
-            Don’t let dirt, grime, and stains diminish the beauty and value of your home. We proudly serve Mooresville, Troutman, Statesville, Cornelius, Davidson, Huntersville, and beyond.
+            Don’t let dirt, grime, and stains diminish the beauty and value of your home. We proudly serve Denver, Lake Norman, Lake Hickory, Sherrills Ford, Hickory, Mooresville, Cornelius, and beyond.
           </motion.p>
 
           <motion.div

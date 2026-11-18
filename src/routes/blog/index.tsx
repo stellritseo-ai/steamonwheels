@@ -8,12 +8,12 @@ export const Route = createFileRoute("/blog/")({
       {
         name: "description",
         content:
-          "Read expert exterior cleaning guides, soft washing tips & maintenance advice for homeowners & businesses in Mooresville & Lake Norman NC.",
+          "Read expert exterior cleaning guides, soft washing tips & maintenance advice for homeowners & businesses in Denver, Lake Norman & Lake Hickory, NC.",
       },
       {
         name: "keywords",
         content:
-          "Pressure Washing Blog NC, Soft Washing Tips, Roof Cleaning Guide Lake Norman, How to Clean Siding NC, Driveway Pressure Washing Advice",
+          "Pressure Washing Blog NC, Soft Washing Tips Denver NC, Roof Cleaning Guide Lake Norman, Lake Hickory Exterior Cleaning Tips, Driveway Pressure Washing Advice",
       },
       { property: "og:title", content: "Exterior Cleaning & Pressure Washing Blog | Steam On Wheels NC" },
       {

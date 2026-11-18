@@ -38,6 +38,7 @@ import { Route as ServiceAreasCorneliusNcRouteImport } from './routes/service-ar
 import { Route as ServiceAreasDavidsonNcRouteImport } from './routes/service-areas/davidson-nc'
 import { Route as ServiceAreasDenverNcRouteImport } from './routes/service-areas/denver-nc'
 import { Route as ServiceAreasHuntersvilleNcRouteImport } from './routes/service-areas/huntersville-nc'
+import { Route as ServiceAreasLakeHickoryNcRouteImport } from './routes/service-areas/lake-hickory-nc'
 import { Route as ServiceAreasLakeNormanNcRouteImport } from './routes/service-areas/lake-norman-nc'
 import { Route as ServiceAreasMooresvilleNcRouteImport } from './routes/service-areas/mooresville-nc'
 import { Route as ServiceAreasMountMourneNcRouteImport } from './routes/service-areas/mount-mourne-nc'
@@ -208,6 +209,12 @@ const ServiceAreasHuntersvilleNcRoute =
     path: '/service-areas/huntersville-nc',
     getParentRoute: () => rootRouteImport,
   } as any)
+const ServiceAreasLakeHickoryNcRoute =
+  ServiceAreasLakeHickoryNcRouteImport.update({
+    id: '/service-areas/lake-hickory-nc',
+    path: '/service-areas/lake-hickory-nc',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const ServiceAreasLakeNormanNcRoute =
   ServiceAreasLakeNormanNcRouteImport.update({
     id: '/service-areas/lake-norman-nc',
@@ -321,6 +328,7 @@ export interface FileRoutesByFullPath {
   '/service-areas/davidson-nc': typeof ServiceAreasDavidsonNcRoute
   '/service-areas/denver-nc': typeof ServiceAreasDenverNcRoute
   '/service-areas/huntersville-nc': typeof ServiceAreasHuntersvilleNcRoute
+  '/service-areas/lake-hickory-nc': typeof ServiceAreasLakeHickoryNcRoute
   '/service-areas/lake-norman-nc': typeof ServiceAreasLakeNormanNcRoute
   '/service-areas/mooresville-nc': typeof ServiceAreasMooresvilleNcRoute
   '/service-areas/mount-mourne-nc': typeof ServiceAreasMountMourneNcRoute
@@ -367,6 +375,7 @@ export interface FileRoutesByTo {
   '/service-areas/davidson-nc': typeof ServiceAreasDavidsonNcRoute
   '/service-areas/denver-nc': typeof ServiceAreasDenverNcRoute
   '/service-areas/huntersville-nc': typeof ServiceAreasHuntersvilleNcRoute
+  '/service-areas/lake-hickory-nc': typeof ServiceAreasLakeHickoryNcRoute
   '/service-areas/lake-norman-nc': typeof ServiceAreasLakeNormanNcRoute
   '/service-areas/mooresville-nc': typeof ServiceAreasMooresvilleNcRoute
   '/service-areas/mount-mourne-nc': typeof ServiceAreasMountMourneNcRoute
@@ -414,6 +423,7 @@ export interface FileRoutesById {
   '/service-areas/davidson-nc': typeof ServiceAreasDavidsonNcRoute
   '/service-areas/denver-nc': typeof ServiceAreasDenverNcRoute
   '/service-areas/huntersville-nc': typeof ServiceAreasHuntersvilleNcRoute
+  '/service-areas/lake-hickory-nc': typeof ServiceAreasLakeHickoryNcRoute
   '/service-areas/lake-norman-nc': typeof ServiceAreasLakeNormanNcRoute
   '/service-areas/mooresville-nc': typeof ServiceAreasMooresvilleNcRoute
   '/service-areas/mount-mourne-nc': typeof ServiceAreasMountMourneNcRoute
@@ -462,6 +472,7 @@ export interface FileRouteTypes {
     | '/service-areas/davidson-nc'
     | '/service-areas/denver-nc'
     | '/service-areas/huntersville-nc'
+    | '/service-areas/lake-hickory-nc'
     | '/service-areas/lake-norman-nc'
     | '/service-areas/mooresville-nc'
     | '/service-areas/mount-mourne-nc'
@@ -508,6 +519,7 @@ export interface FileRouteTypes {
     | '/service-areas/davidson-nc'
     | '/service-areas/denver-nc'
     | '/service-areas/huntersville-nc'
+    | '/service-areas/lake-hickory-nc'
     | '/service-areas/lake-norman-nc'
     | '/service-areas/mooresville-nc'
     | '/service-areas/mount-mourne-nc'
@@ -554,6 +566,7 @@ export interface FileRouteTypes {
     | '/service-areas/davidson-nc'
     | '/service-areas/denver-nc'
     | '/service-areas/huntersville-nc'
+    | '/service-areas/lake-hickory-nc'
     | '/service-areas/lake-norman-nc'
     | '/service-areas/mooresville-nc'
     | '/service-areas/mount-mourne-nc'
@@ -601,6 +614,7 @@ export interface RootRouteChildren {
   ServiceAreasDavidsonNcRoute: typeof ServiceAreasDavidsonNcRoute
   ServiceAreasDenverNcRoute: typeof ServiceAreasDenverNcRoute
   ServiceAreasHuntersvilleNcRoute: typeof ServiceAreasHuntersvilleNcRoute
+  ServiceAreasLakeHickoryNcRoute: typeof ServiceAreasLakeHickoryNcRoute
   ServiceAreasLakeNormanNcRoute: typeof ServiceAreasLakeNormanNcRoute
   ServiceAreasMooresvilleNcRoute: typeof ServiceAreasMooresvilleNcRoute
   ServiceAreasMountMourneNcRoute: typeof ServiceAreasMountMourneNcRoute
@@ -825,6 +839,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ServiceAreasHuntersvilleNcRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/service-areas/lake-hickory-nc': {
+      id: '/service-areas/lake-hickory-nc'
+      path: '/service-areas/lake-hickory-nc'
+      fullPath: '/service-areas/lake-hickory-nc'
+      preLoaderRoute: typeof ServiceAreasLakeHickoryNcRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/service-areas/lake-norman-nc': {
       id: '/service-areas/lake-norman-nc'
       path: '/service-areas/lake-norman-nc'
@@ -968,6 +989,7 @@ const rootRouteChildren: RootRouteChildren = {
   ServiceAreasDavidsonNcRoute: ServiceAreasDavidsonNcRoute,
   ServiceAreasDenverNcRoute: ServiceAreasDenverNcRoute,
   ServiceAreasHuntersvilleNcRoute: ServiceAreasHuntersvilleNcRoute,
+  ServiceAreasLakeHickoryNcRoute: ServiceAreasLakeHickoryNcRoute,
   ServiceAreasLakeNormanNcRoute: ServiceAreasLakeNormanNcRoute,
   ServiceAreasMooresvilleNcRoute: ServiceAreasMooresvilleNcRoute,
   ServiceAreasMountMourneNcRoute: ServiceAreasMountMourneNcRoute,

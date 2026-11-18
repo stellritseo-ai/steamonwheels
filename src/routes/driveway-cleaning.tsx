@@ -4,14 +4,14 @@ import { DrivewayCleaningPage } from "@/components/site/DrivewayCleaningPage";
 export const Route = createFileRoute("/driveway-cleaning")({
   head: () => ({
     meta: [
-      { title: "Driveway Pressure Washing NC | Steam On Wheels Mooresville" },
+      { title: "Driveway Pressure Washing Denver, Lake Norman & Lake Hickory NC | Steam On Wheels" },
       {
         name: "description",
         content:
-          "Transform your entryway with commercial hot-water pressure washing. Erase oil leaks, tire scuffs & red clay stains from driveways in Mooresville & Lake Norman NC. Call (704) 516-9509.",
+          "Transform your entryway with commercial hot-water pressure washing. Erase oil leaks, tire scuffs & red clay stains from driveways in Denver, Lake Norman & Lake Hickory, NC. Call (704) 516-9509.",
       },
-      { name: "keywords", content: "Driveway Pressure Washing, Driveway Cleaning Services, Oil Stain Removal Driveway, Driveway Pressure Cleaning Mooresville NC" },
-      { property: "og:title", content: "Driveway Pressure Washing NC | Steam On Wheels Mooresville" },
+      { name: "keywords", content: "Driveway Pressure Washing Denver NC, Driveway Cleaning Lake Norman, Oil Stain Removal Driveway, Driveway Pressure Cleaning Lake Hickory NC" },
+      { property: "og:title", content: "Driveway Pressure Washing Denver, Lake Norman & Lake Hickory NC | Steam On Wheels" },
       {
         property: "og:description",
         content:

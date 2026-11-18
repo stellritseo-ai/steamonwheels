@@ -4,20 +4,21 @@ import { MapPin, Shield, ArrowRight } from "lucide-react";
 import { Link } from "@tanstack/react-router";
 
 const areasData = [
-  { name: "Mooresville, NC", x: "55%", y: "45%", primary: true, href: "/service-areas/mooresville-nc" },
+  { name: "Denver, NC", x: "38%", y: "52%", primary: true, href: "/service-areas/denver-nc" },
+  { name: "Lake Norman, NC", x: "48%", y: "50%", primary: true, href: "/service-areas/lake-norman-nc" },
+  { name: "Lake Hickory, NC", x: "18%", y: "26%", primary: true, href: "/service-areas/lake-hickory-nc" },
+  { name: "Sherrills Ford, NC", x: "42%", y: "38%", href: "/service-areas/sherrills-ford-nc" },
+  { name: "Mooresville, NC", x: "55%", y: "45%", href: "/service-areas/mooresville-nc" },
   { name: "Cornelius, NC", x: "58%", y: "58%", href: "/service-areas/cornelius-nc" },
   { name: "Davidson, NC", x: "60%", y: "65%", href: "/service-areas/davidson-nc" },
   { name: "Huntersville, NC", x: "62%", y: "72%", href: "/service-areas/huntersville-nc" },
   { name: "Troutman, NC", x: "53%", y: "30%", href: "/service-areas/troutman-nc" },
   { name: "Statesville, NC", x: "50%", y: "20%", href: "/service-areas/statesville-nc" },
-  { name: "Denver, NC", x: "38%", y: "52%", href: "/service-areas/denver-nc" },
-  { name: "Sherrills Ford, NC", x: "42%", y: "38%", href: "/service-areas/sherrills-ford-nc" },
   { name: "Mount Mourne, NC", x: "56%", y: "52%", href: "/service-areas/mount-mourne-nc" },
-  { name: "Lake Norman, NC", x: "48%", y: "50%", href: "/service-areas/lake-norman-nc" },
+  { name: "Lincoln County", x: "22%", y: "58%", href: "/service-areas" },
+  { name: "Catawba County", x: "18%", y: "38%", href: "/service-areas" },
   { name: "Iredell County", x: "52%", y: "25%", href: "/service-areas" },
   { name: "Mecklenburg County", x: "64%", y: "78%", href: "/service-areas" },
-  { name: "Catawba County", x: "18%", y: "35%", href: "/service-areas" },
-  { name: "Lincoln County", x: "22%", y: "58%", href: "/service-areas" },
 ];
 
 const TinyDropletIcon = () => (
@@ -43,10 +44,10 @@ export function ServiceArea() {
               className="text-[#0F172A] leading-tight tracking-tight capitalize text-[29px] lg:text-[40px]"
               style={{ fontWeight: 800, marginBottom: "10px" }}
             >
-              Proudly Serving <span className="text-[#0ea5e9]">Mooresville</span> &amp; Surrounding Areas
+              Proudly Serving <span className="text-[#0ea5e9]">Denver, Lake Norman &amp; Lake Hickory</span>
             </h2>
             <p className="text-sm sm:text-base text-slate-500 font-medium leading-relaxed max-w-lg mb-8">
-              We provide professional residential &amp; commercial pressure washing, soft roof cleaning, house washing, driveway cleaning &amp; exterior painting across Mooresville, Lake Norman, Cornelius, Davidson, Huntersville, Troutman, Statesville, Denver, Sherrills Ford, Mount Mourne, and surrounding counties in NC.
+              We provide professional residential &amp; commercial pressure washing, soft roof cleaning, house washing, driveway cleaning &amp; exterior painting across Denver, Lake Norman, Lake Hickory, Sherrills Ford, Mooresville, Cornelius, Davidson, Huntersville, Troutman, Statesville, and surrounding NC counties.
             </p>
 
             {/* Premium Capsule Chips */}
@@ -184,7 +185,7 @@ export function ServiceArea() {
                 Free Service Radius
               </div>
               <div className="font-display font-bold text-sm text-[#0ea5e9] mt-0.5">
-                50 Miles from Mooresville, NC
+                50 Miles Across Denver, Lake Norman &amp; Lake Hickory
               </div>
             </div>
 

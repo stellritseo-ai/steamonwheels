@@ -22,24 +22,24 @@ import { citiesData } from "@/lib/citiesData";
 
 const countiesServed = [
   {
+    name: "Lincoln County",
+    cities: ["Denver", "Westport", "Sailview", "Lincolnton", "Iron Station"],
+    desc: "Primary focus along the western shore of Lake Norman, Denver, and the Highway 16 / Highway 73 corridors."
+  },
+  {
+    name: "Catawba County",
+    cities: ["Lake Hickory", "Hickory", "Sherrills Ford", "Terrell", "Newton", "Conover", "Maiden"],
+    desc: "Serving Lake Hickory, Greater Hickory, and eastern Catawba County with specialized lakefront soft washing and commercial power washing."
+  },
+  {
     name: "Iredell County",
     cities: ["Mooresville", "Troutman", "Statesville", "Mount Mourne", "Shepherds"],
-    desc: "Home to our main headquarters. We provide daily residential and commercial exterior cleaning across all of Iredell County."
+    desc: "Home to our dispatch headquarters. We provide daily residential and commercial exterior cleaning across Lake Norman's east shore and all of Iredell County."
   },
   {
     name: "Mecklenburg County",
     cities: ["Cornelius", "Davidson", "Huntersville", "North Charlotte"],
     desc: "Extensive service across northern Mecklenburg County, from The Peninsula to Birkdale Village and River Run."
-  },
-  {
-    name: "Catawba County",
-    cities: ["Sherrills Ford", "Terrell", "Hickory", "Newton", "Conover", "Maiden"],
-    desc: "Serving eastern and central Catawba County with specialized lakefront soft washing and commercial power washing."
-  },
-  {
-    name: "Lincoln County",
-    cities: ["Denver", "Lincolnton", "Westport", "Iron Station"],
-    desc: "Complete coverage along the western shore of Lake Norman and Highway 16 corridor."
   }
 ];
 
@@ -68,12 +68,12 @@ export function ServiceAreasHubPage() {
             <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight text-white leading-tight mb-6">
               Pressure Washing &amp; Exterior Cleaning Across{" "}
               <span className="text-transparent bg-clip-text bg-gradient-to-r from-sky-400 to-blue-500">
-                Mooresville, Lake Norman &amp; Surrounding Communities
+                Denver, Lake Norman &amp; Lake Hickory, NC
               </span>
             </h1>
 
             <p className="text-base sm:text-lg text-slate-300 font-medium leading-relaxed mb-8">
-              Based in Mooresville, NC, Steam On Wheels provides prompt, professional pressure washing, soft house washing, roof algae cleaning, and concrete degreasing across a 50-mile radius in Iredell, Mecklenburg, Catawba, and Lincoln Counties.
+              Serving Denver, Lake Norman, Lake Hickory, and surrounding communities within a 50-mile radius, Steam On Wheels provides prompt, professional pressure washing, soft house washing, roof algae cleaning, and concrete degreasing across Lincoln, Catawba, Iredell, and Mecklenburg Counties.
             </p>
 
             <div className="flex flex-wrap items-center gap-4">
@@ -210,7 +210,7 @@ export function ServiceAreasHubPage() {
             Don't See Your Town Listed?
           </h2>
           <p className="text-sm sm:text-base text-slate-300 mb-8 max-w-2xl mx-auto">
-            If you are within 50 miles of Mooresville, NC, we can service your residential or commercial property. Call us today for a free instant estimate.
+            If you are within 50 miles of Denver, Lake Norman, or Lake Hickory, NC, we can service your residential or commercial property. Call us today for a free instant estimate.
           </p>
           <div className="flex flex-wrap justify-center gap-4">
             <a

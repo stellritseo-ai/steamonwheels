@@ -4,14 +4,14 @@ import { PaintingServicePage } from "@/components/site/PaintingServicePage";
 export const Route = createFileRoute("/painting-service")({
   head: () => ({
     meta: [
-      { title: "Exterior Painting Services Mooresville NC | Steam On Wheels" },
+      { title: "Exterior Painting Services Denver, Lake Norman & Lake Hickory NC | Steam On Wheels" },
       {
         name: "description",
         content:
-          "Refresh & protect your property with expert exterior painting. Full house repainting, trim accenting, deck staining & power wash prep in Mooresville & Lake Norman NC. Call (704) 516-9509.",
+          "Refresh & protect your property with expert exterior painting. Full house repainting, trim accenting, deck staining & power wash prep in Denver, Lake Norman & Lake Hickory, NC. Call (704) 516-9509.",
       },
-      { name: "keywords", content: "Exterior Painting Services Mooresville, House Painting Lake Norman, Exterior Painter Near Me, Power Wash Paint Prep NC" },
-      { property: "og:title", content: "Exterior Painting Services Mooresville NC | Steam On Wheels" },
+      { name: "keywords", content: "Exterior Painting Services Denver NC, House Painting Lake Norman, Deck Staining Lake Hickory NC, Exterior Painter Near Me, Power Wash Paint Prep NC" },
+      { property: "og:title", content: "Exterior Painting Services Denver, Lake Norman & Lake Hickory NC | Steam On Wheels" },
       {
         property: "og:description",
         content:

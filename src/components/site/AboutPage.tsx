@@ -33,7 +33,7 @@ const TinyDropletIcon = () => (
 
 /* ── Data ─────────────────────────────────────────────────────────── */
 const whyFeatures = [
-  { title: "Decades of Expertise", desc: "15 years perfecting the art of exterior cleaning across Mooresville and Lake Norman." },
+  { title: "Decades of Expertise", desc: "15 years perfecting the art of exterior cleaning across Denver, Lake Norman, and Lake Hickory." },
   { title: "Owner-Operated Service", desc: "David Hudson is directly involved on every job, ensuring unmatched quality and attention to detail." },
   { title: "Our Promise", desc: "We are fully Licensed, Insured, and Bonded for your complete protection and peace of mind." },
   { title: "Always Available", desc: "Free, no-obligation estimates. We work Mon–Sat 8AM–8PM and offer 24/7 emergency services when you need us most." },
@@ -210,7 +210,7 @@ export function AboutPage() {
             transition={{ duration: 0.8, delay: 0.3, ease: "easeOut" }}
             className="text-xs sm:text-sm md:text-base text-neutral-300 font-medium leading-relaxed max-w-2xl drop-shadow-[0_1px_4px_rgba(0,0,0,0.3)] text-center"
           >
-            A Christian-owned, owner-operated team of exterior cleaning professionals serving Mooresville and surrounding communities since 2009. Backed by 15+ years of experience, licensed, insured, and obsessed with quality.
+            A Christian-owned, owner-operated team of exterior cleaning professionals serving Denver, Lake Norman, Lake Hickory, and surrounding communities since 2009. Backed by 15+ years of experience, licensed, insured, and obsessed with quality.
           </motion.p>
 
           {/* CTAs */}
@@ -473,7 +473,7 @@ export function AboutPage() {
                 </h2>
 
                 <p className="text-slate-500 text-[15px] leading-[28px] mb-6 font-medium max-w-[95%]">
-                  We've built our reputation on doing the job right the first time — with the safety, craftsmanship, and transparent communication that Mooresville homeowners and businesses rely on.
+                  We've built our reputation on doing the job right the first time — with the safety, craftsmanship, and transparent communication that Denver, Lake Norman, and Lake Hickory homeowners and businesses rely on.
                 </p>
 
                 {/* Feature items — exact from WhyChooseUs.tsx */}
@@ -1000,7 +1000,7 @@ export function AboutPage() {
 
           <div className="flex items-center justify-center gap-2 text-xs text-neutral-400 select-none pt-2">
             <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse" />
-            <span>Serving Mooresville, NC &amp; a 50-mile radius</span>
+            <span>Serving Denver, Lake Norman, Lake Hickory &amp; a 50-mile radius</span>
           </div>
         </div>
       </section>

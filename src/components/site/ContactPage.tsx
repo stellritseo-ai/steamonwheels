@@ -53,16 +53,17 @@ function FaqItem({ question, answer }: { question: string; answer: string }) {
 
 /* ── Data ─────────────────────────────────────────────────────────── */
 const serviceAreaTowns = [
+  "Denver",
+  "Lake Norman Region",
+  "Lake Hickory",
+  "Sherrills Ford",
+  "Hickory",
   "Mooresville",
-  "Troutman",
-  "Statesville",
   "Cornelius",
   "Davidson",
   "Huntersville",
-  "Denver",
-  "Sherrills Ford",
-  "Mount Mourne",
-  "Lake Norman Region",
+  "Troutman",
+  "Statesville",
 ];
 
 const whyContactUs = [
@@ -100,7 +101,7 @@ const faqs = [
   },
   {
     q: "What areas do you serve?",
-    a: "We serve Mooresville, NC, and all communities within a 50-mile radius—including Troutman, Statesville, Cornelius, Davidson, Huntersville, Denver NC, and Lake Norman.",
+    a: "We serve Denver, Lake Norman, Lake Hickory, and all communities within a 50-mile radius—including Sherrills Ford, Hickory, Mooresville, Troutman, Statesville, Cornelius, Davidson, and Huntersville.",
   },
   {
     q: "Are you licensed and insured?",
@@ -277,7 +278,7 @@ export function ContactPage() {
               {[
                 { label: "Direct Phone Access", sub: "(704) 516-9509" },
                 { label: "24/7 Emergency Service", sub: "Day or Night Response" },
-                { label: "Mon-Sat 8am-8pm", sub: "Mooresville & 40-Mi Radius" },
+                { label: "Mon-Sat 8am-8pm", sub: "Denver, Lake Norman & 50-Mi Radius" },
               ].map(({ label, sub }) => (
                 <div key={label} className="flex flex-col sm:flex-row items-center justify-center gap-2 text-center sm:text-left">
                   <CheckCircle2 className="w-4 h-4 sm:w-5 sm:h-5 text-sky-400 shrink-0 animate-pulse" />
@@ -357,7 +358,7 @@ export function ContactPage() {
                 </div>
               </div>
               <div className="mt-4 pt-3 border-t border-slate-100 text-[11px] font-bold text-slate-600">
-                Mooresville &amp; 50-Mile Region
+                Denver, Lake Norman, Lake Hickory &amp; 50-Mi Radius
               </div>
             </div>
 
@@ -758,7 +759,7 @@ export function ContactPage() {
             transition={{ duration: 0.6, delay: 0.2 }}
             className="text-sm sm:text-base text-white/90 max-w-2xl leading-relaxed font-medium drop-shadow-[0_1px_6px_rgba(0,0,0,0.9)]"
           >
-            Serving Mooresville with Faith &amp; Excellence. Email motivate71@yahoo.com or call anytime 24/7 for urgent cleaning requests.
+            Serving Denver, Lake Norman &amp; Lake Hickory with Faith &amp; Excellence. Email motivate71@yahoo.com or call anytime 24/7 for urgent cleaning requests.
           </motion.p>
 
           <motion.div
@@ -786,7 +787,7 @@ export function ContactPage() {
 
           <div className="flex items-center justify-center gap-2 text-xs text-neutral-400 select-none pt-2">
             <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse" />
-            <span>Steam On Wheels: Serving Mooresville with Faith &amp; Excellence.</span>
+            <span>Steam On Wheels: Serving Denver, Lake Norman &amp; Lake Hickory with Faith &amp; Excellence.</span>
           </div>
         </div>
       </section>

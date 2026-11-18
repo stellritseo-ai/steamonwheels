@@ -9,7 +9,7 @@ export const Route = createFileRoute("/services/soft-washing")({
     meta: [
       { title: config.metaTitle },
       { name: "description", content: config.metaDescription },
-      { name: "keywords", content: "soft washing Mooresville NC, soft washing Lake Norman NC, low pressure house washing Mooresville, exterior soft washing near me, soft wash siding cleaning" },
+      { name: "keywords", content: "soft washing Denver NC, soft washing Lake Norman NC, soft washing Lake Hickory NC, low pressure house washing Denver NC, exterior soft washing near me, soft wash siding cleaning Lake Norman" },
       { property: "og:title", content: config.metaTitle },
       { property: "og:description", content: config.metaDescription },
       { property: "og:type", content: "website" },

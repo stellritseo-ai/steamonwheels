@@ -9,7 +9,7 @@ export const Route = createFileRoute("/services/roof-cleaning")({
     meta: [
       { title: config.metaTitle },
       { name: "description", content: config.metaDescription },
-      { name: "keywords", content: "roof cleaning Mooresville NC, roof washing Mooresville NC, roof cleaning Lake Norman NC, soft wash roof cleaning Mooresville NC, roof soft washing Mooresville NC, roof cleaning near me, algae roof cleaning Mooresville NC, moss removal roof Mooresville NC, black streak roof cleaning Mooresville NC" },
+      { name: "keywords", content: "roof cleaning Denver NC, roof washing Lake Norman NC, roof cleaning Lake Hickory NC, soft wash roof cleaning Denver NC, roof soft washing Lake Norman NC, roof cleaning near me, algae roof cleaning Lake Hickory NC, moss removal roof Denver NC, black streak roof cleaning Lake Norman" },
       { property: "og:title", content: config.metaTitle },
       { property: "og:description", content: config.metaDescription },
       { property: "og:type", content: "website" },

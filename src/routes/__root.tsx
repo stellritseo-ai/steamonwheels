@@ -78,29 +78,29 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Steam On Wheels NC | #1 Pressure Washing & Exterior Cleaning Mooresville & Lake Norman" },
+      { title: "Steam On Wheels NC | #1 Pressure Washing Denver, Lake Norman & Lake Hickory" },
       {
         name: "description",
         content:
-          "Professional pressure washing, soft washing, roof cleaning, house washing, concrete degreasing & 24/7 emergency exterior cleaning in Mooresville & Lake Norman NC. Call David Hudson: (704) 516-9509.",
+          "Professional pressure washing, soft washing, roof cleaning, house washing, concrete degreasing & 24/7 emergency exterior cleaning in Denver, Lake Norman & Lake Hickory, NC. Call David Hudson: (704) 516-9509.",
       },
-      { name: "keywords", content: "Pressure Washing Mooresville NC, Pressure Washing Lake Norman NC, Power Washing Mooresville NC, Soft Washing Mooresville NC, House Washing Lake Norman, Roof Cleaning Mooresville NC, Concrete Cleaning Mooresville NC, Commercial Pressure Washing Mooresville NC, 24/7 Emergency Pressure Washing, Steam On Wheels NC" },
+      { name: "keywords", content: "Pressure Washing Denver NC, Pressure Washing Lake Norman NC, Pressure Washing Lake Hickory NC, Power Washing Denver NC, Soft Washing Lake Norman NC, House Washing Denver NC, Roof Cleaning Lake Hickory NC, Concrete Cleaning Denver NC, Commercial Pressure Washing Lake Norman NC, 24/7 Emergency Pressure Washing, Steam On Wheels NC" },
       { name: "author", content: "Steam On Wheels LLC" },
       { name: "geo.region", content: "US-NC" },
-      { name: "geo.placename", content: "Mooresville" },
-      { name: "geo.position", content: "35.5849;-80.8101" },
-      { name: "ICBM", content: "35.5849, -80.8101" },
+      { name: "geo.placename", content: "Denver, Lake Norman, Lake Hickory, NC" },
+      { name: "geo.position", content: "35.5312;-81.0298" },
+      { name: "ICBM", content: "35.5312, -81.0298" },
       { property: "og:site_name", content: "Steam On Wheels NC" },
-      { property: "og:title", content: "Steam On Wheels NC | #1 Pressure Washing & Exterior Cleaning" },
+      { property: "og:title", content: "Steam On Wheels NC | #1 Pressure Washing Denver, Lake Norman & Lake Hickory" },
       {
         property: "og:description",
         content:
-          "Licensed & Insured exterior cleaning specialists. 15+ years experience. 100% 5-star customer reviews. 24/7 emergency service available.",
+          "Licensed & Insured exterior cleaning specialists serving Denver, Lake Norman & Lake Hickory, NC. 15+ years experience. 100% 5-star customer reviews. 24/7 emergency service available.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
-      { name: "twitter:title", content: "Steam On Wheels NC | Pressure Washing & Soft Washing" },
-      { name: "twitter:description", content: "Commercial & Residential exterior pressure washing in Mooresville & Lake Norman NC." },
+      { name: "twitter:title", content: "Steam On Wheels NC | Pressure Washing Denver, Lake Norman & Lake Hickory" },
+      { name: "twitter:description", content: "Commercial & Residential exterior pressure washing in Denver, Lake Norman & Lake Hickory, NC." },
     ],
     links: [
       { rel: "icon", type: "image/png", href: "/favicon.png" },
@@ -147,33 +147,35 @@ const jsonLdSchema = {
         "longitude": -80.8101
       },
       "areaServed": [
+        { "@type": "City", "name": "Denver", "sameAs": "https://en.wikipedia.org/wiki/Denver,_North_Carolina" },
+        { "@type": "Place", "name": "Lake Norman", "sameAs": "https://en.wikipedia.org/wiki/Lake_Norman" },
+        { "@type": "Place", "name": "Lake Hickory", "sameAs": "https://en.wikipedia.org/wiki/Lake_Hickory" },
+        { "@type": "City", "name": "Hickory", "sameAs": "https://en.wikipedia.org/wiki/Hickory,_North_Carolina" },
+        { "@type": "City", "name": "Sherrills Ford" },
         { "@type": "City", "name": "Mooresville", "sameAs": "https://en.wikipedia.org/wiki/Mooresville,_North_Carolina" },
         { "@type": "City", "name": "Cornelius", "sameAs": "https://en.wikipedia.org/wiki/Cornelius,_North_Carolina" },
         { "@type": "City", "name": "Davidson", "sameAs": "https://en.wikipedia.org/wiki/Davidson,_North_Carolina" },
         { "@type": "City", "name": "Huntersville", "sameAs": "https://en.wikipedia.org/wiki/Huntersville,_North_Carolina" },
         { "@type": "City", "name": "Statesville", "sameAs": "https://en.wikipedia.org/wiki/Statesville,_North_Carolina" },
         { "@type": "City", "name": "Troutman", "sameAs": "https://en.wikipedia.org/wiki/Troutman,_North_Carolina" },
-        { "@type": "City", "name": "Denver", "sameAs": "https://en.wikipedia.org/wiki/Denver,_North_Carolina" },
-        { "@type": "City", "name": "Sherrills Ford" },
         { "@type": "Place", "name": "Mount Mourne" },
-        { "@type": "Place", "name": "Lake Norman" },
-        { "@type": "AdministrativeArea", "name": "Iredell County" },
-        { "@type": "AdministrativeArea", "name": "Mecklenburg County" },
+        { "@type": "AdministrativeArea", "name": "Lincoln County" },
         { "@type": "AdministrativeArea", "name": "Catawba County" },
-        { "@type": "AdministrativeArea", "name": "Lincoln County" }
+        { "@type": "AdministrativeArea", "name": "Iredell County" },
+        { "@type": "AdministrativeArea", "name": "Mecklenburg County" }
       ],
       "hasOfferCatalog": {
         "@type": "OfferCatalog",
         "name": "Pressure Washing & Exterior Cleaning Services",
         "itemListElement": [
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Pressure Washing Mooresville NC", "url": "https://steamonwheelsnc.com/services/pressure-washing" } },
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "House Washing Mooresville NC", "url": "https://steamonwheelsnc.com/services/house-washing" } },
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Soft Washing Mooresville NC", "url": "https://steamonwheelsnc.com/services/soft-washing" } },
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Roof Cleaning Mooresville NC", "url": "https://steamonwheelsnc.com/services/roof-cleaning" } },
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Concrete Cleaning Mooresville NC", "url": "https://steamonwheelsnc.com/services/concrete-cleaning" } },
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Driveway Cleaning Mooresville NC", "url": "https://steamonwheelsnc.com/services/driveway-cleaning" } },
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Commercial Pressure Washing Mooresville NC", "url": "https://steamonwheelsnc.com/services/commercial-pressure-washing" } },
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "24/7 Emergency Pressure Washing Mooresville NC", "url": "https://steamonwheelsnc.com/services/emergency-service" } }
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Pressure Washing Denver, Lake Norman & Lake Hickory NC", "url": "https://steamonwheelsnc.com/services/pressure-washing" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "House Washing Denver, Lake Norman & Lake Hickory NC", "url": "https://steamonwheelsnc.com/services/house-washing" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Soft Washing Denver, Lake Norman & Lake Hickory NC", "url": "https://steamonwheelsnc.com/services/soft-washing" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Roof Cleaning Denver, Lake Norman & Lake Hickory NC", "url": "https://steamonwheelsnc.com/services/roof-cleaning" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Concrete Cleaning Denver, Lake Norman & Lake Hickory NC", "url": "https://steamonwheelsnc.com/services/concrete-cleaning" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Driveway Cleaning Denver, Lake Norman & Lake Hickory NC", "url": "https://steamonwheelsnc.com/services/driveway-cleaning" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Commercial Pressure Washing Denver, Lake Norman & Lake Hickory NC", "url": "https://steamonwheelsnc.com/services/commercial-pressure-washing" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "24/7 Emergency Pressure Washing Denver & Lake Norman NC", "url": "https://steamonwheelsnc.com/services/emergency-service" } }
         ]
       },
       "founder": {

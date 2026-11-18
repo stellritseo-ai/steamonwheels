@@ -77,7 +77,7 @@ const steamDifference = [
   {
     icon: Award,
     title: "15 Years of Local Expertise",
-    desc: "We understand Mooresville red clay, humidity, and algae patterns, choosing the ideal temperature and solution for long-lasting results.",
+    desc: "We understand Denver, Lake Norman, and Lake Hickory red clay, humidity, and algae patterns, choosing the ideal temperature and solution for long-lasting results.",
   },
 ];
 
@@ -128,14 +128,17 @@ const concreteProcess = [
 ];
 
 const serviceTowns = [
+  "Denver, NC",
+  "Lake Norman",
+  "Lake Hickory",
+  "Sherrills Ford",
+  "Hickory",
   "Mooresville",
-  "Troutman",
-  "Statesville",
   "Cornelius",
   "Davidson",
   "Huntersville",
-  "Lake Norman",
-  "Denver, NC",
+  "Troutman",
+  "Statesville",
 ];
 
 const desktopPositions = [
@@ -246,7 +249,7 @@ export function ConcreteCleaningPage() {
             transition={{ duration: 0.8, delay: 0.3, ease: "easeOut" }}
             className="text-xs sm:text-sm md:text-base text-neutral-300 font-medium leading-relaxed max-w-2xl drop-shadow-[0_1px_4px_rgba(0,0,0,0.3)] text-center"
           >
-            First impressions start at the ground level. We use advanced commercial hot-water pressure washing and eco-friendly cleaning agents to dissolve years of oil, tire marks, grime, and algae from driveways and walkways across Mooresville.
+            First impressions start at the ground level. We use advanced commercial hot-water pressure washing and eco-friendly cleaning agents to dissolve years of oil, tire marks, grime, and algae from driveways and walkways across Denver, Lake Norman, and Lake Hickory.
           </motion.p>
 
           {/* CTAs */}
@@ -701,7 +704,7 @@ export function ConcreteCleaningPage() {
       <section className="py-12 bg-white border-b border-slate-100">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 text-center">
           <p className="text-xs font-extrabold uppercase tracking-widest text-slate-400 mb-4">
-            Serving Concrete Cleaning Clients Across Mooresville &amp; Lake Norman Region
+            Serving Concrete Cleaning Clients Across Denver, Lake Norman &amp; Lake Hickory Region
           </p>
           <div className="flex flex-wrap justify-center gap-3">
             {serviceTowns.map((town) => (
@@ -787,7 +790,7 @@ export function ConcreteCleaningPage() {
             transition={{ duration: 0.6, delay: 0.2 }}
             className="text-sm sm:text-base text-white/90 max-w-2xl leading-relaxed font-medium drop-shadow-[0_1px_6px_rgba(0,0,0,0.9)]"
           >
-            Don’t let stained concrete be the first thing you—or your visitors—see. We serve residential and commercial clients in Mooresville, Troutman, Statesville, Cornelius, Davidson, Huntersville, and throughout our 50-mile service area.
+            Don’t let stained concrete be the first thing you—or your visitors—see. We serve residential and commercial clients in Denver, Lake Norman, Lake Hickory, Sherrills Ford, Hickory, Mooresville, and throughout our 50-mile service area.
           </motion.p>
 
           <motion.div

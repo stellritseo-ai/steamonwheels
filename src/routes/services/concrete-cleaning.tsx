@@ -9,7 +9,7 @@ export const Route = createFileRoute("/services/concrete-cleaning")({
     meta: [
       { title: config.metaTitle },
       { name: "description", content: config.metaDescription },
-      { name: "keywords", content: "concrete cleaning Mooresville NC, concrete pressure washing Mooresville NC, patio cleaning Mooresville NC, sidewalk cleaning Mooresville NC, concrete cleaning Lake Norman NC, pool deck cleaning Mooresville" },
+      { name: "keywords", content: "concrete cleaning Denver NC, concrete pressure washing Lake Norman NC, concrete cleaning Lake Hickory NC, patio cleaning Denver NC, sidewalk cleaning Lake Norman, pool deck cleaning Lake Hickory" },
       { property: "og:title", content: config.metaTitle },
       { property: "og:description", content: config.metaDescription },
       { property: "og:type", content: "website" },

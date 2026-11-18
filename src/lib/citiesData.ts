@@ -34,6 +34,175 @@ export interface CityConfig {
 }
 
 export const citiesData: Record<string, CityConfig> = {
+  "denver-nc": {
+    slug: "/service-areas/denver-nc",
+    cityName: "Denver, NC",
+    county: "Lincoln County",
+    zipCodes: ["28037"],
+    h1Title: "Pressure Washing in Denver, NC",
+    metaTitle: "Pressure Washing Denver NC | Steam On Wheels",
+    metaDescription: "Top-rated pressure washing, soft house washing, roof cleaning & boat dock cleaning in Denver, NC & West Lake Norman. Call (704) 516-9509.",
+    primaryKeyword: "pressure washing Denver NC",
+    secondaryKeywords: [
+      "pressure washing Denver NC",
+      "house washing Denver NC",
+      "roof cleaning Denver NC",
+      "power washing Denver NC",
+      "soft washing Denver NC",
+      "concrete cleaning Denver NC",
+      "commercial pressure washing Denver NC"
+    ],
+    heroBadge: "Denver & West Lake Norman Specialists",
+    introDescription: "Steam On Wheels delivers top-quality pressure washing, soft roof cleaning, house washing, and dock washing for waterfront homes, Highway 16 subdivisions, and commercial properties in Denver, NC and across West Lake Norman.",
+    localCharacteristics: {
+      headline: "Denver & West Lake Norman Climate & Exterior Maintenance Factors",
+      points: [
+        "Denver's rapid growth along Highway 16 and the Lake Norman shoreline brings a mix of new construction red clay dust and persistent lakeside moisture.",
+        "West-facing waterfront properties receive intense afternoon sun combined with lake humidity, baking algae and atmospheric dust into siding and roofing materials.",
+        "Boat docks, seawalls, and shoreline decks in Denver neighborhoods like Sailview, Westport, and Verdict Ridge frequently develop slick green algae that creates safety hazards for families.",
+        "Strict HOA cleanliness standards across Denver subdivisions require spotless vinyl, Hardie board, brick siding, and bright driveways year-round."
+      ]
+    },
+    propertyTypesServed: [
+      { title: "Lakefront Homes & Docks", desc: "Gentle soft washing for lakeside multi-level residences, cedar decks, and composite boat docks." },
+      { title: "Highway 16 New Subdivisions", desc: "Post-construction red clay removal and exterior siding brightening for Sailview, Westport, and Verdict Ridge." },
+      { title: "Local Commercial Properties", desc: "Storefront washing, dumpster pad sanitization, and parking lot concrete degreasing along the NC-16 & NC-73 Denver business corridor." }
+    ],
+    servicesOffered: [
+      { title: "Soft Wash House Washing", href: "/services/house-washing", desc: "Gentle low-pressure cleaning for vinyl, Hardie board, stucco, and stone facades." },
+      { title: "Roof Cleaning", href: "/services/roof-cleaning", desc: "Safe chemical eradication of black algae streaks (Gloeocapsa magma) from shingles." },
+      { title: "Concrete & Dock Washing", href: "/services/concrete-cleaning", desc: "Removes slippery algae and NC red clay from driveways, patios, and dock surfaces." },
+      { title: "Commercial Pressure Washing", href: "/services/commercial-pressure-washing", desc: "Hot-water storefront, sidewalk, and dumpster pad degreasing for Denver businesses." }
+    ],
+    localFaqs: [
+      { q: "Do you service all areas of Denver, NC?", a: "Yes, we service all of Denver, Sailview, Westport, Verdict Ridge, Cowans Ford, and throughout eastern Lincoln County." },
+      { q: "Can you clean composite Trex decking and boat docks in Denver?", a: "Yes, we use specialized low-pressure soft wash detergents that sanitize composite decking and shoreline docks without scratching, splintering, or harming Lake Norman water." },
+      { q: "How do you remove red clay stains on Denver driveways?", a: "Our specialized iron-oxide reduction treatments combined with commercial rotary surface cleaners lift stubborn Carolina red clay without etching concrete." }
+    ],
+    neighboringCities: [
+      { name: "Lake Norman", href: "/service-areas/lake-norman-nc" },
+      { name: "Lake Hickory", href: "/service-areas/lake-hickory-nc" },
+      { name: "Sherrills Ford", href: "/service-areas/sherrills-ford-nc" },
+      { name: "Huntersville", href: "/service-areas/huntersville-nc" },
+      { name: "Mooresville", href: "/service-areas/mooresville-nc" }
+    ]
+  },
+
+  "lake-norman-nc": {
+    slug: "/service-areas/lake-norman-nc",
+    cityName: "Lake Norman, NC",
+    county: "Regional Lake Norman Area (Lincoln, Catawba, Iredell, Mecklenburg)",
+    zipCodes: ["28037", "28673", "28117", "28031", "28036", "28078"],
+    h1Title: "Pressure Washing in Lake Norman, NC",
+    metaTitle: "Pressure Washing Lake Norman NC | Steam On Wheels",
+    metaDescription: "Lake Norman's premier pressure washing & soft roof cleaning company. Safe house washing, dock washing & concrete cleaning. Call (704) 516-9509.",
+    primaryKeyword: "pressure washing Lake Norman NC",
+    secondaryKeywords: [
+      "power washing Lake Norman NC",
+      "house washing Lake Norman NC",
+      "roof cleaning Lake Norman NC",
+      "soft washing Lake Norman NC",
+      "concrete cleaning Lake Norman NC",
+      "commercial pressure washing Lake Norman NC",
+      "exterior cleaning Lake Norman NC"
+    ],
+    heroBadge: "Lakefront Cleaning Specialists",
+    introDescription: "Steam On Wheels delivers customized exterior pressure washing and gentle soft washing solutions for lakefront residences, estates, docks, and commercial businesses surrounding Lake Norman, North Carolina.",
+    localCharacteristics: {
+      headline: "The Unique Micro-Climate Challenges of Lake Norman Properties",
+      points: [
+        "Shoreline moisture, morning mist, and lake humidity accelerate the growth of green algae, black mildew, and aquatic spider webbing on siding, overhangs, and boat docks.",
+        "Waterfront homes feature high-end building materials—such as Brazilian hardwood decking, composite Trex docks, painted brick, and architectural shingles—that require delicate soft washing rather than high-pressure blasting.",
+        "Environmental stewardship is critical around Lake Norman: our 100% biodegradable cleansers and plant-safe protocols protect local waterways and shoreline ecology.",
+        "Frequent pollen dusting and atmospheric lake fallout leave film deposits on lakeside windows, patio glass railings, and screened porches."
+      ]
+    },
+    propertyTypesServed: [
+      { title: "Custom Lakefront Residences", desc: "Non-destructive soft washing for multi-story estates, cedar shake accents, stucco, and lakeside outdoor kitchens." },
+      { title: "Boat Docks, Piers & Gazebos", desc: "Algae, spider nest, and mildew removal from aluminum, composite, and treated wood boat docks without water contamination." },
+      { title: "Lakeside Marinas & Commercial Venues", desc: "Commercial pressure washing for boat clubs, waterfront dining patios, marina boardwalks, and rental facilities." },
+      { title: "HOA Communities & Townhome Enclaves", desc: "Multi-unit exterior maintenance programs for lakeside townhomes, condominiums, and clubhouse amenities." }
+    ],
+    servicesOffered: [
+      { title: "Soft Wash House Washing", href: "/services/house-washing", desc: "Gentle sanitization of siding, brick, and stucco without risk of water intrusion." },
+      { title: "Roof Algae Removal", href: "/services/roof-cleaning", desc: "Eliminates dark streaks on architectural shingles, preserving roof cooling efficiency." },
+      { title: "Concrete & Paver Cleaning", href: "/services/concrete-cleaning", desc: "Rotary washing of lakeside stone patios, pool decks, and entry driveways." },
+      { title: "Commercial Exterior Washing", href: "/services/commercial-pressure-washing", desc: "Keeps Lake Norman commercial and hospitality venues looking pristine." },
+      { title: "24/7 Emergency Dispatch", href: "/services/emergency-service", desc: "Fast exterior cleanup for storm debris, spills, or urgent event prep." }
+    ],
+    localFaqs: [
+      { q: "Is your cleaning solution safe for Lake Norman water?", a: "Yes. We use eco-friendly, biodegradable surfactants and adhere strictly to environmentally responsible cleaning protocols to protect the lake ecosystem." },
+      { q: "Do you clean boat docks and piers on Lake Norman?", a: "Yes. We clean boat docks, piers, seawalls, and gazebos, removing slippery green algae, spider webs, and bird droppings safely." },
+      { q: "How often should Lake Norman homes be washed?", a: "Due to persistent shoreline humidity, we recommend annual house washing and bi-annual dock cleaning to keep mildew and algae under control." },
+      { q: "Can you wash multi-story lake homes with high rooflines?", a: "Yes. Our commercial soft-wash systems can reach up to 4 stories safely from the ground, minimizing ladder use and protecting your roofing and gutters." }
+    ],
+    neighboringCities: [
+      { name: "Denver", href: "/service-areas/denver-nc" },
+      { name: "Lake Hickory", href: "/service-areas/lake-hickory-nc" },
+      { name: "Sherrills Ford", href: "/service-areas/sherrills-ford-nc" },
+      { name: "Cornelius", href: "/service-areas/cornelius-nc" },
+      { name: "Davidson", href: "/service-areas/davidson-nc" },
+      { name: "Mooresville", href: "/service-areas/mooresville-nc" }
+    ]
+  },
+
+  "lake-hickory-nc": {
+    slug: "/service-areas/lake-hickory-nc",
+    cityName: "Lake Hickory, NC",
+    county: "Catawba, Alexander & Caldwell Counties",
+    zipCodes: ["28601", "28603", "28638", "28681"],
+    h1Title: "Pressure Washing in Lake Hickory, NC",
+    metaTitle: "Pressure Washing Lake Hickory NC | Steam On Wheels",
+    metaDescription: "Premier pressure washing, soft house washing, roof cleaning & dock washing in Lake Hickory & Hickory, NC. Safe, licensed & insured. Call (704) 516-9509.",
+    primaryKeyword: "pressure washing Lake Hickory NC",
+    secondaryKeywords: [
+      "pressure washing Lake Hickory NC",
+      "pressure washing Hickory NC",
+      "house washing Lake Hickory NC",
+      "roof cleaning Lake Hickory NC",
+      "boat dock cleaning Lake Hickory NC",
+      "soft washing Hickory NC",
+      "concrete cleaning Hickory NC"
+    ],
+    heroBadge: "Lake Hickory & Catawba Valley Specialists",
+    introDescription: "Steam On Wheels delivers premier residential and commercial pressure washing, soft wash house cleaning, shingle-safe roof restoration, and waterfront dock washing for homeowners and businesses across Lake Hickory, Viewmont, Bethlehem, and Greater Hickory, NC.",
+    localCharacteristics: {
+      headline: "Why Lake Hickory Waterfront & Foothills Properties Need Specialized Care",
+      points: [
+        "Catawba River valley humidity and cool evening lake air along Lake Hickory coves accelerate heavy green algae, black mildew, and lichen growth on shaded siding, decks, and boat houses.",
+        "Foothills tree canopies across Viewmont, Bethlehem, and Granite Falls drop heavy oak tannins, pine needles, and spring yellow pollen that stain driveways, stone walkways, and roofs.",
+        "Gloeocapsa magma cyanobacteria thrives on Lake Hickory residential roofs, creating dark black streaks that shorten shingle lifespan and raise summer cooling costs.",
+        "High-value lakefront stone, cedar accents, Hardie board, and composite boat docks require calibrated low-pressure soft washing and biodegradable cleansers to protect shoreline water quality."
+      ]
+    },
+    propertyTypesServed: [
+      { title: "Lake Hickory Waterfront Homes & Boathouses", desc: "Gentle low-pressure soft washing for multi-level lakeside homes, boat houses, piers, and outdoor lakeside living areas." },
+      { title: "Hickory, Viewmont & Bethlehem Neighborhoods", desc: "Complete house washing, roof black-streak removal, and concrete driveway brightening for single-family homes." },
+      { title: "Commercial Storefronts & Industrial Parks", desc: "Hot-water degreasing, sidewalk gum removal, and warehouse facade washing across Hickory and US-321 / I-40 corridors." },
+      { title: "HOA Communities & Multi-Family Properties", desc: "Scheduled exterior cleaning for townhomes, condominiums, and community clubhouses around Lake Hickory." }
+    ],
+    servicesOffered: [
+      { title: "Soft Wash House Washing", href: "/services/house-washing", desc: "Eliminates green algae, cobwebs, and pollen from vinyl, brick, stone, and Hardie board siding." },
+      { title: "Roof Cleaning", href: "/services/roof-cleaning", desc: "ARMA-approved soft washing that safely eradicates black algae streaks and moss." },
+      { title: "Concrete & Driveway Cleaning", href: "/services/concrete-cleaning", desc: "Rotary surface cleaning for driveways, pool decks, retaining walls, and stone patios." },
+      { title: "Commercial Pressure Washing", href: "/services/commercial-pressure-washing", desc: "200°F hot-water washing for Hickory storefronts, restaurants, and dumpster pads." },
+      { title: "24/7 Emergency Service", href: "/services/emergency-service", desc: "Rapid response for commercial spills, graffiti removal, and storm debris cleanup." }
+    ],
+    localFaqs: [
+      { q: "Do you serve both the Catawba and Alexander County sides of Lake Hickory?", a: "Yes! Lake Hickory is well within our 50-mile service radius. We serve Viewmont, Hickory, Bethlehem, Taylorsville Road, Granite Falls, and all Lake Hickory shoreline communities." },
+      { q: "Are your soft washing solutions safe for Lake Hickory docks and shoreline plants?", a: "Yes. We use biodegradable detergents and follow strict plant pre-soaking and rinsing protocols to protect waterfront landscaping and the Lake Hickory ecosystem." },
+      { q: "Can you remove red clay and tree leaf stains from Hickory driveways?", a: "Yes. Our specialized stain treatments and 4,000 PSI commercial rotary surface cleaners lift stubborn Carolina red clay, oak tannin stains, and motor oil without striping concrete." },
+      { q: "How do I schedule a free estimate in Lake Hickory or Hickory, NC?", a: "Call owner David Hudson directly at (704) 516-9509 or submit our online Free Estimate form for fast, transparent pricing with zero hidden fees." }
+    ],
+    neighboringCities: [
+      { name: "Denver", href: "/service-areas/denver-nc" },
+      { name: "Lake Norman", href: "/service-areas/lake-norman-nc" },
+      { name: "Sherrills Ford", href: "/service-areas/sherrills-ford-nc" },
+      { name: "Statesville", href: "/service-areas/statesville-nc" },
+      { name: "Mooresville", href: "/service-areas/mooresville-nc" }
+    ]
+  },
+
   "mooresville-nc": {
     slug: "/service-areas/mooresville-nc",
     cityName: "Mooresville, NC",
@@ -88,64 +257,6 @@ export const citiesData: Record<string, CityConfig> = {
       { name: "Cornelius", href: "/service-areas/cornelius-nc" },
       { name: "Davidson", href: "/service-areas/davidson-nc" },
       { name: "Statesville", href: "/service-areas/statesville-nc" }
-    ]
-  },
-
-  "lake-norman-nc": {
-    slug: "/service-areas/lake-norman-nc",
-    cityName: "Lake Norman, NC",
-    county: "Regional Lake Norman Area (Mecklenburg, Iredell, Catawba, Lincoln)",
-    zipCodes: ["28117", "28031", "28036", "28078", "28037"],
-    h1Title: "Pressure Washing in Lake Norman, NC",
-    metaTitle: "Pressure Washing Lake Norman NC | Steam On Wheels",
-    metaDescription: "Lake Norman's premier pressure washing & soft roof cleaning company. Safe house washing, dock washing & concrete cleaning. Call (704) 516-9509.",
-    primaryKeyword: "pressure washing Lake Norman NC",
-    secondaryKeywords: [
-      "power washing Lake Norman NC",
-      "house washing Lake Norman NC",
-      "roof cleaning Lake Norman NC",
-      "soft washing Lake Norman NC",
-      "concrete cleaning Lake Norman NC",
-      "commercial pressure washing Lake Norman NC",
-      "exterior cleaning Lake Norman NC"
-    ],
-    heroBadge: "Lakefront Cleaning Specialists",
-    introDescription: "Steam On Wheels delivers customized exterior pressure washing and gentle soft washing solutions for lakefront residences, estates, docks, and commercial businesses surrounding Lake Norman, North Carolina.",
-    localCharacteristics: {
-      headline: "The Unique Micro-Climate Challenges of Lake Norman Properties",
-      points: [
-        "Shoreline moisture, morning mist, and lake humidity accelerate the growth of green algae, black mildew, and aquatic spider webbing on siding, overhangs, and boat docks.",
-        "Waterfront homes feature high-end building materials—such as Brazilian hardwood decking, composite Trex docks, painted brick, and architectural shingles—that require delicate soft washing rather than high-pressure blasting.",
-        "Environmental stewardship is critical around Lake Norman: our 100% biodegradable cleansers and plant-safe protocols protect local waterways and shoreline ecology.",
-        "Frequent pollen dusting and atmospheric lake fallout leave film deposits on lakeside windows, patio glass railings, and screened porches."
-      ]
-    },
-    propertyTypesServed: [
-      { title: "Custom Lakefront Residences", desc: "Non-destructive soft washing for multi-story estates, cedar shake accents, stucco, and lakeside outdoor kitchens." },
-      { title: "Boat Docks, Piers & Gazebos", desc: "Algae, spider nest, and mildew removal from aluminum, composite, and treated wood boat docks without water contamination." },
-      { title: "Lakeside Marinas & Commercial Venues", desc: "Commercial pressure washing for boat clubs, waterfront dining patios, marina boardwalks, and rental facilities." },
-      { title: "HOA Communities & Townhome Enclaves", desc: "Multi-unit exterior maintenance programs for lakeside townhomes, condominiums, and clubhouse amenities." }
-    ],
-    servicesOffered: [
-      { title: "Soft Wash House Washing", href: "/services/house-washing", desc: "Gentle sanitization of siding, brick, and stucco without risk of water intrusion." },
-      { title: "Roof Algae Removal", href: "/services/roof-cleaning", desc: "Eliminates dark streaks on architectural shingles, preserving roof cooling efficiency." },
-      { title: "Concrete & Paver Cleaning", href: "/services/concrete-cleaning", desc: "Rotary washing of lakeside stone patios, pool decks, and entry driveways." },
-      { title: "Commercial Exterior Washing", href: "/services/commercial-pressure-washing", desc: "Keeps Lake Norman commercial and hospitality venues looking pristine." },
-      { title: "24/7 Emergency Dispatch", href: "/services/emergency-service", desc: "Fast exterior cleanup for storm debris, spills, or urgent event prep." }
-    ],
-    localFaqs: [
-      { q: "Is your cleaning solution safe for Lake Norman water?", a: "Yes. We use eco-friendly, biodegradable surfactants and adhere strictly to environmentally responsible cleaning protocols to protect the lake ecosystem." },
-      { q: "Do you clean boat docks and piers on Lake Norman?", a: "Yes. We clean boat docks, piers, seawalls, and gazebos, removing slippery green algae, spider webs, and bird droppings safely." },
-      { q: "How often should Lake Norman homes be washed?", a: "Due to persistent shoreline humidity, we recommend annual house washing and bi-annual dock cleaning to keep mildew and algae under control." },
-      { q: "Can you wash multi-story lake homes with high rooflines?", a: "Yes. Our commercial soft-wash systems can reach up to 4 stories safely from the ground, minimizing ladder use and protecting your roofing and gutters." }
-    ],
-    neighboringCities: [
-      { name: "Mooresville", href: "/service-areas/mooresville-nc" },
-      { name: "Cornelius", href: "/service-areas/cornelius-nc" },
-      { name: "Davidson", href: "/service-areas/davidson-nc" },
-      { name: "Huntersville", href: "/service-areas/huntersville-nc" },
-      { name: "Denver", href: "/service-areas/denver-nc" },
-      { name: "Sherrills Ford", href: "/service-areas/sherrills-ford-nc" }
     ]
   },
 
@@ -384,55 +495,7 @@ export const citiesData: Record<string, CityConfig> = {
       { name: "Cornelius", href: "/service-areas/cornelius-nc" },
       { name: "Davidson", href: "/service-areas/davidson-nc" },
       { name: "Lake Norman", href: "/service-areas/lake-norman-nc" },
-      { name: "Mooresville", href: "/service-areas/mooresville-nc" }
-    ]
-  },
-
-  "denver-nc": {
-    slug: "/service-areas/denver-nc",
-    cityName: "Denver, NC",
-    county: "Lincoln County",
-    zipCodes: ["28037"],
-    h1Title: "Pressure Washing in Denver, NC",
-    metaTitle: "Pressure Washing Denver NC | Steam On Wheels",
-    metaDescription: "Professional pressure washing, soft house washing, roof cleaning & boat dock cleaning in Denver, NC. West Lake Norman. Call (704) 516-9509.",
-    primaryKeyword: "pressure washing Denver NC",
-    secondaryKeywords: [
-      "house washing Denver NC",
-      "roof cleaning Denver NC",
-      "power washing Denver NC",
-      "soft washing Denver NC",
-      "concrete cleaning Denver NC"
-    ],
-    heroBadge: "West Lake Norman Specialists",
-    introDescription: "Steam On Wheels delivers top-quality pressure washing, soft roof cleaning, and dock washing for waterfront homes, growing subdivisions, and commercial properties on the west side of Lake Norman in Denver, NC.",
-    localCharacteristics: {
-      headline: "West Lake Norman Climate & Exterior Maintenance Factors",
-      points: [
-        "Denver's rapid growth along Highway 16 and Lake Norman shoreline brings a mix of new construction red clay dust and persistent lakeside moisture.",
-        "West-facing waterfront properties receive intense afternoon sun combined with lake humidity, baking algae and atmospheric dust into siding and roofing materials.",
-        "Boat docks and shoreline decks in Denver frequently develop slick green algae that creates safety hazards for families."
-      ]
-    },
-    propertyTypesServed: [
-      { title: "Lakefront Homes & Docks", desc: "Gentle soft washing for lakeside multi-level residences, cedar decks, and composite docks." },
-      { title: "Highway 16 New Subdivisions", desc: "Post-construction clay removal and exterior siding brightening for newer developments." },
-      { title: "Local Commercial Properties", desc: "Storefront washing and parking lot concrete degreasing along the Denver business corridor." }
-    ],
-    servicesOffered: [
-      { title: "Soft Wash House Washing", href: "/services/house-washing", desc: "Gentle low-pressure cleaning for siding, stucco, and stone facades." },
-      { title: "Roof Cleaning", href: "/services/roof-cleaning", desc: "Safe chemical eradication of black algae streaks from shingles." },
-      { title: "Concrete & Dock Washing", href: "/services/concrete-cleaning", desc: "Removes slippery algae from concrete flatwork and dock surfaces." }
-    ],
-    localFaqs: [
-      { q: "Do you service all areas of Denver, NC?", a: "Yes, we service all of Denver, Sailview, Westport, and throughout eastern Lincoln County." },
-      { q: "Can you clean composite Trex decking in Denver?", a: "Yes, we use specialized low-pressure soft wash detergents that sanitize composite decking without scratching or fading." }
-    ],
-    neighboringCities: [
-      { name: "Lake Norman", href: "/service-areas/lake-norman-nc" },
-      { name: "Sherrills Ford", href: "/service-areas/sherrills-ford-nc" },
-      { name: "Mooresville", href: "/service-areas/mooresville-nc" },
-      { name: "Huntersville", href: "/service-areas/huntersville-nc" }
+      { name: "Denver", href: "/service-areas/denver-nc" }
     ]
   },
 
@@ -477,9 +540,10 @@ export const citiesData: Record<string, CityConfig> = {
       { q: "How do you remove spider webs from high second-story peaks?", a: "Our specialized soft-wash application and rinse systems safely clear spider webs, insect nests, and dirt from multi-story roof peaks." }
     ],
     neighboringCities: [
-      { name: "Mooresville", href: "/service-areas/mooresville-nc" },
       { name: "Denver", href: "/service-areas/denver-nc" },
-      { name: "Lake Norman", href: "/service-areas/lake-norman-nc" }
+      { name: "Lake Norman", href: "/service-areas/lake-norman-nc" },
+      { name: "Lake Hickory", href: "/service-areas/lake-hickory-nc" },
+      { name: "Mooresville", href: "/service-areas/mooresville-nc" }
     ]
   },
 

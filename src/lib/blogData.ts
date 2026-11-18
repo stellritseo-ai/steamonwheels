@@ -39,8 +39,8 @@ export const blogPosts: Record<string, BlogPost> = {
   "how-often-to-pressure-wash-house-nc": {
     slug: "/blog/how-often-to-pressure-wash-house-nc",
     title: "How Often Should You Pressure Wash Your House in North Carolina?",
-    metaTitle: "How Often to Pressure Wash a House in NC? | Lake Norman Cleaning Guide",
-    metaDescription: "Learn how often to wash your home in Mooresville & Lake Norman NC. Discover the effects of NC humidity, pollen season & shade on exterior siding.",
+    metaTitle: "How Often to Pressure Wash a House in NC? | Denver, Lake Norman & Lake Hickory Guide",
+    metaDescription: "Learn how often to wash your home in Denver, Lake Norman & Lake Hickory NC. Discover the effects of NC humidity, pollen season & shade on exterior siding.",
     category: "Residential Maintenance",
     readTime: "5 min read",
     publishDate: "2026-06-15",
@@ -61,7 +61,7 @@ export const blogPosts: Record<string, BlogPost> = {
       {
         heading: "The General Rule for North Carolina Homeowners",
         paragraphs: [
-          "For the vast majority of homeowners in Mooresville, Cornelius, Huntersville, and throughout the Lake Norman area, having your house professionally washed once a year is the golden standard.",
+          "For the vast majority of homeowners in Denver, Sherrills Ford, Lake Hickory, and throughout the Lake Norman area, having your house professionally washed once a year is the golden standard.",
           "North Carolina experiences high relative humidity from May through September, coupled with mild winters that allow mold and mildew to remain active nearly year-round. An annual wash removes harmful biological buildup before it permanently stains siding or damages exterior paint."
         ]
       },
@@ -91,9 +91,9 @@ export const blogPosts: Record<string, BlogPost> = {
       { title: "Concrete Driveway Cleaning", href: "/services/concrete-cleaning" }
     ],
     relatedCities: [
-      { name: "Mooresville, NC", href: "/service-areas/mooresville-nc" },
+      { name: "Denver, NC", href: "/service-areas/denver-nc" },
       { name: "Lake Norman, NC", href: "/service-areas/lake-norman-nc" },
-      { name: "Cornelius, NC", href: "/service-areas/cornelius-nc" }
+      { name: "Lake Hickory, NC", href: "/service-areas/lake-hickory-nc" }
     ]
   },
 
@@ -153,9 +153,9 @@ export const blogPosts: Record<string, BlogPost> = {
       { title: "Roof Washing", href: "/services/roof-cleaning" }
     ],
     relatedCities: [
-      { name: "Mooresville, NC", href: "/service-areas/mooresville-nc" },
-      { name: "Huntersville, NC", href: "/service-areas/huntersville-nc" },
-      { name: "Davidson, NC", href: "/service-areas/davidson-nc" }
+      { name: "Denver, NC", href: "/service-areas/denver-nc" },
+      { name: "Lake Norman, NC", href: "/service-areas/lake-norman-nc" },
+      { name: "Lake Hickory, NC", href: "/service-areas/lake-hickory-nc" }
     ]
   },
 
@@ -214,8 +214,8 @@ export const blogPosts: Record<string, BlogPost> = {
     ],
     relatedCities: [
       { name: "Lake Norman, NC", href: "/service-areas/lake-norman-nc" },
-      { name: "Mooresville, NC", href: "/service-areas/mooresville-nc" },
-      { name: "Sherrills Ford, NC", href: "/service-areas/sherrills-ford-nc" }
+      { name: "Denver, NC", href: "/service-areas/denver-nc" },
+      { name: "Lake Hickory, NC", href: "/service-areas/lake-hickory-nc" }
     ]
   },
 
@@ -268,8 +268,8 @@ export const blogPosts: Record<string, BlogPost> = {
       { title: "Commercial Pressure Washing", href: "/services/commercial-pressure-washing" }
     ],
     relatedCities: [
-      { name: "Mooresville, NC", href: "/service-areas/mooresville-nc" },
-      { name: "Troutman, NC", href: "/service-areas/troutman-nc" },
+      { name: "Denver, NC", href: "/service-areas/denver-nc" },
+      { name: "Lake Hickory, NC", href: "/service-areas/lake-hickory-nc" },
       { name: "Statesville, NC", href: "/service-areas/statesville-nc" }
     ]
   },
@@ -277,8 +277,8 @@ export const blogPosts: Record<string, BlogPost> = {
   "commercial-pressure-washing-lake-norman": {
     slug: "/blog/commercial-pressure-washing-lake-norman",
     title: "Commercial Pressure Washing: Why Lake Norman Businesses Need Regular Maintenance",
-    metaTitle: "Commercial Pressure Washing Guide for Lake Norman Businesses",
-    metaDescription: "Why commercial exterior pressure washing in Mooresville & Lake Norman NC protects business reputation, satisfies safety codes & prevents slip-and-fall liabilities.",
+    metaTitle: "Commercial Pressure Washing Guide for Lake Norman & Lake Hickory Businesses",
+    metaDescription: "Why commercial exterior pressure washing in Denver, Lake Norman & Lake Hickory NC protects business reputation, satisfies safety codes & prevents slip-and-fall liabilities.",
     category: "Commercial Property",
     readTime: "6 min read",
     publishDate: "2026-07-25",
@@ -299,7 +299,7 @@ export const blogPosts: Record<string, BlogPost> = {
       {
         heading: "The Business Case for Commercial Exterior Cleanliness",
         paragraphs: [
-          "In competitive commercial centers like Mooresville, Huntersville, and Cornelius, the exterior condition of your property sets customer expectations before they ever walk through the front door.",
+          "In competitive commercial centers like Denver, Hickory, and around Lake Norman and Lake Hickory, the exterior condition of your property sets customer expectations before they ever walk through the front door.",
           "Chewing gum on sidewalks, black grease spills outside restaurant kitchens, and stained building facades create an unkempt impression that directly impacts revenue and commercial tenant retention."
         ]
       },
@@ -329,38 +329,38 @@ export const blogPosts: Record<string, BlogPost> = {
       { title: "Concrete Cleaning", href: "/services/concrete-cleaning" }
     ],
     relatedCities: [
-      { name: "Mooresville, NC", href: "/service-areas/mooresville-nc" },
-      { name: "Huntersville, NC", href: "/service-areas/huntersville-nc" },
-      { name: "Statesville, NC", href: "/service-areas/statesville-nc" }
+      { name: "Denver, NC", href: "/service-areas/denver-nc" },
+      { name: "Lake Norman, NC", href: "/service-areas/lake-norman-nc" },
+      { name: "Lake Hickory, NC", href: "/service-areas/lake-hickory-nc" }
     ]
   },
 
   "how-much-does-pressure-washing-cost-mooresville-nc": {
     slug: "/blog/how-much-does-pressure-washing-cost-mooresville-nc",
-    title: "How Much Does Pressure Washing Cost in Mooresville & Lake Norman NC? (2026 Pricing Guide)",
-    metaTitle: "How Much Does Pressure Washing Cost in Mooresville NC? | 2026 Guide",
-    metaDescription: "Transparent 2026 exterior cleaning pricing for Mooresville & Lake Norman NC. Average costs for house washing, roof cleaning, and driveway pressure washing.",
+    title: "How Much Does Pressure Washing Cost in Denver, Lake Norman & Lake Hickory NC? (2026 Pricing Guide)",
+    metaTitle: "Pressure Washing Cost in Denver, Lake Norman & Lake Hickory NC | 2026 Guide",
+    metaDescription: "Transparent 2026 exterior cleaning pricing for Denver, Lake Norman & Lake Hickory NC. Average costs for house washing, roof cleaning, and driveway pressure washing.",
     category: "Cost & Pricing Guide",
     readTime: "6 min read",
     publishDate: "2026-08-10",
-    modifiedDate: "2026-10-08",
+    modifiedDate: "2026-11-18",
     heroImage: svcPressureWash,
-    excerpt: "Understand exact pricing factors for residential and commercial exterior cleaning across Lake Norman. From square footage to multi-service bundle discounts.",
+    excerpt: "Understand exact pricing factors for residential and commercial exterior cleaning across Denver, Lake Norman & Lake Hickory. From square footage to multi-service bundle discounts.",
     author: {
       name: "David Hudson",
       role: "Founder & Lead Technician, Steam On Wheels LLC"
     },
     keyTakeaways: [
-      "Average house soft washing in Mooresville ranges between $250 and $450 depending on square footage and stories.",
+      "Average house soft washing in Denver, Lake Norman & Lake Hickory ranges between $250 and $450 depending on square footage and stories.",
       "Shingle-safe soft wash roof cleaning generally costs between $350 and $700 depending on pitch and square footage.",
       "Concrete driveway pressure washing typically averages $150 to $300 for standard 2-to-3 car driveways.",
       "Bundling house washing, roof cleaning, and flatwork together yields substantial multi-service cost savings."
     ],
     contentSections: [
       {
-        heading: "Average Exterior Cleaning Costs in Lake Norman NC",
+        heading: "Average Exterior Cleaning Costs in Denver, Lake Norman & Lake Hickory NC",
         paragraphs: [
-          "When budgeting for exterior property maintenance in Mooresville, Cornelius, Davidson, or Huntersville, pricing is influenced by home size, surface material, organic buildup severity, and ease of access.",
+          "When budgeting for exterior property maintenance in Denver, Sherrills Ford, Lake Hickory, Hickory, or around Lake Norman, pricing is influenced by home size, surface material, organic buildup severity, and ease of access.",
           "Unlike cut-rate operators who use destructive high-pressure equipment with uncalibrated chemical mixtures, reputable licensed and insured professionals invest in commercial low-pressure soft-wash systems that protect your building materials."
         ]
       },
@@ -390,21 +390,21 @@ export const blogPosts: Record<string, BlogPost> = {
       { title: "Concrete Driveway Cleaning", href: "/services/concrete-cleaning" }
     ],
     relatedCities: [
-      { name: "Mooresville, NC", href: "/service-areas/mooresville-nc" },
+      { name: "Denver, NC", href: "/service-areas/denver-nc" },
       { name: "Lake Norman, NC", href: "/service-areas/lake-norman-nc" },
-      { name: "Cornelius, NC", href: "/service-areas/cornelius-nc" }
+      { name: "Lake Hickory, NC", href: "/service-areas/lake-hickory-nc" }
     ]
   },
 
   "best-time-of-year-to-pressure-wash-home-mooresville-nc": {
     slug: "/blog/best-time-of-year-to-pressure-wash-home-mooresville-nc",
-    title: "The Best Time of Year to Pressure Wash Your Home in Mooresville NC",
-    metaTitle: "Best Time of Year to Pressure Wash Your House in NC | Seasonal Guide",
-    metaDescription: "Discover the best season to pressure wash your home in Mooresville & Lake Norman NC. Spring post-pollen tips, summer prep & fall leaf stain prevention.",
+    title: "The Best Time of Year to Pressure Wash Your Home in Denver, Lake Norman & Lake Hickory NC",
+    metaTitle: "Best Time of Year to Pressure Wash Your House in Denver & Lake Norman NC",
+    metaDescription: "Discover the best season to pressure wash your home in Denver, Lake Norman & Lake Hickory NC. Spring post-pollen tips, summer prep & fall leaf stain prevention.",
     category: "Seasonal Maintenance",
     readTime: "5 min read",
     publishDate: "2026-08-20",
-    modifiedDate: "2026-10-08",
+    modifiedDate: "2026-11-18",
     heroImage: svcResidential,
     excerpt: "Timing your exterior wash correctly maximizes clean duration. Learn why late spring after pine pollen and early autumn are the two optimal washing windows in North Carolina.",
     author: {
@@ -439,17 +439,17 @@ export const blogPosts: Record<string, BlogPost> = {
       { title: "Driveway Cleaning", href: "/services/driveway-cleaning" }
     ],
     relatedCities: [
-      { name: "Mooresville, NC", href: "/service-areas/mooresville-nc" },
-      { name: "Davidson, NC", href: "/service-areas/davidson-nc" },
-      { name: "Huntersville, NC", href: "/service-areas/huntersville-nc" }
+      { name: "Denver, NC", href: "/service-areas/denver-nc" },
+      { name: "Lake Norman, NC", href: "/service-areas/lake-norman-nc" },
+      { name: "Lake Hickory, NC", href: "/service-areas/lake-hickory-nc" }
     ]
   },
 
   "dumpster-pad-cleaning-restaurants-lake-norman": {
     slug: "/blog/dumpster-pad-cleaning-restaurants-lake-norman",
-    title: "Commercial Dumpster Pad Cleaning: Health Codes & Safety for Lake Norman Restaurants",
-    metaTitle: "Commercial Dumpster Pad Cleaning Lake Norman NC | Restaurant Guide",
-    metaDescription: "Why 200°F hot-water power washing and degreasing of commercial dumpster enclosures in Mooresville & Lake Norman prevents pest infestations & health code violations.",
+    title: "Commercial Dumpster Pad Cleaning: Health Codes & Safety for Lake Norman & Lake Hickory Restaurants",
+    metaTitle: "Commercial Dumpster Pad Cleaning Denver, Lake Norman & Lake Hickory NC",
+    metaDescription: "Why 200°F hot-water power washing and degreasing of commercial dumpster enclosures in Denver, Lake Norman & Lake Hickory prevents pest infestations & health code violations.",
     category: "Commercial Property",
     readTime: "5 min read",
     publishDate: "2026-09-05",
@@ -470,7 +470,7 @@ export const blogPosts: Record<string, BlogPost> = {
       {
         heading: "The Danger of Neglected Restaurant Dumpster Enclosures",
         paragraphs: [
-          "In bustling commercial hubs like Mooresville, Birkdale Village in Huntersville, and downtown Davidson, restaurant exterior sanitation is critical for health code compliance and public reputation.",
+          "In bustling commercial hubs like Denver, Hickory, and lakeside dining corridors across Lake Norman and Lake Hickory, restaurant exterior sanitation is critical for health code compliance and public reputation.",
           "Cooking oil spills, food waste leaks, and beverage residue seep into porous concrete dumpster pads, creating breeding grounds for flies, maggots, roaches, and rodents while producing foul odors that drift toward customer patios."
         ]
       },
@@ -488,9 +488,9 @@ export const blogPosts: Record<string, BlogPost> = {
       { title: "Concrete Cleaning", href: "/services/concrete-cleaning" }
     ],
     relatedCities: [
-      { name: "Mooresville, NC", href: "/service-areas/mooresville-nc" },
-      { name: "Cornelius, NC", href: "/service-areas/cornelius-nc" },
-      { name: "Huntersville, NC", href: "/service-areas/huntersville-nc" }
+      { name: "Denver, NC", href: "/service-areas/denver-nc" },
+      { name: "Lake Norman, NC", href: "/service-areas/lake-norman-nc" },
+      { name: "Lake Hickory, NC", href: "/service-areas/lake-hickory-nc" }
     ]
   }
 };

@@ -9,7 +9,7 @@ export const Route = createFileRoute("/services/commercial-pressure-washing")({
     meta: [
       { title: config.metaTitle },
       { name: "description", content: config.metaDescription },
-      { name: "keywords", content: "commercial pressure washing Mooresville NC, commercial pressure washing Lake Norman NC, commercial power washing Mooresville NC, commercial exterior cleaning Mooresville NC, commercial building washing Mooresville NC, storefront pressure washing Mooresville NC, parking lot pressure washing Mooresville NC" },
+      { name: "keywords", content: "commercial pressure washing Denver NC, commercial pressure washing Lake Norman NC, commercial pressure washing Lake Hickory NC, commercial power washing Hickory NC, commercial exterior cleaning Denver NC, commercial building washing Lake Norman, storefront pressure washing Denver NC, parking lot pressure washing Lake Hickory NC" },
       { property: "og:title", content: config.metaTitle },
       { property: "og:description", content: config.metaDescription },
       { property: "og:type", content: "website" },

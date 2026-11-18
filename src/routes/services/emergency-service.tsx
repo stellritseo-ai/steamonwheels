@@ -9,7 +9,7 @@ export const Route = createFileRoute("/services/emergency-service")({
     meta: [
       { title: config.metaTitle },
       { name: "description", content: config.metaDescription },
-      { name: "keywords", content: "24/7 pressure washing Mooresville NC, emergency pressure washing Mooresville NC, 24 hour pressure washing Mooresville NC, emergency exterior cleaning Mooresville NC, 24/7 emergency exterior cleaning, emergency pressure washing near me, 24 hour pressure washing near me, emergency commercial cleaning Mooresville NC" },
+      { name: "keywords", content: "24/7 pressure washing Denver NC, emergency pressure washing Lake Norman NC, emergency pressure washing Lake Hickory NC, 24 hour pressure washing Denver NC, emergency exterior cleaning Lake Norman, 24/7 emergency exterior cleaning, emergency pressure washing near me, emergency commercial cleaning Denver NC" },
       { property: "og:title", content: config.metaTitle },
       { property: "og:description", content: config.metaDescription },
       { property: "og:type", content: "website" },

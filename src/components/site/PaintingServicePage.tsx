@@ -143,14 +143,17 @@ const paintingProcess = [
 ];
 
 const serviceTowns = [
+  "Denver, NC",
+  "Lake Norman",
+  "Lake Hickory",
+  "Sherrills Ford",
+  "Hickory",
   "Mooresville",
-  "Troutman",
-  "Statesville",
   "Cornelius",
   "Davidson",
   "Huntersville",
-  "Lake Norman",
-  "Denver, NC",
+  "Troutman",
+  "Statesville",
 ];
 
 const desktopPositions = [
@@ -690,7 +693,7 @@ export function PaintingServicePage() {
       <section className="py-12 bg-white border-b border-slate-100">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 text-center">
           <p className="text-xs font-extrabold uppercase tracking-widest text-slate-400 mb-4">
-            Serving Exterior Painting Clients Across Mooresville &amp; Surrounding Region
+            Serving Exterior Painting Clients Across Denver, Lake Norman &amp; Lake Hickory
           </p>
           <div className="flex flex-wrap justify-center gap-3">
             {serviceTowns.map((town) => (
@@ -776,7 +779,7 @@ export function PaintingServicePage() {
             transition={{ duration: 0.6, delay: 0.2 }}
             className="text-sm sm:text-base text-white/90 max-w-2xl leading-relaxed font-medium drop-shadow-[0_1px_6px_rgba(0,0,0,0.9)]"
           >
-            From crisp trim accenting to full-home color transformations, trust Steam On Wheels. Proudly serving Mooresville, Troutman, Statesville, Cornelius, Davidson, Huntersville, and the greater 50-mile region.
+            From crisp trim accenting to full-home color transformations, trust Steam On Wheels. Proudly serving Denver, Lake Norman, Lake Hickory, Sherrills Ford, Hickory, Mooresville, and the greater 50-mile region.
           </motion.p>
 
           <motion.div

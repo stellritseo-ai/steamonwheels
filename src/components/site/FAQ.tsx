@@ -24,7 +24,7 @@ const answerVariants = {
 const faqs = [
   {
     q: "What areas do you serve?",
-    a: "We proudly serve the Lake Norman region and surrounding areas in North Carolina, including Mooresville, Cornelius, Huntersville, Denver, Hickory, Statesville, Lincolnton, and more. If you're within 50 miles of Mooresville, we've got you covered!"
+    a: "We proudly serve Denver, Lake Norman, Lake Hickory, and surrounding areas in North Carolina, including Sherrills Ford, Hickory, Mooresville, Cornelius, Huntersville, Statesville, Lincolnton, and more within our 50-mile service radius!"
   },
   {
     q: "Are you licensed and insured?",

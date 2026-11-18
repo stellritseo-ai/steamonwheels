@@ -131,14 +131,17 @@ const sidingProcess = [
 ];
 
 const serviceTowns = [
+  "Denver, NC",
+  "Lake Norman",
+  "Lake Hickory",
+  "Sherrills Ford",
+  "Hickory",
   "Mooresville",
-  "Troutman",
-  "Statesville",
   "Cornelius",
   "Davidson",
   "Huntersville",
-  "Lake Norman",
-  "Denver, NC",
+  "Troutman",
+  "Statesville",
 ];
 
 const desktopPositions = [
@@ -511,7 +514,7 @@ export function SidingCleaningPage() {
           >
             <div className="inline-flex items-center gap-2 bg-white border border-slate-200/80 px-4 py-1.5 rounded-full shadow-sm mb-4">
               <span className="h-2 w-2 rounded-full bg-emerald-500 animate-pulse" />
-              <span className="text-[10px] sm:text-xs font-bold uppercase tracking-wider text-slate-700">Mooresville Homeowner Choice</span>
+              <span className="text-[10px] sm:text-xs font-bold uppercase tracking-wider text-slate-700">Lake Norman &amp; Lake Hickory Homeowner Choice</span>
             </div>
             <h2 className="text-slate-900 tracking-tight text-[30px] sm:text-[38px] md:text-[44px] leading-tight max-w-3xl mx-auto font-extrabold" style={{ fontWeight: 800 }}>
               Why Neighbors Trust <span className="text-[#0ea5e9]">Steam On Wheels</span>
@@ -699,7 +702,7 @@ export function SidingCleaningPage() {
       <section className="py-12 bg-white border-b border-slate-100">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 text-center">
           <p className="text-xs font-extrabold uppercase tracking-widest text-slate-400 mb-4">
-            Serving Siding &amp; Exterior Cleaning Clients Across Mooresville &amp; Surrounding Region
+            Serving Siding &amp; Exterior Cleaning Clients Across Denver, Lake Norman &amp; Lake Hickory
           </p>
           <div className="flex flex-wrap justify-center gap-3">
             {serviceTowns.map((town) => (
@@ -785,7 +788,7 @@ export function SidingCleaningPage() {
             transition={{ duration: 0.6, delay: 0.2 }}
             className="text-sm sm:text-base text-white/90 max-w-2xl leading-relaxed font-medium drop-shadow-[0_1px_6px_rgba(0,0,0,0.9)]"
           >
-            Don't let a dirty exterior hide your home's true character. Proudly serving Mooresville, Troutman, Statesville, Cornelius, Davidson, Huntersville, and our entire 50-mile service area.
+            Don't let a dirty exterior hide your home's true character. Proudly serving Denver, Lake Norman, Lake Hickory, Sherrills Ford, Hickory, Mooresville, and our entire 50-mile service area.
           </motion.p>
 
           <motion.div

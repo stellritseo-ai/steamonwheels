@@ -189,14 +189,17 @@ const commercialProtocol = [
 ];
 
 const serviceTowns = [
+  "Denver, NC",
+  "Lake Norman",
+  "Lake Hickory",
+  "Hickory",
+  "Sherrills Ford",
   "Mooresville",
   "Statesville",
   "Cornelius",
   "Davidson",
   "Huntersville",
-  "Lake Norman",
   "Troutman",
-  "Denver, NC",
 ];
 
 const desktopPositions = [
@@ -307,7 +310,7 @@ export function CommercialPage() {
             transition={{ duration: 0.8, delay: 0.3, ease: "easeOut" }}
             className="text-xs sm:text-sm md:text-base text-neutral-300 font-medium leading-relaxed max-w-2xl drop-shadow-[0_1px_4px_rgba(0,0,0,0.3)] text-center"
           >
-            First impressions are everything in business. Steam On Wheels is the trusted partner for commercial property owners and managers across Mooresville, NC. We deliver high-impact, professional-grade cleaning with 15 years of proven reliability.
+            First impressions are everything in business. Steam On Wheels is the trusted partner for commercial property owners and managers across Denver, Lake Norman, and Lake Hickory, NC. We deliver high-impact, professional-grade cleaning with 15 years of proven reliability.
           </motion.p>
 
           {/* CTAs */}
@@ -790,7 +793,7 @@ export function CommercialPage() {
       <section className="py-12 bg-white border-b border-slate-100">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 text-center">
           <p className="text-xs font-extrabold uppercase tracking-widest text-slate-400 mb-4">
-            Serving Commercial Clients Throughout Mooresville &amp; Surrounding Region
+            Serving Commercial Clients Throughout Denver, Lake Norman &amp; Lake Hickory
           </p>
           <div className="flex flex-wrap justify-center gap-3">
             {serviceTowns.map((town) => (
@@ -876,7 +879,7 @@ export function CommercialPage() {
             transition={{ duration: 0.6, delay: 0.2 }}
             className="text-sm sm:text-base text-white/90 max-w-2xl leading-relaxed font-medium drop-shadow-[0_1px_6px_rgba(0,0,0,0.9)]"
           >
-            A clean property is a direct reflection of your business standards. Let Steam On Wheels handle the exterior maintenance so you can focus on running your business. We serve commercial clients throughout the Mooresville region, including Statesville, Cornelius, Davidson, and Huntersville.
+            A clean property is a direct reflection of your business standards. Let Steam On Wheels handle the exterior maintenance so you can focus on running your business. We serve commercial clients throughout Denver, Lake Norman, Lake Hickory, Hickory, Statesville, and Mooresville.
           </motion.p>
 
           <motion.div
