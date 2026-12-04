@@ -18,10 +18,10 @@ export const Route = createFileRoute("/driveway-cleaning")({
           "200°F hot water stain degreasing for driveways, concrete & asphalt. 15+ years experience. Call David Hudson: (704) 516-9509.",
       },
       { property: "og:type", content: "website" },
-      { property: "og:url", content: "https://www.steamonwheelsnc.com/driveway-cleaning" },
+      { property: "og:url", content: "https://www.steamonwheelsnc.com/services/driveway-cleaning" },
       { name: "twitter:card", content: "summary_large_image" },
     ],
-    links: [{ rel: "canonical", href: "https://www.steamonwheelsnc.com/driveway-cleaning" }],
+    links: [{ rel: "canonical", href: "https://www.steamonwheelsnc.com/services/driveway-cleaning" }],
   }),
   component: DrivewayCleaningRoute,
 });

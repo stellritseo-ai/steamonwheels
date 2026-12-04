@@ -18,10 +18,10 @@ export const Route = createFileRoute("/commercial")({
           "Elevate your business image with industrial hot-water power washing. Fully licensed, insured, COI available. Call David Hudson: (704) 516-9509.",
       },
       { property: "og:type", content: "website" },
-      { property: "og:url", content: "https://www.steamonwheelsnc.com/commercial" },
+      { property: "og:url", content: "https://www.steamonwheelsnc.com/services/commercial-pressure-washing" },
       { name: "twitter:card", content: "summary_large_image" },
     ],
-    links: [{ rel: "canonical", href: "https://www.steamonwheelsnc.com/commercial" }],
+    links: [{ rel: "canonical", href: "https://www.steamonwheelsnc.com/services/commercial-pressure-washing" }],
   }),
   component: CommercialRoute,
 });

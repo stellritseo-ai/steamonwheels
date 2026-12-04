@@ -181,7 +181,7 @@ export function ConcreteCleaningPage() {
   return (
     <div className="w-full bg-background overflow-hidden">
       <PageSeoSchema
-        path="/concrete-cleaning"
+        path="/services/concrete-cleaning"
         name="Concrete, Sidewalk & Patio Cleaning | Huntersville, Davidson & Lake Norman NC"
         description="Flatwork, sidewalk, patio, and pool deck concrete cleaning in Huntersville, Davidson, Maiden, Lincoln County, Mooresville, and Lake Norman, NC."
         breadcrumbName="Concrete Cleaning"

@@ -18,10 +18,10 @@ export const Route = createFileRoute("/roof-washing")({
           "Protect your roof investment with 100% shingle-safe soft washing. Zero high-pressure damage. Call David Hudson: (704) 516-9509.",
       },
       { property: "og:type", content: "website" },
-      { property: "og:url", content: "https://www.steamonwheelsnc.com/roof-washing" },
+      { property: "og:url", content: "https://www.steamonwheelsnc.com/services/roof-cleaning" },
       { name: "twitter:card", content: "summary_large_image" },
     ],
-    links: [{ rel: "canonical", href: "https://www.steamonwheelsnc.com/roof-washing" }],
+    links: [{ rel: "canonical", href: "https://www.steamonwheelsnc.com/services/roof-cleaning" }],
   }),
   component: RoofWashingRoute,
 });

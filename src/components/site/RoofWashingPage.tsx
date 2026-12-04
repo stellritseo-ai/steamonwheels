@@ -190,7 +190,7 @@ export function RoofWashingPage() {
   return (
     <div className="w-full bg-background overflow-hidden">
       <PageSeoSchema
-        path="/roof-washing"
+        path="/services/roof-cleaning"
         name="Soft Wash Roof Cleaning | Huntersville, Davidson, Maiden & Lincoln County NC"
         description="Low-pressure roof soft washing removing black streaks, moss, and lichen without shingle damage across Huntersville, Davidson, Maiden, Lincoln County, and Mooresville, NC."
         breadcrumbName="Roof Washing"

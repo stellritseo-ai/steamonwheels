@@ -18,10 +18,10 @@ export const Route = createFileRoute("/siding-cleaning")({
           "Reveal the true beauty of your home's exterior with soft-wash siding cleaning. 15+ years experience, licensed & insured. Call David Hudson: (704) 516-9509.",
       },
       { property: "og:type", content: "website" },
-      { property: "og:url", content: "https://www.steamonwheelsnc.com/siding-cleaning" },
+      { property: "og:url", content: "https://www.steamonwheelsnc.com/services/house-washing" },
       { name: "twitter:card", content: "summary_large_image" },
     ],
-    links: [{ rel: "canonical", href: "https://www.steamonwheelsnc.com/siding-cleaning" }],
+    links: [{ rel: "canonical", href: "https://www.steamonwheelsnc.com/services/house-washing" }],
   }),
   component: SidingCleaningRoute,
 });

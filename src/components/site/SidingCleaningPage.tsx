@@ -184,7 +184,7 @@ export function SidingCleaningPage() {
   return (
     <div className="w-full bg-background overflow-hidden">
       <PageSeoSchema
-        path="/siding-cleaning"
+        path="/services/house-washing"
         name="Exterior Siding & House Soft Washing | Huntersville, Davidson & Lake Norman NC"
         description="Safe low-pressure soft wash house siding cleaning for vinyl, brick, stucco, and Hardie board across Huntersville, Davidson, Maiden, Lincoln County, and Mooresville, NC."
         breadcrumbName="Siding Cleaning"

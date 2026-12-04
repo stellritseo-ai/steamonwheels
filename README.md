@@ -172,4 +172,4 @@
 - **Service Areas Hub & 13 Location Pages (14)**: `/service-areas`, `/service-areas/huntersville-nc`, `/service-areas/davidson-nc`, `/service-areas/maiden-nc`, `/service-areas/lincoln-county-nc`, `/service-areas/mooresville-nc`, `/service-areas/lake-norman-nc`, `/service-areas/denver-nc`, `/service-areas/lake-hickory-nc`, `/service-areas/cornelius-nc`, `/service-areas/troutman-nc`, `/service-areas/statesville-nc`, `/service-areas/sherrills-ford-nc`, `/service-areas/mount-mourne-nc`
 - **Blog Hub & Guides (9)**: `/blog` + all 8 local maintenance articles
 
-*(Note: Alternate landing routes `/residential`, `/commercial`, `/roof-washing`, `/siding-cleaning`, `/driveway-cleaning`, and `/concrete-cleaning` remain live and self-canonicalized to avoid breaking any external links while preventing sitemap signal dilution alongside `/services/*`.)*
+*(Note: Alternate legacy landing routes `/roof-washing`, `/siding-cleaning`, `/driveway-cleaning`, `/concrete-cleaning`, and `/commercial` remain live to avoid broken links and point their `<link rel="canonical">` and `og:url` cleanly to the primary `/services/*` pages; `/residential` remains self-canonicalized.)*

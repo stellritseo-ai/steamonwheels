@@ -18,10 +18,10 @@ export const Route = createFileRoute("/concrete-cleaning")({
           "Erase stubborn engine oil stains, tire scuffs, and algae from concrete surfaces with hot-water pressure washing. Call David Hudson: (704) 516-9509.",
       },
       { property: "og:type", content: "website" },
-      { property: "og:url", content: "https://www.steamonwheelsnc.com/concrete-cleaning" },
+      { property: "og:url", content: "https://www.steamonwheelsnc.com/services/concrete-cleaning" },
       { name: "twitter:card", content: "summary_large_image" },
     ],
-    links: [{ rel: "canonical", href: "https://www.steamonwheelsnc.com/concrete-cleaning" }],
+    links: [{ rel: "canonical", href: "https://www.steamonwheelsnc.com/services/concrete-cleaning" }],
   }),
   component: ConcreteCleaningRoute,
 });

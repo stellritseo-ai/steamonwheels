@@ -196,7 +196,7 @@ export function DrivewayCleaningPage() {
   return (
     <div className="w-full bg-background overflow-hidden">
       <PageSeoSchema
-        path="/driveway-cleaning"
+        path="/services/driveway-cleaning"
         name="Driveway Pressure Washing | Huntersville, Davidson, Maiden & Lincoln County NC"
         description="Rotary driveway pressure washing erasing black algae, motor oil, and Carolina red clay in Huntersville, Davidson, Maiden, Lincoln County, and Mooresville, NC."
         breadcrumbName="Driveway Cleaning"

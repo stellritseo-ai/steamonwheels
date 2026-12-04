@@ -242,7 +242,7 @@ export function CommercialPage() {
   return (
     <div className="w-full bg-background overflow-hidden">
       <PageSeoSchema
-        path="/commercial"
+        path="/services/commercial-pressure-washing"
         name="Commercial Pressure Washing & Building Washing | Huntersville, Davidson & Lincoln County NC"
         description="Commercial exterior building washing, storefront cleaning, parking lot degreasing, and HOA exterior maintenance across Huntersville, Davidson, Maiden, Lincoln County, and Mooresville, NC."
         breadcrumbName="Commercial Services"
