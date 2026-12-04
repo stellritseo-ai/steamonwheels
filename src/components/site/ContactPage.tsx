@@ -2,6 +2,7 @@ import { useState, FormEvent } from "react";
 import { motion } from "framer-motion";
 import { Nav } from "./Nav";
 import { Footer } from "./Footer";
+import { PageSeoSchema } from "./PageSeoSchema";
 import heroVideo from "@/assets/hero.mp4";
 import serviceHouseImg from "@/assets/service-house.jpg";
 import {
@@ -26,6 +27,11 @@ import {
   AlertCircle,
   ExternalLink,
 } from "lucide-react";
+import {
+  BotProtectionFields,
+  submitContactForm,
+  useBotProtection,
+} from "./BotProtectionFields";
 
 /* ── FAQ Item Component ───────────────────────────────────────────── */
 function FaqItem({ question, answer }: { question: string; answer: string }) {
@@ -142,35 +148,41 @@ export function ContactPage() {
   };
 
   const [loading, setLoading] = useState(false);
+  const [submitError, setSubmitError] = useState<string | null>(null);
+  const botProtection = useBotProtection();
 
   const handleSubmit = async (e: FormEvent) => {
     e.preventDefault();
     setLoading(true);
-    try {
-      await fetch("https://formsubmit.co/ajax/eva@stellrit.com", {
-        method: "POST",
-        headers: {
-          "Content-Type": "application/json",
-          Accept: "application/json",
-        },
-        body: JSON.stringify({
-          ...formData,
-          services: formData.services.join(", "),
-          _subject: `New Steam On Wheels Contact Form from ${formData.name || 'Website Visitor'}`,
-          _template: "table",
-        }),
-      });
+    setSubmitError(null);
+
+    const result = await submitContactForm({
+      ...formData,
+      formSource: "Contact Page Estimate Form",
+      services: formData.services.join(", "),
+      website: botProtection.honeypot,
+      botToken: botProtection.botToken,
+      botAnswer: botProtection.botAnswer,
+    });
+
+    if (result.ok) {
       setSubmitted(true);
-    } catch (err) {
-      console.error("FormSubmit Error:", err);
-      setSubmitted(true);
-    } finally {
-      setLoading(false);
+      void botProtection.refreshChallenge();
+    } else {
+      setSubmitError(result.error);
+      void botProtection.refreshChallenge();
     }
+    setLoading(false);
   };
 
   return (
     <div className="w-full bg-background overflow-hidden">
+      <PageSeoSchema
+        path="/contact"
+        name="Contact Steam On Wheels LLC | Huntersville, Davidson, Maiden & Lake Norman NC"
+        description="Contact David Hudson at (704) 516-9509 for free estimates on residential and commercial pressure washing in Huntersville, Davidson, Maiden, Lincoln County, Mooresville, and Lake Norman, NC."
+        breadcrumbName="Contact"
+      />
       <Nav />
 
       {/* ═══════════════════════════════════════════════════════════
@@ -542,13 +554,22 @@ export function ContactPage() {
                     />
                   </div>
 
+                  <BotProtectionFields state={botProtection} />
+
+                  {submitError && (
+                    <div className="rounded-xl border border-red-200 bg-red-50 px-4 py-3 text-xs font-semibold text-red-700">
+                      {submitError}
+                    </div>
+                  )}
+
                   {/* Submit Button */}
                   <button
                     type="submit"
-                    className="w-full rounded-full bg-gradient-to-r from-[#0ea5e9] to-[#0284c7] hover:opacity-95 py-4 text-white text-xs sm:text-sm font-bold uppercase tracking-wider hover:scale-[1.01] active:scale-[0.99] transition-all duration-300 shadow-lg shadow-[#0ea5e9]/30 flex items-center justify-center gap-2"
+                    disabled={loading}
+                    className="w-full rounded-full bg-gradient-to-r from-[#0ea5e9] to-[#0284c7] hover:opacity-95 py-4 text-white text-xs sm:text-sm font-bold uppercase tracking-wider hover:scale-[1.01] active:scale-[0.99] transition-all duration-300 shadow-lg shadow-[#0ea5e9]/30 flex items-center justify-center gap-2 disabled:opacity-50 cursor-pointer"
                   >
                     <Send className="w-4 h-4" />
-                    <span>SUBMIT ESTIMATE REQUEST</span>
+                    <span>{loading ? "SENDING REQUEST..." : "SUBMIT ESTIMATE REQUEST"}</span>
                   </button>
                 </form>
               )}

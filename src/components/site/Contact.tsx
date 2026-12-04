@@ -9,6 +9,11 @@ import {
   CheckCircle2,
   ShieldCheck,
 } from "lucide-react";
+import {
+  BotProtectionFields,
+  submitContactForm,
+  useBotProtection,
+} from "./BotProtectionFields";
 
 const TinyDropletIcon = () => (
   <svg className="w-3.5 h-3.5 text-[#0ea5e9] fill-[#0ea5e9] shrink-0" viewBox="0 0 24 24">
@@ -19,33 +24,32 @@ const TinyDropletIcon = () => (
 export function Contact() {
   const [submitted, setSubmitted] = useState(false);
   const [loading, setLoading] = useState(false);
+  const [submitError, setSubmitError] = useState<string | null>(null);
+  const botProtection = useBotProtection();
 
   const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
     setLoading(true);
+    setSubmitError(null);
     const formData = new FormData(e.currentTarget);
     const data = Object.fromEntries(formData.entries());
 
-    try {
-      await fetch("https://formsubmit.co/ajax/eva@stellrit.com", {
-        method: "POST",
-        headers: {
-          "Content-Type": "application/json",
-          Accept: "application/json",
-        },
-        body: JSON.stringify({
-          ...data,
-          _subject: `New Steam On Wheels Inquiry from ${data.name || 'Website Visitor'}`,
-          _template: "table",
-        }),
-      });
+    const result = await submitContactForm({
+      ...data,
+      formSource: "Homepage Quote Form",
+      website: botProtection.honeypot,
+      botToken: botProtection.botToken,
+      botAnswer: botProtection.botAnswer,
+    });
+
+    if (result.ok) {
       setSubmitted(true);
-    } catch (err) {
-      console.error("FormSubmit Error:", err);
-      setSubmitted(true); // fall back to thank you message
-    } finally {
-      setLoading(false);
+      void botProtection.refreshChallenge();
+    } else {
+      setSubmitError(result.error);
+      void botProtection.refreshChallenge();
     }
+    setLoading(false);
   };
 
   return (
@@ -210,6 +214,14 @@ export function Contact() {
                       />
                     </div>
                   </div>
+
+                  <BotProtectionFields state={botProtection} />
+
+                  {submitError && (
+                    <div className="rounded-xl border border-red-200 bg-red-50 px-4 py-3 text-xs font-semibold text-red-700">
+                      {submitError}
+                    </div>
+                  )}
 
                   <motion.button
                     whileHover={{ scale: 1.02 }}

@@ -23,7 +23,8 @@ export function Partners() {
               <div key={index} className="flex justify-center items-center h-12 w-28 shrink-0">
                 <img
                   src={logo}
-                  alt={`Certification Logo ${index + 1}`}
+                  alt={`Steam On Wheels Licensed and Insured Certification Badge ${(index % logos.length) + 1}`}
+                  loading="lazy"
                   className="max-h-full max-w-full object-contain filter grayscale opacity-60 hover:grayscale-0 hover:opacity-100 transition-all duration-300 cursor-pointer mix-blend-multiply"
                 />
               </div>

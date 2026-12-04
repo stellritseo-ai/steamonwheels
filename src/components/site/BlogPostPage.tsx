@@ -29,26 +29,27 @@ export function BlogPostPage({ post }: { post: BlogPost }) {
     "@type": "Article",
     "headline": post.title,
     "description": post.metaDescription,
-    "image": `https://steamonwheelsnc.com${post.heroImage}`,
+    "image": `https://www.steamonwheelsnc.com${post.heroImage}`,
     "datePublished": post.publishDate,
     "dateModified": post.modifiedDate,
     "author": {
       "@type": "Person",
       "name": post.author.name,
       "jobTitle": post.author.role,
-      "url": "https://steamonwheelsnc.com/about"
+      "url": "https://www.steamonwheelsnc.com/about"
     },
     "publisher": {
       "@type": "Organization",
-      "name": "Steam On Wheels NC",
+      "@id": "https://www.steamonwheelsnc.com/#organization",
+      "name": "Steam On Wheels LLC",
       "logo": {
         "@type": "ImageObject",
-        "url": "https://steamonwheelsnc.com/favicon.png"
+        "url": "https://www.steamonwheelsnc.com/favicon.png"
       }
     },
     "mainEntityOfPage": {
       "@type": "WebPage",
-      "@id": `https://steamonwheelsnc.com${post.slug}`
+      "@id": `https://www.steamonwheelsnc.com${post.slug}`
     }
   };
 

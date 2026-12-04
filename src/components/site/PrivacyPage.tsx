@@ -42,7 +42,7 @@ export function PrivacyPage() {
               Steam On Wheels, LLC ("Steam On Wheels," "we," "our," or "us"), headquartered at 107 Kase Ct, Mooresville, NC 28115, is committed to respecting and protecting the privacy of our website visitors, residential customers, and commercial clients throughout North Carolina.
             </p>
             <p>
-              This Privacy Policy explains how we collect, use, disclose, and safeguard your personal information when you visit our website at <a href="https://steamonwheelsnc.com/" className="text-sky-400 hover:underline">steamonwheelsnc.com</a>, request a pressure washing or exterior cleaning estimate, or communicate with our team.
+              This Privacy Policy explains how we collect, use, disclose, and safeguard your personal information when you visit our website at <a href="https://www.steamonwheelsnc.com/" className="text-sky-400 hover:underline">www.steamonwheelsnc.com</a>, request a pressure washing or exterior cleaning estimate, or communicate with our team.
             </p>
           </section>
 

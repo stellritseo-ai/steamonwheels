@@ -4,28 +4,28 @@ import { BlogHubPage } from "@/components/site/BlogHubPage";
 export const Route = createFileRoute("/blog/")({
   head: () => ({
     meta: [
-      { title: "Exterior Cleaning & Pressure Washing Blog | Steam On Wheels NC" },
+      { title: "Exterior Cleaning & Pressure Washing Blog | Steam On Wheels LLC" },
       {
         name: "description",
         content:
-          "Read expert exterior cleaning guides, soft washing tips & maintenance advice for homeowners & businesses in Denver, Lake Norman & Lake Hickory, NC.",
+          "Exterior cleaning guides, soft washing tips & maintenance advice for Huntersville, Davidson, Maiden, Lincoln County, Mooresville & Lake Norman NC.",
       },
       {
         name: "keywords",
         content:
-          "Pressure Washing Blog NC, Soft Washing Tips Denver NC, Roof Cleaning Guide Lake Norman, Lake Hickory Exterior Cleaning Tips, Driveway Pressure Washing Advice",
+          "Pressure Washing Blog NC, Soft Washing Huntersville NC, Roof Cleaning Davidson NC, Exterior Cleaning Maiden NC, Driveway Cleaning Lincoln County NC",
       },
-      { property: "og:title", content: "Exterior Cleaning & Pressure Washing Blog | Steam On Wheels NC" },
+      { property: "og:title", content: "Exterior Cleaning & Pressure Washing Blog | Steam On Wheels LLC" },
       {
         property: "og:description",
         content:
-          "Helpful exterior cleaning guides and local North Carolina maintenance advice by 15+ year expert David Hudson.",
+          "Helpful exterior cleaning guides and North Carolina maintenance advice for Huntersville, Davidson, Maiden, Lincoln County & Mooresville homeowners.",
       },
       { property: "og:type", content: "website" },
-      { property: "og:url", content: "https://steamonwheelsnc.com/blog" },
+      { property: "og:url", content: "https://www.steamonwheelsnc.com/blog" },
       { name: "twitter:card", content: "summary_large_image" },
     ],
-    links: [{ rel: "canonical", href: "https://steamonwheelsnc.com/blog" }],
+    links: [{ rel: "canonical", href: "https://www.steamonwheelsnc.com/blog" }],
   }),
   component: BlogHubRoute,
 });

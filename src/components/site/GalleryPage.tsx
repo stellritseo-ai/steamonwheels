@@ -2,6 +2,7 @@ import { useState, useMemo, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { Nav } from "./Nav";
 import { Footer } from "./Footer";
+import { PageSeoSchema } from "./PageSeoSchema";
 
 // Hero static video
 import heroVideo from "@/assets/hero.mp4";
@@ -214,6 +215,12 @@ export function GalleryPage() {
 
   return (
     <div className="w-full bg-background overflow-x-hidden font-sans">
+      <PageSeoSchema
+        path="/gallery"
+        name="Before & After Pressure Washing Gallery | Steam On Wheels LLC"
+        description="Browse residential and commercial pressure washing, soft roof cleaning, house washing, and concrete restoration project photos across Lake Norman, Huntersville, Davidson, and Mooresville, NC."
+        breadcrumbName="Gallery"
+      />
       <Nav />
 
       {/* ═══════════════════════════════════════════════════════════

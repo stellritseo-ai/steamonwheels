@@ -14,6 +14,7 @@ import {
 import { Nav } from "./Nav";
 import { Footer } from "./Footer";
 import { Breadcrumbs } from "./Breadcrumbs";
+import { PageSeoSchema } from "./PageSeoSchema";
 import { blogPosts } from "@/lib/blogData";
 
 export function BlogHubPage() {
@@ -29,6 +30,12 @@ export function BlogHubPage() {
 
   return (
     <div className="min-h-screen bg-slate-950 text-slate-100 selection:bg-sky-500 selection:text-white">
+      <PageSeoSchema
+        path="/blog"
+        name="Exterior Cleaning & Pressure Washing Blog | Steam On Wheels LLC"
+        description="Exterior cleaning guides, soft washing tips, roof care, and maintenance advice for Huntersville, Davidson, Maiden, Lincoln County, Mooresville, and Lake Norman, NC."
+        breadcrumbName="Blog & Guides"
+      />
       <Nav />
       <Breadcrumbs items={breadcrumbs} className="pt-24 lg:pt-28" />
 

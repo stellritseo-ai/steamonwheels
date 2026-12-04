@@ -1,6 +1,7 @@
-# Robots.txt for Steam On Wheels NC - https://steamonwheelsnc.com
+# Robots.txt for Steam On Wheels LLC - https://www.steamonwheelsnc.com
 User-agent: *
 Allow: /
+Disallow: /api/
 
 # Sitemap Location
-Sitemap: https://steamonwheelsnc.com/sitemap.xml
+Sitemap: https://www.steamonwheelsnc.com/sitemap.xml

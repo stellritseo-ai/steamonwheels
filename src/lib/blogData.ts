@@ -91,9 +91,12 @@ export const blogPosts: Record<string, BlogPost> = {
       { title: "Concrete Driveway Cleaning", href: "/services/concrete-cleaning" }
     ],
     relatedCities: [
-      { name: "Denver, NC", href: "/service-areas/denver-nc" },
-      { name: "Lake Norman, NC", href: "/service-areas/lake-norman-nc" },
-      { name: "Lake Hickory, NC", href: "/service-areas/lake-hickory-nc" }
+      { name: "Huntersville, NC", href: "/service-areas/huntersville-nc" },
+      { name: "Davidson, NC", href: "/service-areas/davidson-nc" },
+      { name: "Maiden, NC", href: "/service-areas/maiden-nc" },
+      { name: "Lincoln County, NC", href: "/service-areas/lincoln-county-nc" },
+      { name: "Mooresville, NC", href: "/service-areas/mooresville-nc" },
+      { name: "Lake Norman, NC", href: "/service-areas/lake-norman-nc" }
     ]
   },
 
@@ -153,9 +156,11 @@ export const blogPosts: Record<string, BlogPost> = {
       { title: "Roof Washing", href: "/services/roof-cleaning" }
     ],
     relatedCities: [
-      { name: "Denver, NC", href: "/service-areas/denver-nc" },
-      { name: "Lake Norman, NC", href: "/service-areas/lake-norman-nc" },
-      { name: "Lake Hickory, NC", href: "/service-areas/lake-hickory-nc" }
+      { name: "Huntersville, NC", href: "/service-areas/huntersville-nc" },
+      { name: "Davidson, NC", href: "/service-areas/davidson-nc" },
+      { name: "Maiden, NC", href: "/service-areas/maiden-nc" },
+      { name: "Mooresville, NC", href: "/service-areas/mooresville-nc" },
+      { name: "Lake Norman, NC", href: "/service-areas/lake-norman-nc" }
     ]
   },
 
@@ -214,8 +219,9 @@ export const blogPosts: Record<string, BlogPost> = {
     ],
     relatedCities: [
       { name: "Lake Norman, NC", href: "/service-areas/lake-norman-nc" },
-      { name: "Denver, NC", href: "/service-areas/denver-nc" },
-      { name: "Lake Hickory, NC", href: "/service-areas/lake-hickory-nc" }
+      { name: "Huntersville, NC", href: "/service-areas/huntersville-nc" },
+      { name: "Davidson, NC", href: "/service-areas/davidson-nc" },
+      { name: "Lincoln County, NC", href: "/service-areas/lincoln-county-nc" }
     ]
   },
 
@@ -268,9 +274,10 @@ export const blogPosts: Record<string, BlogPost> = {
       { title: "Commercial Pressure Washing", href: "/services/commercial-pressure-washing" }
     ],
     relatedCities: [
-      { name: "Denver, NC", href: "/service-areas/denver-nc" },
-      { name: "Lake Hickory, NC", href: "/service-areas/lake-hickory-nc" },
-      { name: "Statesville, NC", href: "/service-areas/statesville-nc" }
+      { name: "Huntersville, NC", href: "/service-areas/huntersville-nc" },
+      { name: "Maiden, NC", href: "/service-areas/maiden-nc" },
+      { name: "Lincoln County, NC", href: "/service-areas/lincoln-county-nc" },
+      { name: "Denver, NC", href: "/service-areas/denver-nc" }
     ]
   },
 
@@ -329,9 +336,11 @@ export const blogPosts: Record<string, BlogPost> = {
       { title: "Concrete Cleaning", href: "/services/concrete-cleaning" }
     ],
     relatedCities: [
-      { name: "Denver, NC", href: "/service-areas/denver-nc" },
-      { name: "Lake Norman, NC", href: "/service-areas/lake-norman-nc" },
-      { name: "Lake Hickory, NC", href: "/service-areas/lake-hickory-nc" }
+      { name: "Huntersville, NC", href: "/service-areas/huntersville-nc" },
+      { name: "Davidson, NC", href: "/service-areas/davidson-nc" },
+      { name: "Maiden, NC", href: "/service-areas/maiden-nc" },
+      { name: "Lincoln County, NC", href: "/service-areas/lincoln-county-nc" },
+      { name: "Mooresville, NC", href: "/service-areas/mooresville-nc" }
     ]
   },
 
@@ -390,9 +399,12 @@ export const blogPosts: Record<string, BlogPost> = {
       { title: "Concrete Driveway Cleaning", href: "/services/concrete-cleaning" }
     ],
     relatedCities: [
-      { name: "Denver, NC", href: "/service-areas/denver-nc" },
-      { name: "Lake Norman, NC", href: "/service-areas/lake-norman-nc" },
-      { name: "Lake Hickory, NC", href: "/service-areas/lake-hickory-nc" }
+      { name: "Huntersville, NC", href: "/service-areas/huntersville-nc" },
+      { name: "Davidson, NC", href: "/service-areas/davidson-nc" },
+      { name: "Maiden, NC", href: "/service-areas/maiden-nc" },
+      { name: "Lincoln County, NC", href: "/service-areas/lincoln-county-nc" },
+      { name: "Mooresville, NC", href: "/service-areas/mooresville-nc" },
+      { name: "Lake Norman, NC", href: "/service-areas/lake-norman-nc" }
     ]
   },
 
@@ -439,9 +451,11 @@ export const blogPosts: Record<string, BlogPost> = {
       { title: "Driveway Cleaning", href: "/services/driveway-cleaning" }
     ],
     relatedCities: [
-      { name: "Denver, NC", href: "/service-areas/denver-nc" },
-      { name: "Lake Norman, NC", href: "/service-areas/lake-norman-nc" },
-      { name: "Lake Hickory, NC", href: "/service-areas/lake-hickory-nc" }
+      { name: "Huntersville, NC", href: "/service-areas/huntersville-nc" },
+      { name: "Davidson, NC", href: "/service-areas/davidson-nc" },
+      { name: "Maiden, NC", href: "/service-areas/maiden-nc" },
+      { name: "Lincoln County, NC", href: "/service-areas/lincoln-county-nc" },
+      { name: "Mooresville, NC", href: "/service-areas/mooresville-nc" }
     ]
   },
 

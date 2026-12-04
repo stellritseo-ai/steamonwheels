@@ -2,6 +2,7 @@ import { useState } from "react";
 import { motion } from "framer-motion";
 import { Nav } from "./Nav";
 import { Footer } from "./Footer";
+import { PageSeoSchema } from "./PageSeoSchema";
 import heroVideo from "@/assets/hero.mp4";
 import serviceHouseImg from "@/assets/service-house.jpg";
 import {
@@ -229,6 +230,12 @@ export function ReviewsPage() {
 
   return (
     <div className="w-full bg-background overflow-hidden">
+      <PageSeoSchema
+        path="/reviews"
+        name="Customer Reviews | Steam On Wheels Pressure Washing NC"
+        description="Verified customer testimonials for Steam On Wheels LLC across Huntersville, Davidson, Maiden, Lincoln County, Mooresville, and Lake Norman, NC."
+        breadcrumbName="Reviews"
+      />
       <style>{STYLES}</style>
       <Nav />
 

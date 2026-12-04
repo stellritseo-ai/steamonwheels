@@ -5,6 +5,8 @@ import {
   MapPin,
   Clock,
   ArrowRight,
+  Globe,
+  Star,
 } from "lucide-react";
 import logoImg from "@/assets/logo.png";
 
@@ -24,8 +26,9 @@ const InstagramIcon = (props: React.SVGProps<SVGSVGElement>) => (
 );
 
 const socials = [
-  { icon: FacebookIcon, href: "#", label: "Facebook" },
-  { icon: InstagramIcon, href: "#", label: "Instagram" },
+  { icon: FacebookIcon, href: "https://www.facebook.com/profile.php?id=100064479438290", label: "Steam On Wheels Facebook" },
+  { icon: Globe, href: "https://share.google/osHal5obvrAlqrysa", label: "Steam On Wheels Google Profile" },
+  { icon: Star, href: "https://www.yelp.com/biz/steam-on-wheels-maiden", label: "Steam On Wheels Yelp Profile" },
 ];
 
 const quickLinks = [
@@ -52,14 +55,16 @@ const servicesLinks = [
 
 const serviceAreaLinks = [
   { label: "All Service Areas", href: "/service-areas" },
-  { label: "Denver, NC", href: "/service-areas/denver-nc" },
-  { label: "Lake Norman, NC", href: "/service-areas/lake-norman-nc" },
-  { label: "Lake Hickory, NC", href: "/service-areas/lake-hickory-nc" },
-  { label: "Sherrills Ford, NC", href: "/service-areas/sherrills-ford-nc" },
-  { label: "Mooresville, NC", href: "/service-areas/mooresville-nc" },
-  { label: "Cornelius, NC", href: "/service-areas/cornelius-nc" },
-  { label: "Davidson, NC", href: "/service-areas/davidson-nc" },
   { label: "Huntersville, NC", href: "/service-areas/huntersville-nc" },
+  { label: "Davidson, NC", href: "/service-areas/davidson-nc" },
+  { label: "Maiden, NC", href: "/service-areas/maiden-nc" },
+  { label: "Lincoln County, NC", href: "/service-areas/lincoln-county-nc" },
+  { label: "Mooresville, NC", href: "/service-areas/mooresville-nc" },
+  { label: "Lake Norman, NC", href: "/service-areas/lake-norman-nc" },
+  { label: "Denver, NC", href: "/service-areas/denver-nc" },
+  { label: "Cornelius, NC", href: "/service-areas/cornelius-nc" },
+  { label: "Sherrills Ford, NC", href: "/service-areas/sherrills-ford-nc" },
+  { label: "Lake Hickory, NC", href: "/service-areas/lake-hickory-nc" },
   { label: "Troutman, NC", href: "/service-areas/troutman-nc" },
   { label: "Statesville, NC", href: "/service-areas/statesville-nc" },
   { label: "Mount Mourne, NC", href: "/service-areas/mount-mourne-nc" },
@@ -89,7 +94,7 @@ export function Footer() {
             </div>
 
             <p className="mt-6 text-xs sm:text-sm text-slate-400 leading-relaxed font-semibold">
-              Premium exterior cleaning, hot-water pressure washing, and gentle soft washing across Denver, Lake Norman, Lake Hickory, and surrounding North Carolina communities. Licensed, insured, and owner-operated.
+              Premium exterior cleaning, hot-water pressure washing, and gentle soft washing across Huntersville, Davidson, Maiden, Lincoln County, Mooresville, and Lake Norman, NC. Licensed, insured, and owner-operated.
             </p>
 
             {/* Socials row */}
@@ -100,6 +105,8 @@ export function Footer() {
                   whileHover={{ y: -4, scale: 1.05, backgroundColor: "rgba(14, 165, 233, 0.15)", borderColor: "rgba(14, 165, 233, 0.3)" }}
                   whileTap={{ scale: 0.95 }}
                   href={href}
+                  target="_blank"
+                  rel="noopener noreferrer"
                   aria-label={label}
                   className="grid place-items-center h-10 w-10 rounded-xl bg-slate-900/60 border border-slate-800 text-slate-400 hover:text-white transition-colors shadow-sm"
                 >

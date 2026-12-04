@@ -2,6 +2,7 @@ import { useState, FormEvent } from "react";
 import { motion } from "framer-motion";
 import { Nav } from "./Nav";
 import { Footer } from "./Footer";
+import { PageSeoSchema } from "./PageSeoSchema";
 import heroVideo from "@/assets/hero.mp4";
 import serviceHouseImg from "@/assets/service-house.jpg";
 import {
@@ -26,6 +27,11 @@ import {
   Building2,
   Zap,
 } from "lucide-react";
+import {
+  BotProtectionFields,
+  submitContactForm,
+  useBotProtection,
+} from "./BotProtectionFields";
 
 /* ── Data ─────────────────────────────────────────────────────────── */
 const whyChooseEstimate = [
@@ -141,36 +147,43 @@ export function EstimatePage() {
   };
 
   const [loading, setLoading] = useState(false);
+  const [submitError, setSubmitError] = useState<string | null>(null);
+  const botProtection = useBotProtection();
 
   const handleSubmit = async (e: FormEvent) => {
     e.preventDefault();
     setLoading(true);
-    try {
-      await fetch("https://formsubmit.co/ajax/eva@stellrit.com", {
-        method: "POST",
-        headers: {
-          "Content-Type": "application/json",
-          Accept: "application/json",
-        },
-        body: JSON.stringify({
-          ...formData,
-          services: formData.services.join(", "),
-          surfaces: formData.surfaces.join(", "),
-          _subject: `Free Estimate Request from ${formData.name || 'Website Visitor'}`,
-          _template: "table",
-        }),
-      });
+    setSubmitError(null);
+
+    const result = await submitContactForm({
+      ...formData,
+      name: formData.fullName,
+      formSource: "Detailed Free Estimate Form",
+      services: formData.services.join(", "),
+      surfaces: formData.surfaces.join(", "),
+      website: botProtection.honeypot,
+      botToken: botProtection.botToken,
+      botAnswer: botProtection.botAnswer,
+    });
+
+    if (result.ok) {
       setSubmitted(true);
-    } catch (err) {
-      console.error("FormSubmit Error:", err);
-      setSubmitted(true);
-    } finally {
-      setLoading(false);
+      void botProtection.refreshChallenge();
+    } else {
+      setSubmitError(result.error);
+      void botProtection.refreshChallenge();
     }
+    setLoading(false);
   };
 
   return (
     <div className="w-full bg-background overflow-hidden">
+      <PageSeoSchema
+        path="/estimate"
+        name="Free Pressure Washing Estimate | Huntersville, Davidson, Maiden & Lincoln County NC"
+        description="Request a free estimate for pressure washing, soft washing, roof cleaning, driveway cleaning, or commercial exterior cleaning across Huntersville, Davidson, Maiden, Lincoln County, Mooresville, and Lake Norman."
+        breadcrumbName="Free Estimate"
+      />
       <Nav />
 
       {/* ═══════════════════════════════════════════════════════════
@@ -720,13 +733,22 @@ export function EstimatePage() {
                 </div>
               </div>
 
+              <BotProtectionFields state={botProtection} />
+
+              {submitError && (
+                <div className="rounded-xl border border-red-200 bg-red-50 px-4 py-3 text-xs font-semibold text-red-700">
+                  {submitError}
+                </div>
+              )}
+
               {/* Submit Button */}
               <button
                 type="submit"
-                className="w-full rounded-full bg-gradient-to-r from-[#0ea5e9] to-[#0284c7] hover:opacity-95 py-4 text-white text-xs sm:text-sm font-bold uppercase tracking-wider hover:scale-[1.01] active:scale-[0.99] transition-all duration-300 shadow-xl shadow-[#0ea5e9]/30 flex items-center justify-center gap-2"
+                disabled={loading}
+                className="w-full rounded-full bg-gradient-to-r from-[#0ea5e9] to-[#0284c7] hover:opacity-95 py-4 text-white text-xs sm:text-sm font-bold uppercase tracking-wider hover:scale-[1.01] active:scale-[0.99] transition-all duration-300 shadow-xl shadow-[#0ea5e9]/30 flex items-center justify-center gap-2 disabled:opacity-50 cursor-pointer"
               >
                 <Send className="w-4 h-4" />
-                <span>SEND MY FREE ESTIMATE REQUEST</span>
+                <span>{loading ? "SENDING ESTIMATE REQUEST..." : "SEND MY FREE ESTIMATE REQUEST"}</span>
               </button>
 
               <p className="text-[11px] text-slate-400 text-center font-medium">

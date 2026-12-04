@@ -24,7 +24,7 @@ const answerVariants = {
 const faqs = [
   {
     q: "What areas do you serve?",
-    a: "We proudly serve Denver, Lake Norman, Lake Hickory, and surrounding areas in North Carolina, including Sherrills Ford, Hickory, Mooresville, Cornelius, Huntersville, Statesville, Lincolnton, and more within our 50-mile service radius!"
+    a: "We proudly serve Huntersville, Davidson, Maiden, Lincoln County, Mooresville, and the Lake Norman region, along with Denver, Cornelius, Sherrills Ford, Statesville, Troutman, and Lake Hickory within our 50-mile service radius!"
   },
   {
     q: "Are you licensed and insured?",
@@ -86,7 +86,7 @@ export function FAQ() {
             <div className="w-full aspect-[16/7] rounded-xl overflow-hidden border border-neutral-200/60 shadow-[0_2px_12px_rgba(0,0,0,0.06)] group">
               <img
                 src={svcPressureWash}
-                alt="Pressure washing service"
+                alt="Steam On Wheels pressure washing and soft washing concrete and house siding in North Carolina"
                 className="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.03]"
                 loading="lazy"
               />

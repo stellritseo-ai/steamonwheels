@@ -2,6 +2,7 @@ import { useState } from "react";
 import { motion } from "framer-motion";
 import { Nav } from "./Nav";
 import { Footer } from "./Footer";
+import { PageSeoSchema } from "./PageSeoSchema";
 import heroVideo from "@/assets/hero.mp4";
 import serviceHouseImg from "@/assets/service-house.jpg";
 import beforeImg from "@/assets/before.jpg";
@@ -195,6 +196,13 @@ const STYLES = `
 export function PaintingServicePage() {
   return (
     <div className="w-full bg-background overflow-hidden">
+      <PageSeoSchema
+        path="/painting-service"
+        name="Exterior Painting & Wash Prep | Huntersville, Davidson, Maiden & Lake Norman NC"
+        description="Exterior house painting, deck staining prep, and pressure wash surface preparation across Huntersville, Davidson, Maiden, Lincoln County, and Mooresville, NC."
+        breadcrumbName="Exterior Painting"
+        serviceName="Exterior Painting & Surface Prep"
+      />
       <style>{STYLES}</style>
       <Nav />
 
@@ -283,7 +291,7 @@ export function PaintingServicePage() {
               <span>Call: (704) 516-9509</span>
             </a>
             <a
-              href="#contact"
+              href="/estimate"
               className="inline-flex items-center justify-center gap-1.5 rounded-full border border-white/20 bg-white/5 backdrop-blur-md px-5 sm:px-7 py-3 sm:py-3.5 text-white text-[10px] sm:text-xs font-bold uppercase tracking-wider hover:bg-white hover:text-neutral-900 hover:scale-[1.03] active:scale-[0.98] transition-all duration-300 w-full sm:w-auto"
             >
               <span>Get Free Estimate</span>

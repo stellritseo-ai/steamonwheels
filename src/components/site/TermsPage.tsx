@@ -39,7 +39,7 @@ export function TermsPage() {
               1. Acceptance of Terms
             </h2>
             <p>
-              By accessing or using the website of Steam On Wheels, LLC (<a href="https://steamonwheelsnc.com/" className="text-sky-400 hover:underline">steamonwheelsnc.com</a>), requesting a quote, or hiring our team for residential or commercial exterior cleaning, pressure washing, soft washing, or painting prep services, you agree to be bound by the following terms and conditions.
+              By accessing or using the website of Steam On Wheels, LLC (<a href="https://www.steamonwheelsnc.com/" className="text-sky-400 hover:underline">www.steamonwheelsnc.com</a>), requesting a quote, or hiring our team for residential or commercial exterior cleaning, pressure washing, soft washing, or painting prep services, you agree to be bound by the following terms and conditions.
             </p>
           </section>
 

@@ -23,6 +23,7 @@ import {
 import { Nav } from "./Nav";
 import { Footer } from "./Footer";
 import { Breadcrumbs } from "./Breadcrumbs";
+import { PageSeoSchema } from "./PageSeoSchema";
 import heroImg from "@/assets/hero.jpg";
 import heroVideo from "@/assets/hero.mp4";
 import svcPressureWash from "@/assets/svc-pressure-wash.png";
@@ -147,6 +148,12 @@ export function ServicesHubPage() {
 
   return (
     <div className="min-h-screen bg-slate-950 text-slate-100 selection:bg-sky-500 selection:text-white">
+      <PageSeoSchema
+        path="/services"
+        name="Exterior Cleaning & Pressure Washing Services | Huntersville, Davidson, Maiden & Lake Norman NC"
+        description="Explore residential and commercial pressure washing, soft washing, house washing, roof cleaning, and concrete cleaning in Huntersville, Davidson, Maiden, Lincoln County, and Mooresville, NC."
+        breadcrumbName="Services"
+      />
       <Nav />
       <Breadcrumbs items={breadcrumbItems} className="pt-24 lg:pt-28" />
 
@@ -165,12 +172,12 @@ export function ServicesHubPage() {
             <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight text-white leading-tight mb-6">
               Professional Pressure Washing &amp; Exterior Cleaning Services in{" "}
               <span className="text-transparent bg-clip-text bg-gradient-to-r from-sky-400 to-blue-500">
-                Denver, Lake Norman &amp; Lake Hickory, NC
+                Huntersville, Davidson, Maiden &amp; Lincoln County, NC
               </span>
             </h1>
 
             <p className="text-base sm:text-lg text-slate-300 font-normal leading-relaxed mb-8">
-              Steam On Wheels provides industrial-grade hot water pressure washing, manufacturer-approved soft roof washing, house washing, concrete restoration, and 24/7 emergency exterior cleaning. Owned and operated by David Hudson with 15+ years of hands-on expertise.
+              Steam On Wheels delivers industrial hot-water pressure washing, gentle soft house washing, ARMA-compliant roof cleaning, concrete &amp; driveway restoration, deck &amp; fence cleaning, and commercial building washing across Huntersville, Davidson, Maiden, Lincoln County, Mooresville, and Lake Norman.
             </p>
 
             <div className="flex flex-wrap items-center gap-4">

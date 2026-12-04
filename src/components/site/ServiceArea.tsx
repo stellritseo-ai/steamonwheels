@@ -4,19 +4,20 @@ import { MapPin, Shield, ArrowRight } from "lucide-react";
 import { Link } from "@tanstack/react-router";
 
 const areasData = [
-  { name: "Denver, NC", x: "38%", y: "52%", primary: true, href: "/service-areas/denver-nc" },
+  { name: "Huntersville, NC", x: "62%", y: "72%", primary: true, href: "/service-areas/huntersville-nc" },
+  { name: "Davidson, NC", x: "60%", y: "64%", primary: true, href: "/service-areas/davidson-nc" },
+  { name: "Maiden, NC", x: "26%", y: "38%", primary: true, href: "/service-areas/maiden-nc" },
+  { name: "Lincoln County, NC", x: "22%", y: "58%", primary: true, href: "/service-areas/lincoln-county-nc" },
+  { name: "Mooresville, NC", x: "55%", y: "45%", primary: true, href: "/service-areas/mooresville-nc" },
   { name: "Lake Norman, NC", x: "48%", y: "50%", primary: true, href: "/service-areas/lake-norman-nc" },
-  { name: "Lake Hickory, NC", x: "18%", y: "26%", primary: true, href: "/service-areas/lake-hickory-nc" },
-  { name: "Sherrills Ford, NC", x: "42%", y: "38%", href: "/service-areas/sherrills-ford-nc" },
-  { name: "Mooresville, NC", x: "55%", y: "45%", href: "/service-areas/mooresville-nc" },
+  { name: "Denver, NC", x: "38%", y: "52%", href: "/service-areas/denver-nc" },
   { name: "Cornelius, NC", x: "58%", y: "58%", href: "/service-areas/cornelius-nc" },
-  { name: "Davidson, NC", x: "60%", y: "65%", href: "/service-areas/davidson-nc" },
-  { name: "Huntersville, NC", x: "62%", y: "72%", href: "/service-areas/huntersville-nc" },
+  { name: "Sherrills Ford, NC", x: "42%", y: "38%", href: "/service-areas/sherrills-ford-nc" },
+  { name: "Lake Hickory, NC", x: "18%", y: "26%", href: "/service-areas/lake-hickory-nc" },
   { name: "Troutman, NC", x: "53%", y: "30%", href: "/service-areas/troutman-nc" },
   { name: "Statesville, NC", x: "50%", y: "20%", href: "/service-areas/statesville-nc" },
   { name: "Mount Mourne, NC", x: "56%", y: "52%", href: "/service-areas/mount-mourne-nc" },
-  { name: "Lincoln County", x: "22%", y: "58%", href: "/service-areas" },
-  { name: "Catawba County", x: "18%", y: "38%", href: "/service-areas" },
+  { name: "Catawba County", x: "20%", y: "32%", href: "/service-areas" },
   { name: "Iredell County", x: "52%", y: "25%", href: "/service-areas" },
   { name: "Mecklenburg County", x: "64%", y: "78%", href: "/service-areas" },
 ];
@@ -44,10 +45,10 @@ export function ServiceArea() {
               className="text-[#0F172A] leading-tight tracking-tight capitalize text-[29px] lg:text-[40px]"
               style={{ fontWeight: 800, marginBottom: "10px" }}
             >
-              Proudly Serving <span className="text-[#0ea5e9]">Denver, Lake Norman &amp; Lake Hickory</span>
+              Proudly Serving <span className="text-[#0ea5e9]">Huntersville, Davidson, Maiden, Lincoln County &amp; Lake Norman</span>
             </h2>
             <p className="text-sm sm:text-base text-slate-500 font-medium leading-relaxed max-w-lg mb-8">
-              We provide professional residential &amp; commercial pressure washing, soft roof cleaning, house washing, driveway cleaning &amp; exterior painting across Denver, Lake Norman, Lake Hickory, Sherrills Ford, Mooresville, Cornelius, Davidson, Huntersville, Troutman, Statesville, and surrounding NC counties.
+              We provide professional residential &amp; commercial pressure washing, soft roof cleaning, house washing, driveway cleaning &amp; exterior painting across Huntersville, Davidson, Maiden, Lincoln County, Mooresville, Lake Norman, Denver, Cornelius, and surrounding NC communities.
             </p>
 
             {/* Premium Capsule Chips */}
@@ -91,6 +92,7 @@ export function ServiceArea() {
             {/* Embedded Google Map Background (Centered on Lake Norman, NC) */}
             <iframe
               src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3244.7046168101565!2d-80.85195282412128!3d35.585681872618295!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x885155217ade50c9%3A0x1bd064ca318befe7!2s107%20Kase%20Ct%2C%20Mooresville%2C%20NC%2028117%2C%20USA!5e0!3m2!1sen!2snp!4v1782946404440!5m2!1sen!2snp"
+              title="Steam On Wheels NC Service Area Map centered near Mooresville and Lake Norman"
               className="absolute inset-0 w-full h-full opacity-80 grayscale invert contrast-[1.2] brightness-[0.85] pointer-events-none"
               style={{ border: 0 }}
               allowFullScreen
@@ -185,7 +187,7 @@ export function ServiceArea() {
                 Free Service Radius
               </div>
               <div className="font-display font-bold text-sm text-[#0ea5e9] mt-0.5">
-                50 Miles Across Denver, Lake Norman &amp; Lake Hickory
+                50 Miles Across Huntersville, Davidson, Maiden, Lincoln County &amp; Lake Norman
               </div>
             </div>
 

@@ -17,10 +17,10 @@ export const Route = createFileRoute("/terms")({
           "Service terms, satisfaction guarantee and licensing policy for Steam On Wheels LLC in Denver, Lake Norman & Lake Hickory, NC.",
       },
       { property: "og:type", content: "website" },
-      { property: "og:url", content: "https://steamonwheelsnc.com/terms" },
+      { property: "og:url", content: "https://www.steamonwheelsnc.com/terms" },
       { name: "twitter:card", content: "summary" },
     ],
-    links: [{ rel: "canonical", href: "https://steamonwheelsnc.com/terms" }],
+    links: [{ rel: "canonical", href: "https://www.steamonwheelsnc.com/terms" }],
   }),
   component: TermsRoute,
 });

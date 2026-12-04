@@ -24,6 +24,8 @@ import { Route as ReviewsRouteImport } from './routes/reviews'
 import { Route as RoofWashingRouteImport } from './routes/roof-washing'
 import { Route as SidingCleaningRouteImport } from './routes/siding-cleaning'
 import { Route as TermsRouteImport } from './routes/terms'
+import { Route as ApiBotChallengeRouteImport } from './routes/api/bot-challenge'
+import { Route as ApiContactRouteImport } from './routes/api/contact'
 import { Route as BlogIndexRouteImport } from './routes/blog/index'
 import { Route as BlogBestTimeOfYearToPressureWashHomeMooresvilleNcRouteImport } from './routes/blog/best-time-of-year-to-pressure-wash-home-mooresville-nc'
 import { Route as BlogCommercialPressureWashingLakeNormanRouteImport } from './routes/blog/commercial-pressure-washing-lake-norman'
@@ -40,6 +42,8 @@ import { Route as ServiceAreasDenverNcRouteImport } from './routes/service-areas
 import { Route as ServiceAreasHuntersvilleNcRouteImport } from './routes/service-areas/huntersville-nc'
 import { Route as ServiceAreasLakeHickoryNcRouteImport } from './routes/service-areas/lake-hickory-nc'
 import { Route as ServiceAreasLakeNormanNcRouteImport } from './routes/service-areas/lake-norman-nc'
+import { Route as ServiceAreasLincolnCountyNcRouteImport } from './routes/service-areas/lincoln-county-nc'
+import { Route as ServiceAreasMaidenNcRouteImport } from './routes/service-areas/maiden-nc'
 import { Route as ServiceAreasMooresvilleNcRouteImport } from './routes/service-areas/mooresville-nc'
 import { Route as ServiceAreasMountMourneNcRouteImport } from './routes/service-areas/mount-mourne-nc'
 import { Route as ServiceAreasSherrillsFordNcRouteImport } from './routes/service-areas/sherrills-ford-nc'
@@ -128,6 +132,16 @@ const SidingCleaningRoute = SidingCleaningRouteImport.update({
 const TermsRoute = TermsRouteImport.update({
   id: '/terms',
   path: '/terms',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ApiBotChallengeRoute = ApiBotChallengeRouteImport.update({
+  id: '/api/bot-challenge',
+  path: '/api/bot-challenge',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ApiContactRoute = ApiContactRouteImport.update({
+  id: '/api/contact',
+  path: '/api/contact',
   getParentRoute: () => rootRouteImport,
 } as any)
 const BlogIndexRoute = BlogIndexRouteImport.update({
@@ -221,6 +235,17 @@ const ServiceAreasLakeNormanNcRoute =
     path: '/service-areas/lake-norman-nc',
     getParentRoute: () => rootRouteImport,
   } as any)
+const ServiceAreasLincolnCountyNcRoute =
+  ServiceAreasLincolnCountyNcRouteImport.update({
+    id: '/service-areas/lincoln-county-nc',
+    path: '/service-areas/lincoln-county-nc',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const ServiceAreasMaidenNcRoute = ServiceAreasMaidenNcRouteImport.update({
+  id: '/service-areas/maiden-nc',
+  path: '/service-areas/maiden-nc',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const ServiceAreasMooresvilleNcRoute =
   ServiceAreasMooresvilleNcRouteImport.update({
     id: '/service-areas/mooresville-nc',
@@ -316,6 +341,8 @@ export interface FileRoutesByFullPath {
   '/roof-washing': typeof RoofWashingRoute
   '/siding-cleaning': typeof SidingCleaningRoute
   '/terms': typeof TermsRoute
+  '/api/bot-challenge': typeof ApiBotChallengeRoute
+  '/api/contact': typeof ApiContactRoute
   '/blog/best-time-of-year-to-pressure-wash-home-mooresville-nc': typeof BlogBestTimeOfYearToPressureWashHomeMooresvilleNcRoute
   '/blog/commercial-pressure-washing-lake-norman': typeof BlogCommercialPressureWashingLakeNormanRoute
   '/blog/dumpster-pad-cleaning-restaurants-lake-norman': typeof BlogDumpsterPadCleaningRestaurantsLakeNormanRoute
@@ -330,6 +357,8 @@ export interface FileRoutesByFullPath {
   '/service-areas/huntersville-nc': typeof ServiceAreasHuntersvilleNcRoute
   '/service-areas/lake-hickory-nc': typeof ServiceAreasLakeHickoryNcRoute
   '/service-areas/lake-norman-nc': typeof ServiceAreasLakeNormanNcRoute
+  '/service-areas/lincoln-county-nc': typeof ServiceAreasLincolnCountyNcRoute
+  '/service-areas/maiden-nc': typeof ServiceAreasMaidenNcRoute
   '/service-areas/mooresville-nc': typeof ServiceAreasMooresvilleNcRoute
   '/service-areas/mount-mourne-nc': typeof ServiceAreasMountMourneNcRoute
   '/service-areas/sherrills-ford-nc': typeof ServiceAreasSherrillsFordNcRoute
@@ -363,6 +392,8 @@ export interface FileRoutesByTo {
   '/roof-washing': typeof RoofWashingRoute
   '/siding-cleaning': typeof SidingCleaningRoute
   '/terms': typeof TermsRoute
+  '/api/bot-challenge': typeof ApiBotChallengeRoute
+  '/api/contact': typeof ApiContactRoute
   '/blog/best-time-of-year-to-pressure-wash-home-mooresville-nc': typeof BlogBestTimeOfYearToPressureWashHomeMooresvilleNcRoute
   '/blog/commercial-pressure-washing-lake-norman': typeof BlogCommercialPressureWashingLakeNormanRoute
   '/blog/dumpster-pad-cleaning-restaurants-lake-norman': typeof BlogDumpsterPadCleaningRestaurantsLakeNormanRoute
@@ -377,6 +408,8 @@ export interface FileRoutesByTo {
   '/service-areas/huntersville-nc': typeof ServiceAreasHuntersvilleNcRoute
   '/service-areas/lake-hickory-nc': typeof ServiceAreasLakeHickoryNcRoute
   '/service-areas/lake-norman-nc': typeof ServiceAreasLakeNormanNcRoute
+  '/service-areas/lincoln-county-nc': typeof ServiceAreasLincolnCountyNcRoute
+  '/service-areas/maiden-nc': typeof ServiceAreasMaidenNcRoute
   '/service-areas/mooresville-nc': typeof ServiceAreasMooresvilleNcRoute
   '/service-areas/mount-mourne-nc': typeof ServiceAreasMountMourneNcRoute
   '/service-areas/sherrills-ford-nc': typeof ServiceAreasSherrillsFordNcRoute
@@ -411,6 +444,8 @@ export interface FileRoutesById {
   '/roof-washing': typeof RoofWashingRoute
   '/siding-cleaning': typeof SidingCleaningRoute
   '/terms': typeof TermsRoute
+  '/api/bot-challenge': typeof ApiBotChallengeRoute
+  '/api/contact': typeof ApiContactRoute
   '/blog/best-time-of-year-to-pressure-wash-home-mooresville-nc': typeof BlogBestTimeOfYearToPressureWashHomeMooresvilleNcRoute
   '/blog/commercial-pressure-washing-lake-norman': typeof BlogCommercialPressureWashingLakeNormanRoute
   '/blog/dumpster-pad-cleaning-restaurants-lake-norman': typeof BlogDumpsterPadCleaningRestaurantsLakeNormanRoute
@@ -425,6 +460,8 @@ export interface FileRoutesById {
   '/service-areas/huntersville-nc': typeof ServiceAreasHuntersvilleNcRoute
   '/service-areas/lake-hickory-nc': typeof ServiceAreasLakeHickoryNcRoute
   '/service-areas/lake-norman-nc': typeof ServiceAreasLakeNormanNcRoute
+  '/service-areas/lincoln-county-nc': typeof ServiceAreasLincolnCountyNcRoute
+  '/service-areas/maiden-nc': typeof ServiceAreasMaidenNcRoute
   '/service-areas/mooresville-nc': typeof ServiceAreasMooresvilleNcRoute
   '/service-areas/mount-mourne-nc': typeof ServiceAreasMountMourneNcRoute
   '/service-areas/sherrills-ford-nc': typeof ServiceAreasSherrillsFordNcRoute
@@ -460,6 +497,8 @@ export interface FileRouteTypes {
     | '/roof-washing'
     | '/siding-cleaning'
     | '/terms'
+    | '/api/bot-challenge'
+    | '/api/contact'
     | '/blog/best-time-of-year-to-pressure-wash-home-mooresville-nc'
     | '/blog/commercial-pressure-washing-lake-norman'
     | '/blog/dumpster-pad-cleaning-restaurants-lake-norman'
@@ -474,6 +513,8 @@ export interface FileRouteTypes {
     | '/service-areas/huntersville-nc'
     | '/service-areas/lake-hickory-nc'
     | '/service-areas/lake-norman-nc'
+    | '/service-areas/lincoln-county-nc'
+    | '/service-areas/maiden-nc'
     | '/service-areas/mooresville-nc'
     | '/service-areas/mount-mourne-nc'
     | '/service-areas/sherrills-ford-nc'
@@ -507,6 +548,8 @@ export interface FileRouteTypes {
     | '/roof-washing'
     | '/siding-cleaning'
     | '/terms'
+    | '/api/bot-challenge'
+    | '/api/contact'
     | '/blog/best-time-of-year-to-pressure-wash-home-mooresville-nc'
     | '/blog/commercial-pressure-washing-lake-norman'
     | '/blog/dumpster-pad-cleaning-restaurants-lake-norman'
@@ -521,6 +564,8 @@ export interface FileRouteTypes {
     | '/service-areas/huntersville-nc'
     | '/service-areas/lake-hickory-nc'
     | '/service-areas/lake-norman-nc'
+    | '/service-areas/lincoln-county-nc'
+    | '/service-areas/maiden-nc'
     | '/service-areas/mooresville-nc'
     | '/service-areas/mount-mourne-nc'
     | '/service-areas/sherrills-ford-nc'
@@ -554,6 +599,8 @@ export interface FileRouteTypes {
     | '/roof-washing'
     | '/siding-cleaning'
     | '/terms'
+    | '/api/bot-challenge'
+    | '/api/contact'
     | '/blog/best-time-of-year-to-pressure-wash-home-mooresville-nc'
     | '/blog/commercial-pressure-washing-lake-norman'
     | '/blog/dumpster-pad-cleaning-restaurants-lake-norman'
@@ -568,6 +615,8 @@ export interface FileRouteTypes {
     | '/service-areas/huntersville-nc'
     | '/service-areas/lake-hickory-nc'
     | '/service-areas/lake-norman-nc'
+    | '/service-areas/lincoln-county-nc'
+    | '/service-areas/maiden-nc'
     | '/service-areas/mooresville-nc'
     | '/service-areas/mount-mourne-nc'
     | '/service-areas/sherrills-ford-nc'
@@ -602,6 +651,8 @@ export interface RootRouteChildren {
   RoofWashingRoute: typeof RoofWashingRoute
   SidingCleaningRoute: typeof SidingCleaningRoute
   TermsRoute: typeof TermsRoute
+  ApiBotChallengeRoute: typeof ApiBotChallengeRoute
+  ApiContactRoute: typeof ApiContactRoute
   BlogBestTimeOfYearToPressureWashHomeMooresvilleNcRoute: typeof BlogBestTimeOfYearToPressureWashHomeMooresvilleNcRoute
   BlogCommercialPressureWashingLakeNormanRoute: typeof BlogCommercialPressureWashingLakeNormanRoute
   BlogDumpsterPadCleaningRestaurantsLakeNormanRoute: typeof BlogDumpsterPadCleaningRestaurantsLakeNormanRoute
@@ -616,6 +667,8 @@ export interface RootRouteChildren {
   ServiceAreasHuntersvilleNcRoute: typeof ServiceAreasHuntersvilleNcRoute
   ServiceAreasLakeHickoryNcRoute: typeof ServiceAreasLakeHickoryNcRoute
   ServiceAreasLakeNormanNcRoute: typeof ServiceAreasLakeNormanNcRoute
+  ServiceAreasLincolnCountyNcRoute: typeof ServiceAreasLincolnCountyNcRoute
+  ServiceAreasMaidenNcRoute: typeof ServiceAreasMaidenNcRoute
   ServiceAreasMooresvilleNcRoute: typeof ServiceAreasMooresvilleNcRoute
   ServiceAreasMountMourneNcRoute: typeof ServiceAreasMountMourneNcRoute
   ServiceAreasSherrillsFordNcRoute: typeof ServiceAreasSherrillsFordNcRoute
@@ -741,6 +794,20 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof TermsRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/api/bot-challenge': {
+      id: '/api/bot-challenge'
+      path: '/api/bot-challenge'
+      fullPath: '/api/bot-challenge'
+      preLoaderRoute: typeof ApiBotChallengeRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/contact': {
+      id: '/api/contact'
+      path: '/api/contact'
+      fullPath: '/api/contact'
+      preLoaderRoute: typeof ApiContactRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/blog/': {
       id: '/blog/'
       path: '/blog'
@@ -851,6 +918,20 @@ declare module '@tanstack/react-router' {
       path: '/service-areas/lake-norman-nc'
       fullPath: '/service-areas/lake-norman-nc'
       preLoaderRoute: typeof ServiceAreasLakeNormanNcRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/service-areas/lincoln-county-nc': {
+      id: '/service-areas/lincoln-county-nc'
+      path: '/service-areas/lincoln-county-nc'
+      fullPath: '/service-areas/lincoln-county-nc'
+      preLoaderRoute: typeof ServiceAreasLincolnCountyNcRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/service-areas/maiden-nc': {
+      id: '/service-areas/maiden-nc'
+      path: '/service-areas/maiden-nc'
+      fullPath: '/service-areas/maiden-nc'
+      preLoaderRoute: typeof ServiceAreasMaidenNcRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/service-areas/mooresville-nc': {
@@ -970,6 +1051,8 @@ const rootRouteChildren: RootRouteChildren = {
   RoofWashingRoute: RoofWashingRoute,
   SidingCleaningRoute: SidingCleaningRoute,
   TermsRoute: TermsRoute,
+  ApiBotChallengeRoute: ApiBotChallengeRoute,
+  ApiContactRoute: ApiContactRoute,
   BlogBestTimeOfYearToPressureWashHomeMooresvilleNcRoute:
     BlogBestTimeOfYearToPressureWashHomeMooresvilleNcRoute,
   BlogCommercialPressureWashingLakeNormanRoute:
@@ -991,6 +1074,8 @@ const rootRouteChildren: RootRouteChildren = {
   ServiceAreasHuntersvilleNcRoute: ServiceAreasHuntersvilleNcRoute,
   ServiceAreasLakeHickoryNcRoute: ServiceAreasLakeHickoryNcRoute,
   ServiceAreasLakeNormanNcRoute: ServiceAreasLakeNormanNcRoute,
+  ServiceAreasLincolnCountyNcRoute: ServiceAreasLincolnCountyNcRoute,
+  ServiceAreasMaidenNcRoute: ServiceAreasMaidenNcRoute,
   ServiceAreasMooresvilleNcRoute: ServiceAreasMooresvilleNcRoute,
   ServiceAreasMountMourneNcRoute: ServiceAreasMountMourneNcRoute,
   ServiceAreasSherrillsFordNcRoute: ServiceAreasSherrillsFordNcRoute,

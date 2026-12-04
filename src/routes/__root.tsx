@@ -78,29 +78,29 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Steam On Wheels NC | #1 Pressure Washing Denver, Lake Norman & Lake Hickory" },
+      { title: "Steam On Wheels LLC | Pressure Washing Huntersville, Davidson, Maiden & Lake Norman NC" },
       {
         name: "description",
         content:
-          "Professional pressure washing, soft washing, roof cleaning, house washing, concrete degreasing & 24/7 emergency exterior cleaning in Denver, Lake Norman & Lake Hickory, NC. Call David Hudson: (704) 516-9509.",
+          "Professional residential & commercial pressure washing, soft washing, house washing, roof & concrete cleaning in Huntersville, Davidson, Maiden, Lincoln County, Mooresville & Lake Norman NC. Call (704) 516-9509.",
       },
-      { name: "keywords", content: "Pressure Washing Denver NC, Pressure Washing Lake Norman NC, Pressure Washing Lake Hickory NC, Power Washing Denver NC, Soft Washing Lake Norman NC, House Washing Denver NC, Roof Cleaning Lake Hickory NC, Concrete Cleaning Denver NC, Commercial Pressure Washing Lake Norman NC, 24/7 Emergency Pressure Washing, Steam On Wheels NC" },
+      { name: "keywords", content: "Pressure Washing Huntersville NC, Pressure Washing Davidson NC, Pressure Washing Maiden NC, Pressure Washing Lincoln County NC, Pressure Washing Mooresville NC, Pressure Washing Lake Norman NC, House Washing, Soft Washing, Roof Cleaning, Driveway Cleaning, Concrete Cleaning, Steam On Wheels LLC" },
       { name: "author", content: "Steam On Wheels LLC" },
       { name: "geo.region", content: "US-NC" },
-      { name: "geo.placename", content: "Denver, Lake Norman, Lake Hickory, NC" },
-      { name: "geo.position", content: "35.5312;-81.0298" },
-      { name: "ICBM", content: "35.5312, -81.0298" },
-      { property: "og:site_name", content: "Steam On Wheels NC" },
-      { property: "og:title", content: "Steam On Wheels NC | #1 Pressure Washing Denver, Lake Norman & Lake Hickory" },
+      { name: "geo.placename", content: "Huntersville, Davidson, Maiden, Lincoln County, Mooresville, Lake Norman, NC" },
+      { name: "geo.position", content: "35.5849;-80.8101" },
+      { name: "ICBM", content: "35.5849, -80.8101" },
+      { property: "og:site_name", content: "Steam On Wheels LLC" },
+      { property: "og:title", content: "Steam On Wheels LLC | Pressure Washing Huntersville, Davidson, Maiden & Lake Norman NC" },
       {
         property: "og:description",
         content:
-          "Licensed & Insured exterior cleaning specialists serving Denver, Lake Norman & Lake Hickory, NC. 15+ years experience. 100% 5-star customer reviews. 24/7 emergency service available.",
+          "Licensed & insured pressure washing, soft washing, house & roof cleaning serving Huntersville, Davidson, Maiden, Lincoln County, Mooresville & Lake Norman NC.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
-      { name: "twitter:title", content: "Steam On Wheels NC | Pressure Washing Denver, Lake Norman & Lake Hickory" },
-      { name: "twitter:description", content: "Commercial & Residential exterior pressure washing in Denver, Lake Norman & Lake Hickory, NC." },
+      { name: "twitter:title", content: "Steam On Wheels LLC | Pressure Washing Huntersville, Davidson & Lake Norman NC" },
+      { name: "twitter:description", content: "Residential & commercial pressure washing across Huntersville, Davidson, Maiden, Lincoln County, Mooresville & Lake Norman NC." },
     ],
     links: [
       { rel: "icon", type: "image/png", href: "/favicon.png" },
@@ -123,16 +123,43 @@ const jsonLdSchema = {
   "@context": "https://schema.org",
   "@graph": [
     {
-      "@type": ["HomeAndConstructionBusiness", "LocalBusiness"],
-      "@id": "https://steamonwheelsnc.com/#business",
-      "name": "Steam On Wheels, LLC",
+      "@type": "Organization",
+      "@id": "https://www.steamonwheelsnc.com/#organization",
+      "name": "Steam On Wheels LLC",
       "legalName": "Steam On Wheels, LLC",
-      "url": "https://steamonwheelsnc.com",
-      "logo": "https://steamonwheelsnc.com/favicon.png",
-      "image": "https://steamonwheelsnc.com/favicon.png",
+      "url": "https://www.steamonwheelsnc.com/",
+      "logo": "https://www.steamonwheelsnc.com/favicon.png",
+      "telephone": "+1-704-516-9509",
+      "email": "motivate71@yahoo.com",
+      "founder": {
+        "@type": "Person",
+        "name": "David Hudson"
+      },
+      "sameAs": [
+        "https://www.facebook.com/profile.php?id=100064479438290",
+        "https://www.yelp.com/biz/steam-on-wheels-maiden",
+        "https://share.google/osHal5obvrAlqrysa"
+      ]
+    },
+    {
+      "@type": ["HomeAndConstructionBusiness", "LocalBusiness"],
+      "@id": "https://www.steamonwheelsnc.com/#business",
+      "name": "Steam On Wheels LLC",
+      "legalName": "Steam On Wheels, LLC",
+      "url": "https://www.steamonwheelsnc.com/",
+      "logo": "https://www.steamonwheelsnc.com/favicon.png",
+      "image": "https://www.steamonwheelsnc.com/favicon.png",
       "telephone": "+1-704-516-9509",
       "email": "motivate71@yahoo.com",
       "priceRange": "$$",
+      "parentOrganization": {
+        "@id": "https://www.steamonwheelsnc.com/#organization"
+      },
+      "sameAs": [
+        "https://www.facebook.com/profile.php?id=100064479438290",
+        "https://www.yelp.com/biz/steam-on-wheels-maiden",
+        "https://share.google/osHal5obvrAlqrysa"
+      ],
       "address": {
         "@type": "PostalAddress",
         "streetAddress": "107 Kase Ct",
@@ -147,35 +174,35 @@ const jsonLdSchema = {
         "longitude": -80.8101
       },
       "areaServed": [
-        { "@type": "City", "name": "Denver", "sameAs": "https://en.wikipedia.org/wiki/Denver,_North_Carolina" },
-        { "@type": "Place", "name": "Lake Norman", "sameAs": "https://en.wikipedia.org/wiki/Lake_Norman" },
-        { "@type": "Place", "name": "Lake Hickory", "sameAs": "https://en.wikipedia.org/wiki/Lake_Hickory" },
-        { "@type": "City", "name": "Hickory", "sameAs": "https://en.wikipedia.org/wiki/Hickory,_North_Carolina" },
-        { "@type": "City", "name": "Sherrills Ford" },
-        { "@type": "City", "name": "Mooresville", "sameAs": "https://en.wikipedia.org/wiki/Mooresville,_North_Carolina" },
-        { "@type": "City", "name": "Cornelius", "sameAs": "https://en.wikipedia.org/wiki/Cornelius,_North_Carolina" },
-        { "@type": "City", "name": "Davidson", "sameAs": "https://en.wikipedia.org/wiki/Davidson,_North_Carolina" },
         { "@type": "City", "name": "Huntersville", "sameAs": "https://en.wikipedia.org/wiki/Huntersville,_North_Carolina" },
-        { "@type": "City", "name": "Statesville", "sameAs": "https://en.wikipedia.org/wiki/Statesville,_North_Carolina" },
+        { "@type": "City", "name": "Davidson", "sameAs": "https://en.wikipedia.org/wiki/Davidson,_North_Carolina" },
+        { "@type": "City", "name": "Maiden", "sameAs": "https://en.wikipedia.org/wiki/Maiden,_North_Carolina" },
+        { "@type": "AdministrativeArea", "name": "Lincoln County", "sameAs": "https://en.wikipedia.org/wiki/Lincoln_County,_North_Carolina" },
+        { "@type": "City", "name": "Mooresville", "sameAs": "https://en.wikipedia.org/wiki/Mooresville,_North_Carolina" },
+        { "@type": "Place", "name": "Lake Norman", "sameAs": "https://en.wikipedia.org/wiki/Lake_Norman" },
+        { "@type": "City", "name": "Denver", "sameAs": "https://en.wikipedia.org/wiki/Denver,_North_Carolina" },
+        { "@type": "City", "name": "Cornelius", "sameAs": "https://en.wikipedia.org/wiki/Cornelius,_North_Carolina" },
+        { "@type": "City", "name": "Sherrills Ford" },
         { "@type": "City", "name": "Troutman", "sameAs": "https://en.wikipedia.org/wiki/Troutman,_North_Carolina" },
+        { "@type": "City", "name": "Statesville", "sameAs": "https://en.wikipedia.org/wiki/Statesville,_North_Carolina" },
+        { "@type": "Place", "name": "Lake Hickory", "sameAs": "https://en.wikipedia.org/wiki/Lake_Hickory" },
         { "@type": "Place", "name": "Mount Mourne" },
-        { "@type": "AdministrativeArea", "name": "Lincoln County" },
+        { "@type": "AdministrativeArea", "name": "Mecklenburg County" },
         { "@type": "AdministrativeArea", "name": "Catawba County" },
-        { "@type": "AdministrativeArea", "name": "Iredell County" },
-        { "@type": "AdministrativeArea", "name": "Mecklenburg County" }
+        { "@type": "AdministrativeArea", "name": "Iredell County" }
       ],
       "hasOfferCatalog": {
         "@type": "OfferCatalog",
         "name": "Pressure Washing & Exterior Cleaning Services",
         "itemListElement": [
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Pressure Washing Denver, Lake Norman & Lake Hickory NC", "url": "https://steamonwheelsnc.com/services/pressure-washing" } },
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "House Washing Denver, Lake Norman & Lake Hickory NC", "url": "https://steamonwheelsnc.com/services/house-washing" } },
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Soft Washing Denver, Lake Norman & Lake Hickory NC", "url": "https://steamonwheelsnc.com/services/soft-washing" } },
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Roof Cleaning Denver, Lake Norman & Lake Hickory NC", "url": "https://steamonwheelsnc.com/services/roof-cleaning" } },
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Concrete Cleaning Denver, Lake Norman & Lake Hickory NC", "url": "https://steamonwheelsnc.com/services/concrete-cleaning" } },
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Driveway Cleaning Denver, Lake Norman & Lake Hickory NC", "url": "https://steamonwheelsnc.com/services/driveway-cleaning" } },
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Commercial Pressure Washing Denver, Lake Norman & Lake Hickory NC", "url": "https://steamonwheelsnc.com/services/commercial-pressure-washing" } },
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "24/7 Emergency Pressure Washing Denver & Lake Norman NC", "url": "https://steamonwheelsnc.com/services/emergency-service" } }
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Pressure Washing Huntersville, Davidson, Maiden & Lincoln County NC", "url": "https://www.steamonwheelsnc.com/services/pressure-washing" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "House Washing Huntersville, Davidson, Maiden & Mooresville NC", "url": "https://www.steamonwheelsnc.com/services/house-washing" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Soft Washing Huntersville, Davidson, Maiden & Lake Norman NC", "url": "https://www.steamonwheelsnc.com/services/soft-washing" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Roof Cleaning Huntersville, Davidson, Maiden & Lincoln County NC", "url": "https://www.steamonwheelsnc.com/services/roof-cleaning" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Concrete Cleaning Huntersville, Davidson, Maiden & Lincoln County NC", "url": "https://www.steamonwheelsnc.com/services/concrete-cleaning" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Driveway Cleaning Huntersville, Davidson, Maiden & Mooresville NC", "url": "https://www.steamonwheelsnc.com/services/driveway-cleaning" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Commercial Pressure Washing Huntersville, Davidson & Lincoln County NC", "url": "https://www.steamonwheelsnc.com/services/commercial-pressure-washing" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "24/7 Emergency Pressure Washing Lake Norman & Lincoln County NC", "url": "https://www.steamonwheelsnc.com/services/emergency-service" } }
         ]
       },
       "founder": {
@@ -185,11 +212,11 @@ const jsonLdSchema = {
     },
     {
       "@type": "WebSite",
-      "@id": "https://steamonwheelsnc.com/#website",
-      "url": "https://steamonwheelsnc.com",
-      "name": "Steam On Wheels NC",
+      "@id": "https://www.steamonwheelsnc.com/#website",
+      "url": "https://www.steamonwheelsnc.com/",
+      "name": "Steam On Wheels LLC",
       "publisher": {
-        "@id": "https://steamonwheelsnc.com/#business"
+        "@id": "https://www.steamonwheelsnc.com/#organization"
       }
     }
   ]

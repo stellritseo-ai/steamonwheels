@@ -11,13 +11,13 @@ export const servicesData: Record<string, ServiceDetailConfig> = {
   "pressure-washing": {
     slug: "/services/pressure-washing",
     serviceName: "Pressure Washing",
-    h1Title: "Pressure Washing in Denver, Lake Norman & Lake Hickory, NC",
-    metaTitle: "Pressure Washing Denver, Lake Norman & Lake Hickory NC | Steam On Wheels",
-    metaDescription: "Top-rated pressure washing services in Denver, Lake Norman & Lake Hickory, NC. Hot & cold power washing for residential & commercial properties. Call (704) 516-9509.",
+    h1Title: "Pressure Washing in Huntersville, Davidson, Maiden & Lincoln County, NC",
+    metaTitle: "Pressure Washing Huntersville, Davidson, Maiden & Lincoln County NC | Steam On Wheels",
+    metaDescription: "Commercial & residential pressure washing in Huntersville, Davidson, Maiden, Lincoln County, Mooresville & Lake Norman NC. Driveways, concrete, patios & brick. Call (704) 516-9509.",
     heroBadge: "High-Pressure Restoration",
     tagline: "Commercial-Grade Power Washing & Degreasing",
     heroImage: svcPressureWash,
-    description: "Steam On Wheels provides professional high-pressure washing for durable residential flatwork, commercial facilities, industrial warehouses, and masonry across Denver, Lake Norman, Lake Hickory, and surrounding NC communities.",
+    description: "Steam On Wheels provides dependable high-pressure washing and power washing for concrete driveways, sidewalks, patios, decks, fences, brick masonry, and commercial properties across Huntersville, Davidson, Maiden, Lincoln County, Mooresville, and Lake Norman, NC.",
     secondaryParagraph: "Equipped with variable PSI commercial rigs capable of delivering hot-water washing up to 200°F and 4,000 PSI, we dissolve heavy motor oil, grease stains, industrial soot, and deep-set grime that conventional cold-water washers cannot touch.",
     serviceType: "PressureWashingService",
     keyStats: [
@@ -34,11 +34,11 @@ export const servicesData: Record<string, ServiceDetailConfig> = {
       { title: "Sidewalks & Walkways", desc: "Rotary surface cleaning that delivers streak-free, uniform brightening for homeowner and retail sidewalks." },
       { title: "Loading Docks & Industrial Floors", desc: "Heavy equipment tire mark removal, diesel exhaust cleaning, and safety-compliant surface restoration." }
     ],
-    localRelevanceTitle: "Why Denver, Lake Norman & Lake Hickory Properties Require Professional Pressure Washing",
+    localRelevanceTitle: "Why Huntersville, Davidson, Maiden & Lincoln County Properties Need Routine Pressure Washing",
     localRelevanceContent: [
-      "North Carolina's Piedmont and Catawba Valley region features a unique combination of high summer humidity, dense pine pollen in the spring, and heavy iron-rich red clay. Over time, moisture promotes the rapid growth of black algae (Gloeocapsa magma), moss, and slippery lichen across exterior concrete and brick surfaces.",
-      "In Lake Norman and Lake Hickory waterfront communities, frequent morning fog and moisture accelerate organic accumulation on hardscapes. Brute force washing can etch concrete or damage mortar joints; our calibrated pressure washing utilizes specialized rotary surface cleaners to ensure an even, non-destructive, showroom-grade finish.",
-      "Whether you are maintaining an HOA property in Sailview or Westport in Denver, preparing a waterfront home for sale on Lake Hickory, or managing a commercial storefront along Highway 16, our pressure washing protects your curb appeal and preserves your investment."
+      "Across Huntersville, Davidson, Maiden, and Lincoln County, North Carolina's warm humidity, dense pine pollen, and iron-rich red clay accelerate black algae (Gloeocapsa magma), moss, and grime buildup on driveways, sidewalks, patios, brick, and decks.",
+      "Along Lake Norman corridors and shaded streets near Davidson College, Birkdale, and Highway 321, morning moisture accelerates organic growth on exterior hardscapes. Brute-force wand washing can etch concrete or damage brick mortar; our calibrated rotary surface cleaners deliver an even, non-destructive clean.",
+      "From Brick & Fence Cleaning in Maiden and Lincoln County to Residential & Affordable Power Washing in Huntersville, Davidson, and Mooresville, Steam On Wheels restores safety, protects materials, and boosts curb appeal."
     ],
     serviceProcess: [
       { step: "01", title: "Site Inspection & Pressure Calibration", desc: "We evaluate the substrate, measure square footage, and select optimal nozzle angles and PSI settings." },
@@ -62,13 +62,13 @@ export const servicesData: Record<string, ServiceDetailConfig> = {
   "house-washing": {
     slug: "/services/house-washing",
     serviceName: "House Washing",
-    h1Title: "House Washing in Denver, Lake Norman & Lake Hickory, NC",
-    metaTitle: "House Washing Denver, Lake Norman & Lake Hickory NC | Steam On Wheels",
-    metaDescription: "Gentle soft-wash house washing in Denver, Lake Norman & Lake Hickory, NC. Safe for vinyl siding, Hardie board, brick & stucco. Eliminates mold & algae. Call (704) 516-9509.",
+    h1Title: "House Washing in Huntersville, Davidson, Maiden & Lincoln County, NC",
+    metaTitle: "House Washing Huntersville, Davidson, Maiden & Mooresville NC | Steam On Wheels",
+    metaDescription: "Gentle soft-wash house & exterior house cleaning in Huntersville, Davidson, Maiden, Lincoln County & Mooresville NC. Safe for vinyl, Hardie board, brick, stucco & gutters. (704) 516-9509.",
     heroBadge: "Low-Pressure Siding Restoration",
-    tagline: "Gentle, Non-Destructive Exterior Siding Washing",
+    tagline: "Gentle, Non-Destructive Exterior House & Gutter Cleaning",
     heroImage: svcResidential,
-    description: "Steam On Wheels offers premium soft wash house washing designed specifically to eliminate green algae, black mold, pollen, and spider webs from siding without damaging exterior paint or forcing water behind walls.",
+    description: "Steam On Wheels delivers damage-free soft wash house washing and exterior house cleaning across Huntersville, Davidson, Maiden, Lincoln County, Mooresville, and Lake Norman—safely removing green algae, mildew, pollen, and spider webs.",
     secondaryParagraph: "Unlike high-pressure blasting which can crack vinyl, strip paint, and compromise window seals, our soft wash process utilizes proprietary biodegradable cleansers applied at garden-hose pressure to sanitize surfaces down to the root.",
     serviceType: "HouseWashingService",
     keyStats: [
@@ -85,11 +85,11 @@ export const servicesData: Record<string, ServiceDetailConfig> = {
       { title: "Fascia, Soffits & Gutters", desc: "Brightens gutter faces (tiger-stripe removal) and cleans vented soffits safely." },
       { title: "Window Frames & Sills", desc: "Rinses away insect nests, dirt tracks, and pollen residue without seal compromise." }
     ],
-    localRelevanceTitle: "Why Lake Norman & Lake Hickory Homes Develop Rapid Siding Algae",
+    localRelevanceTitle: "Why Huntersville, Davidson, Maiden & Lincoln County Homes Grow Siding Algae",
     localRelevanceContent: [
-      "In Denver, Sherrills Ford, Lake Hickory, and across Lake Norman, shaded north-facing siding walls and heavy lake humidity create an ideal incubator for Gloeocapsa magma algae, mildew, and airborne spores. In addition, spring brings dense yellow pine pollen that adheres to siding surfaces.",
-      "Standard pressure washing merely shears off the surface layer of algae, allowing it to regrow within months. Our soft wash system treats siding with active sanitizing solutions that penetrate microscopic pores and kill the spores completely.",
-      "Our house washing complies with all local Homeowners Association (HOA) cleanliness guidelines across communities like Sailview, Westport, Verdict Ridge, Viewmont, and River Run."
+      "Across Huntersville, Davidson, Maiden, Lincoln County, and Mooresville, shaded north-facing walls and humid North Carolina summers encourage Gloeocapsa magma algae and mildew to take hold on vinyl, Hardie board, painted brick, and gutters.",
+      "High-pressure blasting merely shears off the surface layer while risking cracked siding and forced water intrusion. Our soft wash house washing treats siding and exterior gutters with biodegradable sanitizers that eliminate spores down to the root.",
+      "As a local house washing company serving both Huntersville/Davidson subdivisions and rural Lincoln County and Maiden homes, our process keeps your exterior clean while protecting landscaping and siding warranties."
     ],
     serviceProcess: [
       { step: "01", title: "Plant & Property Protection", desc: "We tape external electronics, cover sensitive fixtures, and saturate all adjacent plants with freshwater." },
@@ -113,13 +113,13 @@ export const servicesData: Record<string, ServiceDetailConfig> = {
   "soft-washing": {
     slug: "/services/soft-washing",
     serviceName: "Soft Washing",
-    h1Title: "Soft Washing in Denver, Lake Norman & Lake Hickory, NC",
-    metaTitle: "Soft Washing Denver, Lake Norman & Lake Hickory NC | Steam On Wheels",
-    metaDescription: "Low-pressure soft washing in Denver, Lake Norman & Lake Hickory, NC. Safe chemical treatment for roofs, siding, stucco & fences. 15+ yrs experience. Call (704) 516-9509.",
+    h1Title: "Soft Washing in Huntersville, Davidson, Maiden & Lincoln County, NC",
+    metaTitle: "Soft Washing Huntersville, Davidson, Maiden & Lincoln County NC | Steam On Wheels",
+    metaDescription: "Low-pressure soft washing in Huntersville, Davidson, Maiden, Lincoln County & Mooresville NC. Safe chemical treatment for roofs, siding, decks, fences & screen porches. Call (704) 516-9509.",
     heroBadge: "Modern Low-Pressure Science",
     tagline: "Eco-Safe Cleansers with Zero High-Pressure Damage Risk",
     heroImage: svcSiding,
-    description: "Steam On Wheels specializes in advanced soft washing—a low-pressure sanitization method that delivers a deeper, longer-lasting clean on roofs, siding, painted surfaces, and outdoor living spaces across North Carolina.",
+    description: "Steam On Wheels specializes in low-pressure soft washing across Huntersville, Davidson, Maiden, Lincoln County, Mooresville, and Lake Norman—providing deeper, longer-lasting sanitization for roofs, siding, fences, decks, and screened porches.",
     secondaryParagraph: "While high pressure can blast away paint, pit stucco, and loosen shingle granules, soft washing relies on scientifically balanced, biodegradable surfactants that dissolve organic growth at the root before being gently rinsed away.",
     serviceType: "SoftWashingService",
     keyStats: [
@@ -136,11 +136,11 @@ export const servicesData: Record<string, ServiceDetailConfig> = {
       { title: "Pool Enclosures & Screen Rooms", desc: "Cleans aluminum frames and fragile screen mesh without tearing or bending." },
       { title: "Outdoor Furniture & Awnings", desc: "Sanitizes fabric awnings, patio umbrellas, and vinyl fences safely." }
     ],
-    localRelevanceTitle: "The Science of Soft Washing in the Piedmont Climate",
+    localRelevanceTitle: "Soft Washing Science for Huntersville, Davidson, Maiden & Lincoln County",
     localRelevanceContent: [
-      "The warm, humid climate of Lake Norman, Lake Hickory, Lincoln County, and Catawba County accelerates the growth of micro-organisms like Gloeocapsa magma (cyanobacteria), green algae, and Aspergillus niger mold on building exteriors.",
-      "High-pressure washing is purely mechanical—it blasts away visible organic growth but leaves microscopic roots intact inside porous siding and roofing materials, causing algae to return quickly.",
-      "Soft washing combines gentle water pressure (under 100 PSI) with specialized sodium hypochlorite solutions and surfactants. This sanitizes the substrate completely, neutralizing bacteria and giving homeowners results that last significantly longer."
+      "Warm, humid summers across Mecklenburg, Lincoln, Catawba, and Iredell Counties accelerate micro-organisms like Gloeocapsa magma, green algae, and mildew across residential exteriors.",
+      "High-pressure washing relies solely on force, which can scar wood fences, splinter decks, pit stucco, and leave microscopic spores behind in porous siding.",
+      "Our soft washing combines under-100-PSI application with targeted biodegradable surfactants to sanitize roofs, vinyl siding, cedar decks, and vinyl or wood fences across Huntersville, Davidson, Maiden, Lincoln County, and Mooresville."
     ],
     serviceProcess: [
       { step: "01", title: "Botanical Protection & Surface Prep", desc: "We saturate all surrounding flowerbeds and landscaping with fresh water to prevent chemical absorption." },
@@ -164,13 +164,13 @@ export const servicesData: Record<string, ServiceDetailConfig> = {
   "roof-cleaning": {
     slug: "/services/roof-cleaning",
     serviceName: "Roof Cleaning",
-    h1Title: "Roof Cleaning in Denver, Lake Norman & Lake Hickory, NC",
-    metaTitle: "Roof Cleaning Denver, Lake Norman & Lake Hickory NC | Steam On Wheels",
-    metaDescription: "Safe soft-wash roof cleaning in Denver, Lake Norman & Lake Hickory, NC. Eliminates black algae streaks, moss & lichen without shingle damage. Call (704) 516-9509.",
+    h1Title: "Roof Cleaning in Huntersville, Davidson, Maiden & Lincoln County, NC",
+    metaTitle: "Roof Cleaning Huntersville, Davidson, Maiden & Lincoln County NC | Steam On Wheels",
+    metaDescription: "Professional ARMA-compliant soft wash roof cleaning in Huntersville, Davidson, Maiden, Lincoln County, Mooresville & Lake Norman NC. Zero high-pressure shingle damage. Call (704) 516-9509.",
     heroBadge: "ARMA-Compliant Roof Care",
     tagline: "Eradicate Black Algae Streaks & Extend Roof Lifespan",
     heroImage: svcRoof,
-    description: "Steam On Wheels delivers professional soft wash roof cleaning across Denver, Lake Norman, Lake Hickory, and surrounding North Carolina communities, restoring the appearance and thermal efficiency of your asphalt shingle or metal roof.",
+    description: "Steam On Wheels provides professional soft wash roof cleaning across Huntersville, Davidson, Maiden, Lincoln County, Mooresville, and Lake Norman, safely eliminating black streaks, moss, and lichen from asphalt shingles and metal roofs.",
     secondaryParagraph: "Those ugly black streaks on your roof are not dirt—they are Gloeocapsa magma, an invasive cyanobacteria that feeds on the limestone filler in asphalt shingles. Our gentle soft-wash treatment kills 100% of organic growth without stripping granules.",
     serviceType: "RoofCleaningService",
     keyStats: [
@@ -187,11 +187,11 @@ export const servicesData: Record<string, ServiceDetailConfig> = {
       { title: "Cedar Shake Roofs", desc: "Gentle chemical neutralization of moss and fungi that causes wood rot in cedar shakes." },
       { title: "Skylights & Solar Panels", desc: "Spot-free rinse that maximizes solar energy absorption and clears obstructed skylight views." }
     ],
-    localRelevanceTitle: "The Danger of Black Algae on North Carolina Roofs",
+    localRelevanceTitle: "Protecting Shingles Across Huntersville, Davidson, Maiden & Lincoln County",
     localRelevanceContent: [
-      "In the Lake Norman area, heavy humidity and shaded wooded lots create ideal breeding grounds for Gloeocapsa magma. These bacteria form a dark, UV-absorbing outer shell that creates the unsightly black streaks visible from the street.",
-      "Left untreated, algae attracts moisture, allowing moss and lichen colonies to form. Moss roots anchor under shingle edges, lifting shingles during winter freezes and creating severe roof leaks.",
-      "Furthermore, black stains absorb excess solar heat, raising your attic temperature and causing your air conditioning system to work significantly harder during hot North Carolina summers. Our soft wash roof cleaning restores your roof's curb appeal and cooling efficiency."
+      "Across Huntersville, Davidson, Maiden, and Lincoln County, mature tree canopies and Lake Norman humidity create ideal conditions for Gloeocapsa magma cyanobacteria to colonize south- and north-facing roof slopes.",
+      "Left untreated, roof algae retains moisture that feeds moss and lichen root systems, loosening protective shingle granules and holding heat in your attic.",
+      "Our zero-high-pressure roof soft washing follows Asphalt Roofing Manufacturers Association (ARMA) guidelines to neutralize black streaks safely and extend shingle longevity across Mecklenburg, Lincoln, Catawba, and Iredell counties."
     ],
     serviceProcess: [
       { step: "01", title: "Gutter & Downspout Preparation", desc: "We inspect downspouts, divert runoff if necessary, and thoroughly hydrate all perimeter landscaping." },
@@ -215,13 +215,13 @@ export const servicesData: Record<string, ServiceDetailConfig> = {
   "concrete-cleaning": {
     slug: "/services/concrete-cleaning",
     serviceName: "Concrete Cleaning",
-    h1Title: "Concrete Cleaning in Denver, Lake Norman & Lake Hickory, NC",
-    metaTitle: "Concrete Cleaning Denver, Lake Norman & Lake Hickory NC | Steam On Wheels",
-    metaDescription: "Professional concrete cleaning & power washing in Denver, Lake Norman & Lake Hickory, NC. Flatwork, patios, sidewalks & pool decks. Call David Hudson: (704) 516-9509.",
+    h1Title: "Concrete, Sidewalk, Patio & Pool Deck Cleaning in Huntersville, Davidson, Maiden & Lincoln County, NC",
+    metaTitle: "Concrete, Sidewalk & Patio Cleaning Huntersville, Davidson, Maiden & Lincoln County NC",
+    metaDescription: "Rotary concrete, sidewalk, patio, brick & pool deck pressure washing in Huntersville, Davidson, Maiden, Lincoln County & Mooresville NC. Streak-free finish. Call (704) 516-9509.",
     heroBadge: "Deep Pore Flatwork Restoration",
-    tagline: "Commercial Rotary Surface Washing for Pristine Patios & Walkways",
+    tagline: "Commercial Rotary Surface Washing for Sidewalks, Patios & Pool Decks",
     heroImage: svcConcrete,
-    description: "Steam On Wheels provides industrial concrete cleaning and pressure washing services throughout Denver, Lake Norman, and the Lake Hickory area, eliminating dark algae, slip hazards, red clay, and ground-in grime.",
+    description: "Steam On Wheels provides thorough concrete cleaning, sidewalk pressure washing, patio cleaning, and pool deck cleaning across Huntersville, Davidson, Maiden, Lincoln County, Mooresville, and Lake Norman.",
     secondaryParagraph: "Using professional-grade rotary surface cleaners and high-output commercial pressure washing equipment, we clean wide expanses of concrete uniformly without leaving the unsightly zebra stripes that standard wand cleaning produces.",
     serviceType: "ConcreteCleaningService",
     keyStats: [
@@ -238,11 +238,11 @@ export const servicesData: Record<string, ServiceDetailConfig> = {
       { title: "Retaining Walls & Steps", desc: "Cleans decorative stone and poured concrete retaining walls, removing dark water run-off stains." },
       { title: "Carports & Garage Floors", desc: "Lifts motor oil, antifreeze residue, and tire rubber marks from interior and exterior concrete." }
     ],
-    localRelevanceTitle: "Why North Carolina Concrete Requires Regular Deep Cleaning",
+    localRelevanceTitle: "Why Concrete, Patios & Pool Decks Need Regular Cleaning in Piedmont NC",
     localRelevanceContent: [
-      "Concrete is extremely porous, acting like a giant sponge for moisture, oil, tree sap, and red clay in North Carolina. When humidity spikes during summer and autumn, micro-organisms colonize concrete pores, creating dark, slippery films.",
-      "In Lake Norman neighborhoods, shade from mature oak and pine trees keeps driveways and patios damp, accelerating the formation of black mold and green algae that pose serious slip hazards for families and guests.",
-      "Our multi-stage concrete cleaning combines pre-treatment algaecides, dual-nozzle rotary scrubbing, and high-volume flushing to extract grime deep within the concrete matrix, leaving bright, uniform surfaces."
+      "Concrete and pavers are naturally porous, acting like a sponge for moisture, Carolina red clay, tree tannins, and summer humidity across Huntersville, Davidson, Maiden, and Lincoln County.",
+      "Shaded sidewalks, backyard patios, brick walkways, and lakeside pool decks rapidly develop dark, slippery algae films that become hazardous for family and guests when wet.",
+      "Our multi-stage concrete cleaning pairs targeted pre-treatment with calibrated rotary surface cleaners to deliver even, stripe-free restoration on sidewalks, patios, decks, and pool surrounds."
     ],
     serviceProcess: [
       { step: "01", title: "Surface Clearing & Pre-Treatment", desc: "We blow off loose debris and apply specialized algaecides to break down organic biofilms inside concrete pores." },
@@ -266,13 +266,13 @@ export const servicesData: Record<string, ServiceDetailConfig> = {
   "driveway-cleaning": {
     slug: "/services/driveway-cleaning",
     serviceName: "Driveway Cleaning",
-    h1Title: "Driveway Cleaning in Denver, Lake Norman & Lake Hickory, NC",
-    metaTitle: "Driveway Cleaning Denver, Lake Norman & Lake Hickory NC | Steam On Wheels",
-    metaDescription: "Expert driveway cleaning in Denver, Lake Norman & Lake Hickory, NC. Eradicate oil stains, tire marks & NC red clay. 15+ years experience. Call (704) 516-9509.",
+    h1Title: "Driveway Cleaning in Huntersville, Davidson, Maiden & Lincoln County, NC",
+    metaTitle: "Driveway Cleaning Huntersville, Davidson, Maiden & Lincoln County NC | Steam On Wheels",
+    metaDescription: "Affordable driveway pressure washing in Huntersville, Davidson, Maiden, Lincoln County & Mooresville NC. Erase oil stains, tire marks & red clay. Call (704) 516-9509.",
     heroBadge: "Driveway Curb Appeal Revival",
     tagline: "Stain Extraction, Degreasing & Carolina Red Clay Removal",
     heroImage: svcDriveway,
-    description: "Steam On Wheels offers specialized driveway cleaning and power washing services across Denver, Sherrills Ford, Lake Norman, Lake Hickory, and surrounding communities, restoring dirty, stained driveways to showroom condition.",
+    description: "Steam On Wheels delivers specialized driveway pressure washing across Huntersville, Davidson, Maiden, Lincoln County, Mooresville, and Lake Norman—removing embedded black algae, vehicle fluid stains, and North Carolina red clay.",
     secondaryParagraph: "Your driveway is the first feature visitors and neighbors see. We utilize professional hot-water washing, specialized degreasers, and rust/clay extractors to remove motor oil stains, tire rubber, and persistent North Carolina red clay.",
     serviceType: "DrivewayCleaningService",
     keyStats: [
@@ -289,11 +289,11 @@ export const servicesData: Record<string, ServiceDetailConfig> = {
       { title: "Asphalt Aprons & Curbs", desc: "Safe degreasing and sediment cleanup along street curbs and asphalt transitions." },
       { title: "Driveway Approach & Culverts", desc: "Cleans street aprons, stone borders, and drainage headwalls." }
     ],
-    localRelevanceTitle: "Combating Carolina Red Clay & Oil Stains on Driveways",
+    localRelevanceTitle: "Eliminating Carolina Red Clay & Oil on Local Driveways",
     localRelevanceContent: [
-      "North Carolina is famous for iron-oxide rich red clay soil. During construction, landscaping, or wet weather, red clay gets tracked onto driveways where it binds chemically into the concrete pores, leaving stubborn orange-red stains that standard hose water cannot remove.",
-      "Additionally, parked vehicles deposit engine oil, transmission fluid, and brake dust that bake into driveway surfaces under the Carolina sun.",
-      "Steam On Wheels employs specialized acid and alkaline chemical spot treatments engineered specifically to dissolve red clay iron bonds and emulsify petroleum grease, followed by 4,000 PSI rotary surface cleaning for an immaculate transformation."
+      "Iron-rich red clay throughout Lincoln County, Maiden, Huntersville, and Davidson tracks easily onto poured concrete and paver driveways during wet seasons and construction, binding chemically into surface pores.",
+      "Meanwhile, parked vehicles leave oil drips, transmission spots, and tire tracks that bake in under the summer sun.",
+      "Steam On Wheels combines industrial degreasers, specialized clay-lifting treatments, and rotary surface cleaning to restore clean, bright driveways in Mooresville, Lake Norman, and all surrounding NC towns."
     ],
     serviceProcess: [
       { step: "01", title: "Stain Spot-Treatment", desc: "We apply concentrated industrial degreasers to oil spots and specialized iron-lifters to red clay stains." },
@@ -317,13 +317,13 @@ export const servicesData: Record<string, ServiceDetailConfig> = {
   "commercial-pressure-washing": {
     slug: "/services/commercial-pressure-washing",
     serviceName: "Commercial Pressure Washing",
-    h1Title: "Commercial Pressure Washing in Denver, Lake Norman & Lake Hickory, NC",
-    metaTitle: "Commercial Pressure Washing Denver, Lake Norman & Lake Hickory NC | Steam On Wheels",
-    metaDescription: "Professional commercial pressure washing in Denver, Lake Norman & Lake Hickory, NC. Storefronts, warehouses, dumpster pads & parking lots. Call (704) 516-9509.",
+    h1Title: "Commercial Pressure Washing & Building Washing in Huntersville, Davidson, Maiden & Lincoln County, NC",
+    metaTitle: "Commercial Pressure Washing & Building Washing Huntersville, Davidson & Lincoln County NC",
+    metaDescription: "Commercial pressure washing & exterior building washing in Huntersville, Davidson, Maiden, Lincoln County & Mooresville NC. Storefronts, walkways & dumpster pads. $2M insured. (704) 516-9509.",
     heroBadge: "Commercial & Industrial Facility Care",
-    tagline: "Showcase a Pristine, Professional Image for Your Business",
+    tagline: "Commercial Building Washing, Storefronts & Walkway Maintenance",
     heroImage: svcCommercial,
-    description: "Steam On Wheels provides commercial exterior pressure washing and building washing across Denver, Lake Norman, Lake Hickory, Hickory, and Mooresville for businesses, property managers, and retail centers.",
+    description: "Steam On Wheels delivers commercial pressure washing and building washing across Huntersville, Davidson, Maiden, Lincoln County, Mooresville, and Lake Norman for retail plazas, restaurants, industrial buildings, and HOAs.",
     secondaryParagraph: "We understand that clean storefronts, grease-free dumpster pads, and spotless walkways directly influence customer perception and safety compliance. We offer flexible off-hours and weekend scheduling to ensure zero disruption to your business operations.",
     serviceType: "CommercialCleaningService",
     keyStats: [
@@ -340,11 +340,11 @@ export const servicesData: Record<string, ServiceDetailConfig> = {
       { title: "Office Buildings & Medical Centers", desc: "Multi-story soft washing of brick, glass, aluminum composite panels, and concrete walkways." },
       { title: "HOA Common Areas & Clubhouses", desc: "Cleans community pools, tennis courts, entry monument signs, and subdivision sidewalks." }
     ],
-    localRelevanceTitle: "Commercial Property Maintenance Across Highway 16, I-40 & Lake Norman",
+    localRelevanceTitle: "Commercial Maintenance Along I-77, Highway 73, US-321 & Highway 16",
     localRelevanceContent: [
-      "Commercial properties along Highway 16 in Denver, US-321 and I-40 near Lake Hickory, and the Lake Norman corridor face intense vehicle traffic, diesel particulate settling, and heavy foot traffic. Dirty sidewalks and stained facades can deter prospective customers and lower commercial property values.",
-      "Furthermore, grease and algae on commercial sidewalks create severe slip-and-fall liability hazards for retail tenants and property managers.",
-      "Steam On Wheels is fully equipped with industrial hot-water power washing trailers, high-capacity water tanks, and commercial-grade reclaim compliance capabilities. We carry $2,000,000 in general liability insurance and provide comprehensive vendor documentation."
+      "Retail centers and offices along I-77 in Huntersville and Davidson, industrial facilities along US-321 in Maiden and Lincolnton, and commercial hubs in Mooresville face constant foot traffic, exhaust soot, gum, and weather staining.",
+      "Grease and dark algae on pedestrian entryways create slip-and-fall hazards that hurt customer impressions and increase liability.",
+      "Carrying $2,000,000 in liability insurance and operating hot-water commercial rigs with flexible overnight scheduling, Steam On Wheels keeps Lincoln, Mecklenburg, Iredell, and Catawba County businesses spotless without disrupting daytime operations."
     ],
     serviceProcess: [
       { step: "01", title: "Commercial Scope Assessment", desc: "We conduct on-site walk-throughs, map water access, identify safety zones, and provide itemized commercial bids." },
@@ -368,13 +368,13 @@ export const servicesData: Record<string, ServiceDetailConfig> = {
   "emergency-service": {
     slug: "/services/emergency-service",
     serviceName: "24/7 Emergency Service",
-    h1Title: "24/7 Emergency Pressure Washing in Denver, Lake Norman & Lake Hickory, NC",
-    metaTitle: "24/7 Emergency Pressure Washing Denver & Lake Norman NC | Steam On Wheels",
-    metaDescription: "24/7 emergency pressure washing & exterior cleaning in Denver, Lake Norman & Lake Hickory, NC. Urgent spill cleanup, graffiti removal & storm cleanup. Call (704) 516-9509.",
+    h1Title: "24/7 Emergency Pressure Washing in Huntersville, Davidson, Maiden & Lincoln County, NC",
+    metaTitle: "24/7 Emergency Pressure Washing Huntersville, Davidson, Maiden & Lincoln County NC",
+    metaDescription: "24/7 emergency pressure washing across Huntersville, Davidson, Maiden, Lincoln County, Mooresville & Lake Norman NC. Rapid spill cleanup, graffiti removal & urgent washing. (704) 516-9509.",
     heroBadge: "24/7 Immediate Dispatch",
     tagline: "Rapid Response Exterior Cleaning & Spill Containment",
     heroImage: svcPressureWash,
-    description: "Steam On Wheels provides 24/7 emergency exterior pressure washing and cleanup services across Denver, Lake Norman, Lake Hickory, and surrounding North Carolina counties for critical situations that cannot wait.",
+    description: "Steam On Wheels provides 24/7 emergency exterior pressure washing across Huntersville, Davidson, Maiden, Lincoln County, Mooresville, and Lake Norman for urgent commercial spills, graffiti removal, and rapid cleanup.",
     secondaryParagraph: "Whether your business faces an urgent commercial grease or oil spill, graffiti vandalism before opening hours, pre-inspection health code emergencies, or post-storm debris hazards, owner David Hudson is ready to dispatch immediately.",
     serviceType: "EmergencyCleaningService",
     keyStats: [
@@ -391,11 +391,11 @@ export const servicesData: Record<string, ServiceDetailConfig> = {
       { title: "Pre-Inspection Urgent Cleanups", desc: "Rapid cleaning for urgent real estate closings, municipal inspections, or corporate VIP visits." },
       { title: "Emergency Slip-and-Fall Hazard Remediation", desc: "Quick removal of slick algae or chemical slicks from high-traffic pedestrian walkways." }
     ],
-    localRelevanceTitle: "When You Need Immediate Pressure Washing in Denver, Lake Norman & Lake Hickory",
+    localRelevanceTitle: "Immediate Dispatch Across Mecklenburg, Lincoln, Iredell & Catawba Counties",
     localRelevanceContent: [
-      "Property emergencies don't wait for standard business hours. An unexpected hydraulic fluid leak on a commercial parking deck, offensive graffiti on a storefront, or a major kitchen grease spill outside a restaurant requires immediate professional intervention.",
-      "Steam On Wheels maintains a dedicated emergency response unit equipped with self-contained commercial hot-water pressure washing trailers, high-temperature boilers, and eco-safe degreasers.",
-      "We serve commercial property owners, restaurant operators, industrial plant managers, and residential estates with round-the-clock emergency support across Denver, Lake Norman, Lake Hickory, Hickory, Sherrills Ford, and Mooresville."
+      "Property emergencies don't wait for normal business hours—whether a hydraulic fluid leak hits a warehouse dock in Maiden or Lincoln County, graffiti appears on a retail storefront in Huntersville or Davidson, or kitchen grease threatens a Mooresville inspection.",
+      "Steam On Wheels maintains self-contained mobile hot-water pressure washing trailers ready to deploy rapidly with onboard water capability.",
+      "We respond 24/7 across Huntersville, Davidson, Maiden, Lincoln County, Mooresville, Lake Norman, Denver, and surrounding North Carolina communities."
     ],
     serviceProcess: [
       { step: "01", title: "Emergency Phone Call & Immediate Intake", desc: "Call owner David Hudson directly at (704) 516-9509. We assess the emergency and mobilize immediately." },

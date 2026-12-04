@@ -60,29 +60,29 @@ export function Nav() {
               <span className="text-white text-[10px] tracking-wider font-semibold">FOLLOW US ON:</span>
               <div className="flex items-center gap-3">
                 <a
-                  href="https://www.facebook.com"
+                  href="https://www.facebook.com/profile.php?id=100064479438290"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="text-white hover:text-[#1877F2] transition-colors"
-                  aria-label="Facebook"
+                  aria-label="Steam On Wheels Facebook"
                 >
                   <Facebook className="h-5 w-5" />
                 </a>
                 <a
-                  href="https://www.instagram.com"
+                  href="https://www.yelp.com/biz/steam-on-wheels-maiden"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="text-white hover:text-[#E1306C] transition-colors"
-                  aria-label="Instagram"
+                  className="text-white hover:text-[#FF1A1A] transition-colors text-xs font-extrabold px-1"
+                  aria-label="Steam On Wheels Yelp Profile"
                 >
-                  <Instagram className="h-5 w-5" />
+                  Yelp
                 </a>
                 <a
-                  href="https://g.page"
+                  href="https://share.google/osHal5obvrAlqrysa"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="text-white hover:text-[#4285F4] transition-colors flex items-center"
-                  aria-label="Google"
+                  aria-label="Steam On Wheels Google Business Profile"
                 >
                   <svg className="h-5 w-5 fill-current" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
                     <path d="M12.24 10.285V14.4h6.887c-.648 2.41-2.519 4.114-5.136 4.114-3.54 0-6.423-2.883-6.423-6.423 0-3.54 2.883-6.423 6.423-6.423 1.547 0 2.96.549 4.07 1.547l3.052-3.052C19.296 2.453 15.932 1 12.24 1 6.033 1 12.24s5.033 11.24 11.24 11.24c6.478 0 10.793-4.537 10.793-11 0-.746-.067-1.467-.19-2.195H12.24z" />

@@ -18,28 +18,29 @@ import {
 import { Nav } from "./Nav";
 import { Footer } from "./Footer";
 import { Breadcrumbs } from "./Breadcrumbs";
+import { PageSeoSchema } from "./PageSeoSchema";
 import { citiesData } from "@/lib/citiesData";
 
 const countiesServed = [
   {
+    name: "Mecklenburg County",
+    cities: ["Huntersville", "Davidson", "Cornelius", "Birkdale", "River Run"],
+    desc: "Priority coverage across North Mecklenburg, including Huntersville neighborhoods, Davidson College corridors, Lake Norman waterfront homes, and commercial retail centers."
+  },
+  {
     name: "Lincoln County",
-    cities: ["Denver", "Westport", "Sailview", "Lincolnton", "Iron Station"],
-    desc: "Primary focus along the western shore of Lake Norman, Denver, and the Highway 16 / Highway 73 corridors."
+    cities: ["Denver", "Lincolnton", "Iron Station", "Westport", "Pumpkin Center"],
+    desc: "Full county-wide pressure washing and soft washing from Denver and Highway 16 west toward Lincolnton, rural acreage estates, and commercial corridors."
   },
   {
     name: "Catawba County",
-    cities: ["Lake Hickory", "Hickory", "Sherrills Ford", "Terrell", "Newton", "Conover", "Maiden"],
-    desc: "Serving Lake Hickory, Greater Hickory, and eastern Catawba County with specialized lakefront soft washing and commercial power washing."
+    cities: ["Maiden", "Lake Hickory", "Sherrills Ford", "Newton", "Conover", "Hickory"],
+    desc: "Serving Maiden residential streets and US-321 businesses alongside Sherrills Ford, Lake Hickory, and Catawba County industrial corridors."
   },
   {
     name: "Iredell County",
-    cities: ["Mooresville", "Troutman", "Statesville", "Mount Mourne", "Shepherds"],
-    desc: "Home to our dispatch headquarters. We provide daily residential and commercial exterior cleaning across Lake Norman's east shore and all of Iredell County."
-  },
-  {
-    name: "Mecklenburg County",
-    cities: ["Cornelius", "Davidson", "Huntersville", "North Charlotte"],
-    desc: "Extensive service across northern Mecklenburg County, from The Peninsula to Birkdale Village and River Run."
+    cities: ["Mooresville", "Mount Mourne", "Troutman", "Statesville"],
+    desc: "Home to our Mooresville dispatch headquarters (107 Kase Ct). Daily residential and commercial exterior cleaning across Lake Norman's east shore and Iredell County."
   }
 ];
 
@@ -50,6 +51,12 @@ export function ServiceAreasHubPage() {
 
   return (
     <div className="min-h-screen bg-slate-950 text-slate-100 selection:bg-sky-500 selection:text-white">
+      <PageSeoSchema
+        path="/service-areas"
+        name="Service Areas | Huntersville, Davidson, Maiden, Lincoln County & Lake Norman NC"
+        description="Explore Steam On Wheels pressure washing coverage across Huntersville, Davidson, Maiden, Lincoln County, Mooresville, and Lake Norman, NC."
+        breadcrumbName="Service Areas"
+      />
       <Nav />
       <Breadcrumbs items={breadcrumbs} className="pt-24 lg:pt-28" />
 
@@ -68,12 +75,12 @@ export function ServiceAreasHubPage() {
             <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight text-white leading-tight mb-6">
               Pressure Washing &amp; Exterior Cleaning Across{" "}
               <span className="text-transparent bg-clip-text bg-gradient-to-r from-sky-400 to-blue-500">
-                Denver, Lake Norman &amp; Lake Hickory, NC
+                Huntersville, Davidson, Maiden, Lincoln County &amp; Lake Norman, NC
               </span>
             </h1>
 
             <p className="text-base sm:text-lg text-slate-300 font-medium leading-relaxed mb-8">
-              Serving Denver, Lake Norman, Lake Hickory, and surrounding communities within a 50-mile radius, Steam On Wheels provides prompt, professional pressure washing, soft house washing, roof algae cleaning, and concrete degreasing across Lincoln, Catawba, Iredell, and Mecklenburg Counties.
+              Dispatched from 107 Kase Ct in Mooresville, Steam On Wheels delivers reliable residential and commercial pressure washing, soft house washing, roof algae removal, and concrete cleaning across Huntersville, Davidson, Maiden, Lincoln County, Mooresville, and the entire Lake Norman region.
             </p>
 
             <div className="flex flex-wrap items-center gap-4">

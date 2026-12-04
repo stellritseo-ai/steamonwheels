@@ -17,11 +17,39 @@ import {
   Home,
   ArrowRight,
   Check,
+  Quote,
 } from "lucide-react";
 import { Nav } from "../Nav";
 import { Footer } from "../Footer";
 import { Breadcrumbs, BreadcrumbItem } from "../Breadcrumbs";
 import { CityConfig } from "@/lib/citiesData";
+import gallery1 from "@/assets/steam/gallery1.jpg";
+import gallery2 from "@/assets/steam/gallery2.jpg";
+import gallery3 from "@/assets/steam/gallery3.jpg";
+import gallery6 from "@/assets/steam/gallery6.jpg";
+
+const projectShowcase = [
+  {
+    src: gallery1,
+    title: "Vinyl & Brick Siding Soft Wash",
+    alt: "Soft wash house exterior siding cleaning removing algae and mildew streaks",
+  },
+  {
+    src: gallery2,
+    title: "Concrete Driveway & Sidewalk Brightening",
+    alt: "Surface cleaner pressure washing restoring a residential concrete driveway",
+  },
+  {
+    src: gallery3,
+    title: "Roof Soft Wash Black-Streak Removal",
+    alt: "Low-pressure roof soft wash treatment clearing Gloeocapsa magma roof stains",
+  },
+  {
+    src: gallery6,
+    title: "Commercial Storefront & Walkway Wash",
+    alt: "Commercial pressure washing of brick entryway, walkways, and storefront masonry",
+  },
+];
 
 export function CityLandingPage({ city }: { city: CityConfig }) {
   const [openFaq, setOpenFaq] = useState<number | null>(0);
@@ -35,11 +63,15 @@ export function CityLandingPage({ city }: { city: CityConfig }) {
   const localBusinessJsonLd = {
     "@context": "https://schema.org",
     "@type": "HomeAndConstructionBusiness",
+    "@id": `https://www.steamonwheelsnc.com${city.slug}#localbusiness`,
     "name": `Steam On Wheels - ${city.cityName}`,
     "telephone": "+1-704-516-9509",
-    "url": `https://steamonwheelsnc.com${city.slug}`,
-    "image": "https://steamonwheelsnc.com/favicon.png",
+    "url": `https://www.steamonwheelsnc.com${city.slug}`,
+    "image": "https://www.steamonwheelsnc.com/favicon.png",
     "priceRange": "$$",
+    "parentOrganization": {
+      "@id": "https://www.steamonwheelsnc.com/#organization"
+    },
     "address": {
       "@type": "PostalAddress",
       "streetAddress": "107 Kase Ct",
@@ -49,7 +81,7 @@ export function CityLandingPage({ city }: { city: CityConfig }) {
       "addressCountry": "US"
     },
     "areaServed": {
-      "@type": "City",
+      "@type": city.areaType || "City",
       "name": city.cityName
     },
     "hasOfferCatalog": {
@@ -80,6 +112,21 @@ export function CityLandingPage({ city }: { city: CityConfig }) {
     }))
   };
 
+  const webPageJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "@id": `https://www.steamonwheelsnc.com${city.slug}#webpage`,
+    "url": `https://www.steamonwheelsnc.com${city.slug}`,
+    "name": city.metaTitle,
+    "description": city.metaDescription,
+    "isPartOf": {
+      "@id": "https://www.steamonwheelsnc.com/#website"
+    },
+    "about": {
+      "@id": "https://www.steamonwheelsnc.com/#business"
+    }
+  };
+
   return (
     <div className="min-h-screen bg-slate-950 text-slate-100 selection:bg-sky-500 selection:text-white">
       {/* Schema Injection */}
@@ -90,6 +137,10 @@ export function CityLandingPage({ city }: { city: CityConfig }) {
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageJsonLd) }}
       />
 
       <Nav />
@@ -256,6 +307,72 @@ export function CityLandingPage({ city }: { city: CityConfig }) {
         </div>
       </section>
 
+      {/* Genuine Project Photography & Verified Review */}
+      <section className="py-16 bg-slate-950 border-t border-slate-800">
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
+            <div>
+              <span className="text-xs font-extrabold uppercase tracking-widest text-sky-400 block mb-2">
+                Verified Work Across Our North Carolina Route
+              </span>
+              <h2 className="text-2xl sm:text-3xl font-extrabold text-white tracking-tight">
+                Recent Exterior Cleaning Examples Near {city.cityName}
+              </h2>
+            </div>
+            <Link
+              to="/gallery"
+              className="inline-flex items-center gap-1.5 text-xs font-bold text-sky-400 hover:text-sky-300 transition-colors"
+            >
+              View Full Project Gallery <ArrowRight className="h-3.5 w-3.5" />
+            </Link>
+          </div>
+
+          <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+            {projectShowcase.map((item) => (
+              <div
+                key={item.title}
+                className="group rounded-2xl overflow-hidden bg-slate-900 border border-slate-800"
+              >
+                <div className="aspect-[4/3] overflow-hidden">
+                  <img
+                    src={item.src}
+                    alt={`${item.alt} near ${city.cityName}`}
+                    loading="lazy"
+                    className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                  />
+                </div>
+                <div className="p-4">
+                  <p className="text-xs font-bold text-white">{item.title}</p>
+                </div>
+              </div>
+            ))}
+          </div>
+
+          {city.testimonial && (
+            <div className="mt-10 rounded-2xl bg-slate-900/90 border border-slate-800 p-6 sm:p-8 flex flex-col md:flex-row md:items-center justify-between gap-6">
+              <div className="space-y-3 max-w-3xl">
+                <div className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-sky-400">
+                  <Quote className="h-4 w-4" />
+                  Verified Customer Feedback
+                </div>
+                <p className="text-sm sm:text-base text-slate-200 leading-relaxed italic">
+                  &ldquo;{city.testimonial.quote}&rdquo;
+                </p>
+                <p className="text-xs font-bold text-slate-400">
+                  {city.testimonial.author} — <span className="text-slate-300">{city.testimonial.role}</span>
+                </p>
+              </div>
+              <Link
+                to="/reviews"
+                className="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-slate-800 hover:bg-slate-700 text-xs font-bold text-white shrink-0 transition-colors"
+              >
+                Read More Customer Reviews <ArrowRight className="h-3.5 w-3.5" />
+              </Link>
+            </div>
+          )}
+        </div>
+      </section>
+
       {/* Local FAQs */}
       <section className="py-20 bg-slate-950 border-t border-slate-800">
         <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
@@ -313,7 +430,7 @@ export function CityLandingPage({ city }: { city: CityConfig }) {
       <section className="py-16 bg-slate-900/60 border-t border-slate-800">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 text-center">
           <h2 className="text-xl font-bold text-white mb-2">Nearby Communities We Also Serve</h2>
-          <p className="text-xs text-slate-400 mb-6">Explore our pressure washing and exterior cleaning services in adjacent Lake Norman towns:</p>
+          <p className="text-xs text-slate-400 mb-6">Explore our pressure washing and exterior cleaning services in adjacent North Carolina communities:</p>
           <div className="flex flex-wrap justify-center gap-2.5">
             {city.neighboringCities.map((neighbor, i) => (
               <Link

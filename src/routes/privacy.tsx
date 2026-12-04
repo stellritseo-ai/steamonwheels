@@ -17,10 +17,10 @@ export const Route = createFileRoute("/privacy")({
           "Privacy Policy and data protection terms for Steam On Wheels LLC across Denver, Lake Norman & Lake Hickory, NC.",
       },
       { property: "og:type", content: "website" },
-      { property: "og:url", content: "https://steamonwheelsnc.com/privacy" },
+      { property: "og:url", content: "https://www.steamonwheelsnc.com/privacy" },
       { name: "twitter:card", content: "summary" },
     ],
-    links: [{ rel: "canonical", href: "https://steamonwheelsnc.com/privacy" }],
+    links: [{ rel: "canonical", href: "https://www.steamonwheelsnc.com/privacy" }],
   }),
   component: PrivacyRoute,
 });

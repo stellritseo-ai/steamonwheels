@@ -4,28 +4,28 @@ import { ServiceAreasHubPage } from "@/components/site/ServiceAreasHubPage";
 export const Route = createFileRoute("/service-areas/")({
   head: () => ({
     meta: [
-      { title: "Service Areas | Pressure Washing Denver, Lake Norman & Lake Hickory NC" },
+      { title: "Service Areas | Huntersville, Davidson, Maiden, Lincoln County & Lake Norman NC" },
       {
         name: "description",
         content:
-          "Steam On Wheels provides professional pressure washing, roof cleaning & house washing across Denver, Lake Norman, Lake Hickory, Sherrills Ford, Cornelius, Davidson, Huntersville & Mooresville NC. Call (704) 516-9509.",
+          "Steam On Wheels provides residential & commercial pressure washing, house washing & roof cleaning in Huntersville, Davidson, Maiden, Lincoln County, Mooresville & Lake Norman NC.",
       },
       {
         name: "keywords",
         content:
-          "Pressure Washing Service Areas NC, Pressure Washing Denver NC, Pressure Washing Lake Norman NC, Pressure Washing Lake Hickory NC, House Washing Denver NC, Roof Cleaning Lake Hickory, Pressure Washing Sherrills Ford",
+          "Pressure Washing Service Areas NC, Pressure Washing Huntersville NC, Pressure Washing Davidson NC, Pressure Washing Maiden NC, Pressure Washing Lincoln County NC, Pressure Washing Mooresville NC, Pressure Washing Lake Norman NC",
       },
-      { property: "og:title", content: "Service Areas | Pressure Washing Denver, Lake Norman & Lake Hickory NC" },
+      { property: "og:title", content: "Service Areas | Huntersville, Davidson, Maiden, Lincoln County & Lake Norman NC" },
       {
         property: "og:description",
         content:
-          "Explore our North Carolina service areas across Denver, Lake Norman, Lake Hickory, and surrounding counties. 15+ years experience, licensed & insured.",
+          "Explore Steam On Wheels exterior cleaning coverage across Huntersville, Davidson, Maiden, Lincoln County, Mooresville, and Lake Norman, NC.",
       },
       { property: "og:type", content: "website" },
-      { property: "og:url", content: "https://steamonwheelsnc.com/service-areas" },
+      { property: "og:url", content: "https://www.steamonwheelsnc.com/service-areas" },
       { name: "twitter:card", content: "summary_large_image" },
     ],
-    links: [{ rel: "canonical", href: "https://steamonwheelsnc.com/service-areas" }],
+    links: [{ rel: "canonical", href: "https://www.steamonwheelsnc.com/service-areas" }],
   }),
   component: ServiceAreasHubRoute,
 });

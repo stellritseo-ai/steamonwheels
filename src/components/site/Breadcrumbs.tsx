@@ -21,13 +21,13 @@ export function Breadcrumbs({ items, className = "" }: BreadcrumbsProps) {
         "@type": "ListItem",
         "position": 1,
         "name": "Home",
-        "item": "https://steamonwheelsnc.com/"
+        "item": "https://www.steamonwheelsnc.com/"
       },
       ...items.map((item, index) => ({
         "@type": "ListItem",
         "position": index + 2,
         "name": item.label,
-        ...(item.href ? { "item": item.href.startsWith("http") ? item.href : `https://steamonwheelsnc.com${item.href}` } : {})
+        ...(item.href ? { "item": item.href.startsWith("http") ? item.href : `https://www.steamonwheelsnc.com${item.href}` } : {})
       }))
     ]
   };

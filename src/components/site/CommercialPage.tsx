@@ -2,6 +2,7 @@ import { useState, useRef, useEffect } from "react";
 import { motion } from "framer-motion";
 import { Nav } from "./Nav";
 import { Footer } from "./Footer";
+import { PageSeoSchema } from "./PageSeoSchema";
 import heroImg from "@/assets/hero.jpg";
 import heroVideo from "@/assets/hero.mp4";
 import serviceHouseImg from "@/assets/service-house.jpg";
@@ -240,6 +241,13 @@ const STYLES = `
 export function CommercialPage() {
   return (
     <div className="w-full bg-background overflow-hidden">
+      <PageSeoSchema
+        path="/commercial"
+        name="Commercial Pressure Washing & Building Washing | Huntersville, Davidson & Lincoln County NC"
+        description="Commercial exterior building washing, storefront cleaning, parking lot degreasing, and HOA exterior maintenance across Huntersville, Davidson, Maiden, Lincoln County, and Mooresville, NC."
+        breadcrumbName="Commercial Services"
+        serviceName="Commercial Pressure Washing"
+      />
       <style>{STYLES}</style>
       <Nav />
 
@@ -328,7 +336,7 @@ export function CommercialPage() {
               <span>Call: (704) 516-9509</span>
             </a>
             <a
-              href="#contact"
+              href="/estimate"
               className="inline-flex items-center justify-center gap-1.5 rounded-full border border-white/20 bg-white/5 backdrop-blur-md px-5 sm:px-7 py-3 sm:py-3.5 text-white text-[10px] sm:text-xs font-bold uppercase tracking-wider hover:bg-white hover:text-neutral-900 hover:scale-[1.03] active:scale-[0.98] transition-all duration-300 w-full sm:w-auto"
             >
               <span>Request Commercial Bid</span>

@@ -1,6 +1,7 @@
 export interface CityConfig {
   slug: string;
   cityName: string;
+  areaType?: "City" | "AdministrativeArea" | "Place";
   county: string;
   zipCodes: string[];
   h1Title: string;
@@ -27,6 +28,11 @@ export interface CityConfig {
     q: string;
     a: string;
   }[];
+  testimonial?: {
+    quote: string;
+    author: string;
+    role: string;
+  };
   neighboringCities: {
     name: string;
     href: string;
@@ -34,6 +40,322 @@ export interface CityConfig {
 }
 
 export const citiesData: Record<string, CityConfig> = {
+  "huntersville-nc": {
+    slug: "/service-areas/huntersville-nc",
+    cityName: "Huntersville, NC",
+    areaType: "City",
+    county: "Mecklenburg County",
+    zipCodes: ["28078"],
+    h1Title: "Pressure Washing in Huntersville, NC",
+    metaTitle: "Pressure Washing Huntersville NC | House, Roof & Driveway Cleaning | Steam On Wheels",
+    metaDescription: "Top-rated pressure washing in Huntersville, NC. Safe soft house washing, roof cleaning, driveway & concrete cleaning, deck & fence washing, and commercial building washing in Birkdale & 28078. Call (704) 516-9509.",
+    primaryKeyword: "pressure washing Huntersville NC",
+    secondaryKeywords: [
+      "pressure washing Huntersville NC",
+      "pressure washing company Huntersville NC",
+      "house washing Huntersville NC",
+      "soft washing Huntersville NC",
+      "roof cleaning Huntersville NC",
+      "driveway cleaning Huntersville NC",
+      "concrete cleaning Huntersville NC",
+      "sidewalk pressure washing Huntersville NC",
+      "patio cleaning Huntersville NC",
+      "deck cleaning Huntersville NC",
+      "commercial pressure washing Huntersville NC",
+      "residential pressure washing Huntersville NC",
+      "exterior house cleaning Huntersville NC",
+      "building washing Huntersville NC",
+      "gutter cleaning Huntersville NC",
+      "fence cleaning Huntersville NC",
+      "brick cleaning Huntersville NC",
+      "pool deck cleaning Huntersville NC",
+      "power washing Huntersville NC",
+      "affordable pressure washing Huntersville NC"
+    ],
+    heroBadge: "Huntersville, Birkdale & Skybrook Service",
+    introDescription: "Steam On Wheels LLC provides residential and commercial pressure washing in Huntersville, NC (28078), delivering low-pressure house washing, soft roof cleaning, concrete and driveway stain removal, patio, deck, fence, and brick cleaning, gutter brightening, and commercial building washing across Birkdale Village, Skybrook, Vermilion, Northstone, and the Gilead Road corridor.",
+    localCharacteristics: {
+      headline: "Why Huntersville Homes & Businesses Need Specialized Exterior Cleaning",
+      points: [
+        "Tree-lined neighborhoods across Skybrook, Northstone, Olmsted, and Vermilion trap summer humidity and heavy spring pine pollen, accelerating green algae on vinyl, Hardie board, and brick siding as well as black Gloeocapsa magma streaks on asphalt roofs.",
+        "Red Carolina clay and vehicle drips stain concrete driveways, pool decks, patios, and neighborhood sidewalks—requiring specialized iron-oxide and degreaser pre-treatments paired with rotary surface cleaners rather than damaging wand blasting.",
+        "Active Homeowners Associations throughout Huntersville require algae-free siding, bright gutters, and clean wood or composite decks and fences to maintain curb appeal and avoid violation letters.",
+        "High-traffic retail centers and restaurants around Birkdale Village, Sam Furr Road (NC-73), Statesville Road (US-21), and I-77 Exit 23/25 require overnight 200°F hot-water commercial building washing, sidewalk gum removal, and dumpster pad sanitization."
+      ]
+    },
+    propertyTypesServed: [
+      { title: "Single-Family Subdivision Homes", desc: "Complete exterior house washing, soft roof cleaning, brick cleaning, gutter brightening, and driveway pressure washing tailored for Huntersville HOA communities." },
+      { title: "Outdoor Living: Decks, Patios, Fences & Pool Decks", desc: "Gentle low-pressure soft washing for pressure-treated wood and composite decks, paver patios, vinyl or cedar privacy fences, and slip-resistant pool deck cleaning." },
+      { title: "Retail Storefronts, Restaurants & Plazas", desc: "After-hours commercial pressure washing, building washing, awning cleaning, sidewalk pressure washing, and 200°F dumpster pad degreasing around Birkdale and NC-73." },
+      { title: "Corporate Parks & Multi-Family Communities", desc: "Scheduled exterior maintenance for Huntersville office complexes, medical buildings, townhomes, and HOA clubhouse walkways." }
+    ],
+    servicesOffered: [
+      { title: "House Washing & Soft Washing", href: "/services/house-washing", desc: "Low-pressure (<100 PSI) exterior house cleaning safe for vinyl, Hardie board, brick, and stucco siding." },
+      { title: "Roof Cleaning", href: "/services/roof-cleaning", desc: "ARMA-compliant soft wash roof cleaning that removes black algae streaks, moss, and lichen without shingle damage." },
+      { title: "Driveway & Concrete Cleaning", href: "/services/driveway-cleaning", desc: "Rotary surface cleaning and hot-water degreasing for driveways, sidewalks, patios, and pool decks." },
+      { title: "Concrete, Patio & Deck Cleaning", href: "/services/concrete-cleaning", desc: "Deep-pore flatwork restoration, brick cleaning, fence cleaning, and slip-hazard removal." },
+      { title: "Commercial Building Washing", href: "/services/commercial-pressure-washing", desc: "Commercial pressure washing and building washing for Huntersville storefronts, plazas, and offices." },
+      { title: "24/7 Emergency Cleanup", href: "/services/emergency-service", desc: "Rapid-response spill cleanup, graffiti removal, and urgent pre-inspection washing in Huntersville." }
+    ],
+    localFaqs: [
+      { q: "What exterior surfaces do you clean in Huntersville, NC?", a: "We clean vinyl, brick, stucco, and Hardie board house siding, asphalt and metal roofs, concrete and paver driveways, sidewalks, patios, pool decks, wood and composite decks, fences, exterior gutter faces, and commercial building facades." },
+      { q: "Do you offer affordable pressure washing packages for Huntersville homeowners?", a: "Yes. We provide free, itemized, no-obligation estimates and multi-service bundling (such as pairing house washing with driveway and patio cleaning) for affordable transparent pricing with zero hidden fees." },
+      { q: "Is soft washing safe for painted brick, Hardie board, and landscaping in 28078?", a: "Yes. We use low-pressure soft washing with biodegradable detergents and thoroughly pre-soak and post-rinse surrounding lawns, shrubs, and flower beds." },
+      { q: "Can you perform commercial pressure washing after hours in Birkdale or along Gilead Road?", a: "Yes. Our commercial crews work overnight and early morning schedules with 200°F hot-water units and $2,000,000 liability coverage so your customers and tenants are never disrupted." },
+      { q: "How long does a full Huntersville house and driveway wash take?", a: "Most 2,000 to 3,500 sq ft Huntersville homes with driveway and sidewalk cleaning take approximately 2.5 to 4 hours from setup through final inspection." }
+    ],
+    testimonial: {
+      quote: "Best house project decision we made all year. The before/after on our roof cedar shingles was shocking. Highly recommend their soft wash!",
+      author: "Rebecca Lawrence",
+      role: "Homeowner · Huntersville, NC"
+    },
+    neighboringCities: [
+      { name: "Davidson", href: "/service-areas/davidson-nc" },
+      { name: "Cornelius", href: "/service-areas/cornelius-nc" },
+      { name: "Mooresville", href: "/service-areas/mooresville-nc" },
+      { name: "Lake Norman", href: "/service-areas/lake-norman-nc" },
+      { name: "Denver", href: "/service-areas/denver-nc" },
+      { name: "Lincoln County", href: "/service-areas/lincoln-county-nc" }
+    ]
+  },
+
+  "davidson-nc": {
+    slug: "/service-areas/davidson-nc",
+    cityName: "Davidson, NC",
+    areaType: "City",
+    county: "Mecklenburg & Iredell Counties",
+    zipCodes: ["28036"],
+    h1Title: "Pressure Washing in Davidson, NC",
+    metaTitle: "Pressure Washing Davidson NC | Soft House, Roof & Brick Cleaning | Steam On Wheels",
+    metaDescription: "Expert pressure washing in Davidson, NC (28036). Gentle soft washing for historic brick & wood homes, River Run roof cleaning, driveway, patio, deck & fence cleaning. Call (704) 516-9509.",
+    primaryKeyword: "pressure washing Davidson NC",
+    secondaryKeywords: [
+      "pressure washing Davidson NC",
+      "pressure washing company Davidson NC",
+      "house washing Davidson NC",
+      "soft washing Davidson NC",
+      "roof cleaning Davidson NC",
+      "driveway cleaning Davidson NC",
+      "concrete cleaning Davidson NC",
+      "sidewalk pressure washing Davidson NC",
+      "patio cleaning Davidson NC",
+      "deck cleaning Davidson NC",
+      "commercial pressure washing Davidson NC",
+      "residential pressure washing Davidson NC",
+      "exterior house cleaning Davidson NC",
+      "building washing Davidson NC",
+      "gutter cleaning Davidson NC",
+      "fence cleaning Davidson NC",
+      "brick cleaning Davidson NC",
+      "pool deck cleaning Davidson NC",
+      "power washing Davidson NC",
+      "affordable pressure washing Davidson NC"
+    ],
+    heroBadge: "Historic Downtown & River Run Specialists",
+    introDescription: "Steam On Wheels LLC provides careful residential and commercial pressure washing in Davidson, NC (28036). From historic brick and painted-wood homes near Main Street and Davidson College to luxury golf and lakeside properties in River Run, Bradford, and West Branch, we deliver safe soft washing, roof cleaning, driveway and concrete restoration, and deck, fence, and patio care.",
+    localCharacteristics: {
+      headline: "Protecting Historic & Executive Architecture Across Davidson, NC",
+      points: [
+        "Davidson's mature oak and maple canopy shades historic Main Street homes and college-area properties, retaining dampness that promotes thick green algae, moss, and lichen on slate, metal, and architectural shingle roofs.",
+        "Century-old brick masonry, lime mortar joints, and vintage cedar or clapboard wood siding cannot tolerate high PSI—our <100 PSI soft washing sanitizes brick and woodwork safely without gouging or paint stripping.",
+        "Communities like River Run, Summers Walk, and Davidson Bay require spotless exterior house washing, bright gutter exteriors, clean stone or paver patios, and slip-free pool decks.",
+        "Main Street commercial storefronts, brick sidewalks, cafes, and offices rely on low-disruption morning or overnight power washing and building washing to maintain Davidson's charming pedestrian appeal."
+      ]
+    },
+    propertyTypesServed: [
+      { title: "Historic Homes & Vintage Brick Masonry", desc: "Non-abrasive soft washing and brick cleaning that removes dark biological staining while preserving aged mortar, wood trim, and historic paint." },
+      { title: "River Run & Master-Planned Estates", desc: "Comprehensive exterior house cleaning, roof algae removal, gutter brightening, and rotary concrete cleaning for driveways and walkways." },
+      { title: "Patios, Pool Decks, Decks & Privacy Fences", desc: "Safe cleaning for bluestone and paver patios, concrete pool decks, cedar or composite decks, and neighborhood wood or vinyl fences." },
+      { title: "Downtown Storefronts & Commercial Buildings", desc: "Building washing, awning cleaning, sidewalk pressure washing, and entryway restoration along South Main Street and Griffith Street." }
+    ],
+    servicesOffered: [
+      { title: "Soft Washing & House Washing", href: "/services/soft-washing", desc: "Delicate low-pressure soft washing for historic wood, brick, Hardie board, and stucco homes." },
+      { title: "House & Brick Cleaning", href: "/services/house-washing", desc: "Complete exterior house cleaning and gutter face brightening to remove algae, pollen, and tiger striping." },
+      { title: "Roof Cleaning", href: "/services/roof-cleaning", desc: "Shingle-safe black streak, moss, and lichen removal approved by roofing manufacturers." },
+      { title: "Concrete, Patio & Sidewalk Washing", href: "/services/concrete-cleaning", desc: "Stripe-free rotary cleaning for driveways, stone patios, brick walkways, and pool decks." },
+      { title: "Driveway & Stain Removal", href: "/services/driveway-cleaning", desc: "Extracts motor oil, oak leaf tannins, and Carolina red clay from concrete and paver driveways." },
+      { title: "Commercial Building Washing", href: "/services/commercial-pressure-washing", desc: "Storefront, sidewalk, and commercial exterior maintenance for Davidson businesses." }
+    ],
+    localFaqs: [
+      { q: "How do you safely clean historic brick and wood siding in Davidson, NC?", a: "We never blast vintage brick or wood with high pressure. Instead, we use low-pressure soft washing (under 100 PSI) paired with biodegradable detergents that kill mold and algae spores at the root without eroding mortar or splintering wood." },
+      { q: "Do you clean paver patios, stone walkways, and pool decks in River Run?", a: "Yes. We calibrate our rotary surface cleaners and detergents for bluestone, travertine, stamped concrete, and interlocking pavers so joints stay intact and surfaces become slip-resistant." },
+      { q: "Can you remove black streaks from roofs and brighten exterior gutters in Davidson?", a: "Yes. Our ARMA-compliant soft wash roof cleaning removes Gloeocapsa magma black streaks and moss, and our house washing packages include exterior gutter face brightening." },
+      { q: "Are your detergents safe around Davidson gardens, pets, and Lake Norman?", a: "Yes. We use biodegradable solutions and pre-soak and rinse all perimeter flowerbeds, turf, and trees before and after treatment." },
+      { q: "Do you provide free estimates in Davidson (28036)?", a: "Yes! Call owner David Hudson at (704) 516-9509 or request an online quote for prompt, transparent pricing." }
+    ],
+    testimonial: {
+      quote: "We manage 40+ properties in the Lake Norman region and Steam On Wheels is the only pressure washing crew we trust. Consistent 5-star results every time.",
+      author: "James O'Connor",
+      role: "Property Manager · Lake Norman & Davidson Area"
+    },
+    neighboringCities: [
+      { name: "Huntersville", href: "/service-areas/huntersville-nc" },
+      { name: "Mooresville", href: "/service-areas/mooresville-nc" },
+      { name: "Cornelius", href: "/service-areas/cornelius-nc" },
+      { name: "Lake Norman", href: "/service-areas/lake-norman-nc" },
+      { name: "Maiden", href: "/service-areas/maiden-nc" },
+      { name: "Lincoln County", href: "/service-areas/lincoln-county-nc" }
+    ]
+  },
+
+  "maiden-nc": {
+    slug: "/service-areas/maiden-nc",
+    cityName: "Maiden, NC",
+    areaType: "City",
+    county: "Catawba & Lincoln Counties",
+    zipCodes: ["28650"],
+    h1Title: "Pressure Washing in Maiden, NC",
+    metaTitle: "Pressure Washing Maiden NC | House, Roof & Concrete Cleaning | Steam On Wheels",
+    metaDescription: "Reliable pressure washing in Maiden, NC (28650). Affordable soft house washing, roof cleaning, driveway & red clay concrete cleaning, deck & fence washing & commercial building washing. Call (704) 516-9509.",
+    primaryKeyword: "pressure washing Maiden NC",
+    secondaryKeywords: [
+      "pressure washing Maiden NC",
+      "pressure washing company Maiden NC",
+      "house washing Maiden NC",
+      "soft washing Maiden NC",
+      "roof cleaning Maiden NC",
+      "driveway cleaning Maiden NC",
+      "concrete cleaning Maiden NC",
+      "sidewalk pressure washing Maiden NC",
+      "patio cleaning Maiden NC",
+      "deck cleaning Maiden NC",
+      "commercial pressure washing Maiden NC",
+      "residential pressure washing Maiden NC",
+      "exterior house cleaning Maiden NC",
+      "building washing Maiden NC",
+      "gutter cleaning Maiden NC",
+      "fence cleaning Maiden NC",
+      "brick cleaning Maiden NC",
+      "pool deck cleaning Maiden NC",
+      "power washing Maiden NC",
+      "affordable pressure washing Maiden NC"
+    ],
+    heroBadge: "Maiden & US-321 Corridor Service",
+    introDescription: "Steam On Wheels LLC delivers dependable, affordable residential and commercial pressure washing in Maiden, NC (28650). Located right along the Catawba–Lincoln County border, Maiden homeowners, farms, and US-321 commercial facilities rely on our owner-operated crew for gentle soft house washing, roof algae removal, red clay concrete cleaning, deck and fence washing, brick cleaning, and commercial building washing.",
+    localCharacteristics: {
+      headline: "Addressing Maiden's Red Clay, Rural Pollen & Humid Foothills Climate",
+      points: [
+        "Maiden sits along the iron-rich Piedmont clay belt between Catawba and Lincoln Counties—tracked red clay permanently stains poured concrete driveways, sidewalks, patios, and brick foundations without specialized chemical iron-oxide reduction.",
+        "Heavy pine and oak pollen combined with humid summer air quickly coats vinyl siding, metal siding, porches, and exterior gutters in yellow-green mildew and cobwebs.",
+        "Shaded residential roofs along East and West Main Street, Startown Road, and rural Maiden lots develop black Gloeocapsa magma streaks and moss that degrade shingles prematurely.",
+        "Growing industrial parks, logistics centers, and retail storefronts along US-321 and Business 321 require high-temperature 200°F commercial power washing for loading docks, building exteriors, and dumpster pads."
+      ]
+    },
+    propertyTypesServed: [
+      { title: "Single-Family Homes & Brick Ranches", desc: "Complete exterior house washing, soft brick cleaning, gutter exterior brightening, and shingle-safe roof cleaning across Maiden neighborhoods." },
+      { title: "Driveways, Patios, Sidewalks, Decks & Fences", desc: "Deep-pore concrete cleaning for red clay and oil stains, plus gentle deck, pool deck, patio, and privacy fence restoration." },
+      { title: "Rural Estates, Barns & Outbuildings", desc: "Low-pressure washing for metal roofs, vinyl/metal outbuildings, concrete aprons, and long residential driveways in 28650." },
+      { title: "US-321 Commercial & Industrial Properties", desc: "200°F hot-water building washing, loading dock degreasing, storefront sidewalk cleaning, and parking lot oil removal." }
+    ],
+    servicesOffered: [
+      { title: "House Washing & Soft Washing", href: "/services/house-washing", desc: "Kills green algae, pollen, and mildew on vinyl, brick, and Hardie siding without high-pressure damage." },
+      { title: "Driveway & Red Clay Removal", href: "/services/driveway-cleaning", desc: "Lifts Carolina red clay, tire scuffs, and oil leaks from concrete and asphalt driveways." },
+      { title: "Roof Cleaning", href: "/services/roof-cleaning", desc: "Safe soft-wash treatment that eliminates black streaks and moss from asphalt and metal roofs." },
+      { title: "Concrete, Patio & Deck Cleaning", href: "/services/concrete-cleaning", desc: "Stripe-free rotary surface cleaning for sidewalks, patios, pool decks, and masonry." },
+      { title: "Commercial & Building Washing", href: "/services/commercial-pressure-washing", desc: "Hot-water power washing for Maiden storefronts, manufacturing facilities, and warehouses." },
+      { title: "24/7 Emergency Dispatch", href: "/services/emergency-service", desc: "Round-the-clock spill cleanup, storm debris washing, and graffiti removal in Maiden." }
+    ],
+    localFaqs: [
+      { q: "Do you serve all of Maiden, NC (28650) and nearby rural roads?", a: "Yes. Maiden is well within our core service territory. We serve Downtown Maiden, the US-321 corridor, Startown Road, Island Ford Road, and surrounding Catawba and Lincoln County communities." },
+      { q: "Can you remove stubborn NC red clay stains from Maiden driveways and brick?", a: "Yes. Standard water blasting cannot remove iron-oxide clay stains. We apply targeted clay-lifting treatments followed by commercial rotary surface cleaning to restore concrete and brick." },
+      { q: "Do you clean wood decks, vinyl fences, and metal roofs in Maiden?", a: "Yes. We adjust our pressure and biodegradable soft-wash detergents specifically for wood or composite decks, vinyl and wood fencing, and standing-seam or painted metal roofs." },
+      { q: "Are your pressure washing prices affordable for Maiden homeowners?", a: "Yes. Owner David Hudson provides transparent, written estimates with zero hidden fees and bundle savings when combining house washing, roof cleaning, and driveway cleaning." },
+      { q: "Are you insured for commercial building washing along US-321 in Maiden?", a: "Yes. Steam On Wheels LLC is fully licensed and carries $2,000,000 in general liability insurance, with certificates of insurance available for commercial clients." }
+    ],
+    testimonial: {
+      quote: "Professional crew that treats your house like their own. Punctual, answered all my questions, and cleaned up everything before leaving.",
+      author: "David Patel",
+      role: "Homeowner · Denver & Western Piedmont Region"
+    },
+    neighboringCities: [
+      { name: "Lincoln County", href: "/service-areas/lincoln-county-nc" },
+      { name: "Lake Hickory", href: "/service-areas/lake-hickory-nc" },
+      { name: "Sherrills Ford", href: "/service-areas/sherrills-ford-nc" },
+      { name: "Denver", href: "/service-areas/denver-nc" },
+      { name: "Statesville", href: "/service-areas/statesville-nc" },
+      { name: "Mooresville", href: "/service-areas/mooresville-nc" }
+    ]
+  },
+
+  "lincoln-county-nc": {
+    slug: "/service-areas/lincoln-county-nc",
+    cityName: "Lincoln County, NC",
+    areaType: "AdministrativeArea",
+    county: "Lincoln County, NC (Lincolnton, Denver, Iron Station, Vale, Pumpkin Center)",
+    zipCodes: ["28037", "28092", "28080", "28168", "28016"],
+    h1Title: "Pressure Washing in Lincoln County, NC",
+    metaTitle: "Pressure Washing Lincoln County NC | Lincolnton & Denver Exterior Cleaning | Steam On Wheels",
+    metaDescription: "Full-service pressure washing across Lincoln County, NC—Lincolnton, Denver, Iron Station & Vale. Soft house washing, roof cleaning, driveway, concrete, deck & commercial building washing. Call (704) 516-9509.",
+    primaryKeyword: "pressure washing Lincoln County NC",
+    secondaryKeywords: [
+      "pressure washing Lincoln County NC",
+      "pressure washing company Lincoln County NC",
+      "house washing Lincoln County NC",
+      "soft washing Lincoln County NC",
+      "roof cleaning Lincoln County NC",
+      "driveway cleaning Lincoln County NC",
+      "concrete cleaning Lincoln County NC",
+      "sidewalk pressure washing Lincoln County NC",
+      "patio cleaning Lincoln County NC",
+      "deck cleaning Lincoln County NC",
+      "commercial pressure washing Lincoln County NC",
+      "residential pressure washing Lincoln County NC",
+      "exterior house cleaning Lincoln County NC",
+      "building washing Lincoln County NC",
+      "gutter cleaning Lincoln County NC",
+      "fence cleaning Lincoln County NC",
+      "brick cleaning Lincoln County NC",
+      "pool deck cleaning Lincoln County NC",
+      "power washing Lincoln County NC",
+      "affordable pressure washing Lincoln County NC"
+    ],
+    heroBadge: "County-Wide Service: Lincolnton, Denver, Iron Station & Vale",
+    introDescription: "Steam On Wheels LLC provides trusted residential and commercial pressure washing across all of Lincoln County, NC—including Lincolnton, Denver, Boger City, Iron Station, Pumpkin Center, and Vale. Backed by 15+ years of experience and $2,000,000 in liability coverage, we deliver gentle soft house washing, roof cleaning, red clay driveway and concrete restoration, deck and fence cleaning, and commercial building washing.",
+    localCharacteristics: {
+      headline: "Exterior Cleaning Built for Lincoln County Homes, Waterfronts & Businesses",
+      points: [
+        "From West Lake Norman shorelines in Denver (28037) to historic downtown Lincolnton (28092) and rural acreage in Vale and Iron Station, Lincoln County properties face heavy spring pollen, humid summers, and persistent iron-rich red clay soil.",
+        "Well-water iron staining, clay mud on long driveways, and algae on shaded brick and vinyl homes require targeted chemical treatments rather than brute-force high pressure.",
+        "Historic brick buildings around Lincolnton's Court Square and Main Street demand calibrated low-pressure soft washing and brick cleaning that preserve vintage mortar and painted facades.",
+        "Commercial centers, industrial parks, and restaurants along Highway 16, Highway 73, and US-321 rely on 200°F hot-water power washing for clean storefronts, sidewalks, and grease-free dumpster enclosures."
+      ]
+    },
+    propertyTypesServed: [
+      { title: "Lincoln County Subdivision & Rural Homes", desc: "Full exterior house washing, roof black-streak removal, gutter face brightening, and brick cleaning across Lincolnton, Denver, and Iron Station." },
+      { title: "Lake Norman West Shore Homes & Pool Decks", desc: "Eco-friendly soft washing for lakefront siding, composite docks, patios, decks, and slip-free pool deck cleaning." },
+      { title: "Driveways, Sidewalks, Fences & Farm Outbuildings", desc: "Red clay and oil stain removal on concrete flatwork plus safe pressure/soft washing for wood and vinyl fences and metal barns." },
+      { title: "Lincolnton & Hwy 16 Commercial Facilities", desc: "Commercial building washing, storefront sidewalk cleaning, drive-thru degreasing, and 24/7 emergency spill response." }
+    ],
+    servicesOffered: [
+      { title: "House Washing & Soft Washing", href: "/services/house-washing", desc: "Safe low-pressure exterior house cleaning for vinyl, brick, Hardie board, wood, and stucco." },
+      { title: "Roof Cleaning", href: "/services/roof-cleaning", desc: "ARMA-compliant soft wash roof cleaning that eliminates black streaks, moss, and lichen." },
+      { title: "Concrete, Patio & Pool Deck Cleaning", href: "/services/concrete-cleaning", desc: "Uniform rotary surface cleaning for patios, sidewalks, pool decks, and walkways." },
+      { title: "Driveway & Red Clay Cleaning", href: "/services/driveway-cleaning", desc: "Removes motor oil, rust, well-water stains, and Carolina red clay from driveways." },
+      { title: "Commercial Building Washing", href: "/services/commercial-pressure-washing", desc: "After-hours hot-water power washing for Lincoln County retail, offices, and industrial parks." },
+      { title: "24/7 Emergency Cleanup", href: "/services/emergency-service", desc: "Immediate mobile rig dispatch with onboard water tanks anywhere in Lincoln County." }
+    ],
+    localFaqs: [
+      { q: "Which towns and communities in Lincoln County, NC do you service?", a: "We cover all of Lincoln County including Lincolnton, Denver, Westport, Sailview, Iron Station, Boger City, Pumpkin Center, Crouse, and Vale." },
+      { q: "Do you bring your own water supply for rural Lincoln County homes on wells?", a: "Yes. Our commercial rigs carry onboard water buffer tanks and high-efficiency pumps, allowing us to work safely on rural properties and commercial sites with limited spigot flow." },
+      { q: "Can you clean historic brick storefronts in downtown Lincolnton without damaging mortar?", a: "Yes. We use low-pressure soft washing and specialized masonry detergents calibrated specifically for older brick and lime mortar." },
+      { q: "Do you clean decks, fences, patios, and gutters as part of a residential visit?", a: "Yes. Homeowners across Lincoln County routinely bundle house washing with deck cleaning, fence cleaning, patio washing, driveway cleaning, and exterior gutter brightening." },
+      { q: "How much does pressure washing cost in Lincoln County, NC?", a: "Every estimate is free and customized based on square footage and surface types, with transparent upfront pricing and multi-service bundle discounts. Call (704) 516-9509 for a quote." }
+    ],
+    testimonial: {
+      quote: "We hired them for a full estate wash: roof, siding, fence, and driveway. Exceptional thoroughness and absolute professional grade machinery.",
+      author: "Thomas D.",
+      role: "Property Owner · Lake Norman & Lincoln County Region"
+    },
+    neighboringCities: [
+      { name: "Denver", href: "/service-areas/denver-nc" },
+      { name: "Maiden", href: "/service-areas/maiden-nc" },
+      { name: "Huntersville", href: "/service-areas/huntersville-nc" },
+      { name: "Davidson", href: "/service-areas/davidson-nc" },
+      { name: "Lake Norman", href: "/service-areas/lake-norman-nc" },
+      { name: "Mooresville", href: "/service-areas/mooresville-nc" }
+    ]
+  },
+
   "denver-nc": {
     slug: "/service-areas/denver-nc",
     cityName: "Denver, NC",
@@ -91,6 +413,7 @@ export const citiesData: Record<string, CityConfig> = {
   "lake-norman-nc": {
     slug: "/service-areas/lake-norman-nc",
     cityName: "Lake Norman, NC",
+    areaType: "Place",
     county: "Regional Lake Norman Area (Lincoln, Catawba, Iredell, Mecklenburg)",
     zipCodes: ["28037", "28673", "28117", "28031", "28036", "28078"],
     h1Title: "Pressure Washing in Lake Norman, NC",
@@ -149,6 +472,7 @@ export const citiesData: Record<string, CityConfig> = {
   "lake-hickory-nc": {
     slug: "/service-areas/lake-hickory-nc",
     cityName: "Lake Hickory, NC",
+    areaType: "Place",
     county: "Catawba, Alexander & Caldwell Counties",
     zipCodes: ["28601", "28603", "28638", "28681"],
     h1Title: "Pressure Washing in Lake Hickory, NC",
@@ -251,11 +575,17 @@ export const citiesData: Record<string, CityConfig> = {
       { q: "Are your cleaning methods safe for my Mooresville landscaping?", a: "Yes. We thoroughly pre-soak and rinse all surrounding grass, shrubs, and garden beds before and after applying our biodegradable, eco-friendly detergents." },
       { q: "Do you clean commercial properties in Mooresville?", a: "Yes, we clean storefronts, restaurants, office buildings, automotive shops, and industrial warehouses throughout Mooresville and along the Highway 150 commercial corridor." }
     ],
+    testimonial: {
+      quote: "Absolutely incredible. Our 15-year-old driveway and brick siding look brand new. Punctual, professional, and very respectful of our garden.",
+      author: "Sarah Mitchell",
+      role: "Homeowner · Mooresville, NC"
+    },
     neighboringCities: [
+      { name: "Huntersville", href: "/service-areas/huntersville-nc" },
+      { name: "Davidson", href: "/service-areas/davidson-nc" },
       { name: "Lake Norman", href: "/service-areas/lake-norman-nc" },
       { name: "Troutman", href: "/service-areas/troutman-nc" },
       { name: "Cornelius", href: "/service-areas/cornelius-nc" },
-      { name: "Davidson", href: "/service-areas/davidson-nc" },
       { name: "Statesville", href: "/service-areas/statesville-nc" }
     ]
   },
@@ -400,102 +730,6 @@ export const citiesData: Record<string, CityConfig> = {
       { name: "Huntersville", href: "/service-areas/huntersville-nc" },
       { name: "Mooresville", href: "/service-areas/mooresville-nc" },
       { name: "Lake Norman", href: "/service-areas/lake-norman-nc" }
-    ]
-  },
-
-  "davidson-nc": {
-    slug: "/service-areas/davidson-nc",
-    cityName: "Davidson, NC",
-    county: "Mecklenburg County",
-    zipCodes: ["28036"],
-    h1Title: "Pressure Washing in Davidson, NC",
-    metaTitle: "Pressure Washing Davidson NC | Steam On Wheels",
-    metaDescription: "Expert pressure washing, gentle soft house washing & roof cleaning in Davidson, NC. Serving historic neighborhoods & River Run. Call (704) 516-9509.",
-    primaryKeyword: "pressure washing Davidson NC",
-    secondaryKeywords: [
-      "house washing Davidson NC",
-      "roof cleaning Davidson NC",
-      "power washing Davidson NC",
-      "soft washing Davidson NC",
-      "concrete cleaning Davidson NC"
-    ],
-    heroBadge: "Historic & Residential Cleaning",
-    introDescription: "Steam On Wheels offers meticulous pressure washing and architectural soft washing throughout Davidson, NC, serving historic Main Street properties, college area neighborhoods, and master-planned communities like River Run.",
-    localCharacteristics: {
-      headline: "Careful Preservation for Davidson's Distinctive Architecture",
-      points: [
-        "Davidson's tree-lined streets and historic canopy create dense shade, keeping roofs and siding damp and promoting thick green moss and lichen growth.",
-        "Historic brick homes and traditional architectural detailing require non-abrasive soft washing to avoid chipping mortar joints or stripping vintage paint.",
-        "Master-planned golf communities like River Run have high aesthetic standards requiring spotless, mold-free driveways, patios, and sidings."
-      ]
-    },
-    propertyTypesServed: [
-      { title: "Historic & Downtown Properties", desc: "Gentle chemical cleaning that protects century-old woodwork, brick paths, and delicate masonry." },
-      { title: "River Run & Golf Community Homes", desc: "Full-exterior soft washing, roof stain removal, and paver patio brightening." },
-      { title: "Main Street Commercial Storefronts", desc: "Sidewalk gum removal, window surround wash, and entranceway cleaning for local merchants." }
-    ],
-    servicesOffered: [
-      { title: "House Washing", href: "/services/house-washing", desc: "Safe soft washing for historic wood, fiber cement, and brick siding." },
-      { title: "Roof Cleaning", href: "/services/roof-cleaning", desc: "Non-destructive black streak removal from architectural shingles." },
-      { title: "Paver & Concrete Washing", href: "/services/concrete-cleaning", desc: "Uniform flat surface washing for patios, walkways, and driveways." }
-    ],
-    localFaqs: [
-      { q: "How do you protect vintage wood siding in historic Davidson?", a: "We use low-pressure soft washing (<100 PSI) with specialized biodegradable cleansers, ensuring the wood is sanitized without splintering or paint peeling." },
-      { q: "Do you clean paver walkways and stone patios in Davidson?", a: "Yes, we use calibrated rotary surface cleaners that clean stone and brick pavers without eroding base sand." }
-    ],
-    neighboringCities: [
-      { name: "Cornelius", href: "/service-areas/cornelius-nc" },
-      { name: "Mooresville", href: "/service-areas/mooresville-nc" },
-      { name: "Huntersville", href: "/service-areas/huntersville-nc" },
-      { name: "Lake Norman", href: "/service-areas/lake-norman-nc" }
-    ]
-  },
-
-  "huntersville-nc": {
-    slug: "/service-areas/huntersville-nc",
-    cityName: "Huntersville, NC",
-    county: "Mecklenburg County",
-    zipCodes: ["28078"],
-    h1Title: "Pressure Washing in Huntersville, NC",
-    metaTitle: "Pressure Washing Huntersville NC | Steam On Wheels",
-    metaDescription: "Leading pressure washing, house washing, roof cleaning & commercial power washing in Huntersville, NC. Birkdale & I-77 corridor. Call (704) 516-9509.",
-    primaryKeyword: "pressure washing Huntersville NC",
-    secondaryKeywords: [
-      "house washing Huntersville NC",
-      "roof cleaning Huntersville NC",
-      "commercial pressure washing Huntersville NC",
-      "power washing Huntersville NC",
-      "driveway cleaning Huntersville NC"
-    ],
-    heroBadge: "Huntersville & Birkdale Area",
-    introDescription: "Steam On Wheels provides professional residential pressure washing, soft roof cleaning, and commercial power washing for homes, retail centers, and corporate facilities throughout Huntersville, NC.",
-    localCharacteristics: {
-      headline: "Addressing Heavy Traffic & Climate Demands in Huntersville",
-      points: [
-        "High-density subdivisions across Huntersville face intense spring pine pollen and summer humidity, leading to widespread mildew on vinyl siding and concrete driveways.",
-        "Major commercial developments around Birkdale Village, Gilead Road, and Highway 21 experience heavy customer traffic, requiring regular sidewalk degreasing and gum removal.",
-        "HOA communities in Huntersville require regular exterior cleaning to maintain neighborhood property values and eliminate unsightly dark roof streaks."
-      ]
-    },
-    propertyTypesServed: [
-      { title: "Subdivision Single-Family Homes", desc: "Complete exterior packages covering house siding, roof black streaks, and driveway brightening." },
-      { title: "Commercial Shopping Centers", desc: "Hot-water washing for retail storefronts, outdoor dining areas, and parking lot surfaces." },
-      { title: "Corporate Parks & Office Complexes", desc: "Building facade washing, entry plaza cleaning, and dumpster pad sanitation." }
-    ],
-    servicesOffered: [
-      { title: "House Washing", href: "/services/house-washing", desc: "Low-pressure soft washing for vinyl, brick, and stucco siding." },
-      { title: "Commercial Power Washing", href: "/services/commercial-pressure-washing", desc: "High-temperature washing for retail centers and commercial facilities." },
-      { title: "Roof Washing", href: "/services/roof-cleaning", desc: "Safe removal of black algae stains and moss from roof shingles." }
-    ],
-    localFaqs: [
-      { q: "Do you service commercial shopping centers in Huntersville?", a: "Yes, we regularly perform overnight commercial pressure washing for retail plazas and restaurants across Huntersville." },
-      { q: "How long does a full house and driveway wash take in Huntersville?", a: "A typical 2,500 sq ft home with driveway cleaning takes approximately 3 hours to complete thoroughly." }
-    ],
-    neighboringCities: [
-      { name: "Cornelius", href: "/service-areas/cornelius-nc" },
-      { name: "Davidson", href: "/service-areas/davidson-nc" },
-      { name: "Lake Norman", href: "/service-areas/lake-norman-nc" },
-      { name: "Denver", href: "/service-areas/denver-nc" }
     ]
   },
 

@@ -16,24 +16,24 @@ import { Partners } from "@/components/site/Partners";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Pressure Washing Denver, Lake Norman & Lake Hickory NC | Steam On Wheels" },
+      { title: "Pressure Washing Huntersville, Davidson, Maiden & Lake Norman NC | Steam On Wheels" },
       {
         name: "description",
         content:
-          "Professional pressure washing, soft washing, roof cleaning, house washing & commercial exterior cleaning in Denver, Lake Norman & Lake Hickory, NC. Call Steam On Wheels for a free estimate.",
+          "Residential & commercial pressure washing, soft washing, house & roof cleaning in Huntersville, Davidson, Maiden, Lincoln County, Mooresville & Lake Norman NC. Free estimates: (704) 516-9509.",
       },
-      { name: "keywords", content: "Pressure Washing Denver NC, Pressure Washing Lake Norman NC, Pressure Washing Lake Hickory NC, Power Washing Denver NC, Soft Washing Lake Norman NC, House Washing Denver NC, Roof Cleaning Lake Hickory NC, Concrete Cleaning Denver NC, Commercial Pressure Washing Lake Norman NC, Steam On Wheels" },
-      { property: "og:title", content: "Pressure Washing Denver, Lake Norman & Lake Hickory NC | Steam On Wheels" },
+      { name: "keywords", content: "Pressure Washing Huntersville NC, Pressure Washing Davidson NC, Pressure Washing Maiden NC, Pressure Washing Lincoln County NC, Pressure Washing Mooresville NC, Pressure Washing Lake Norman NC, House Washing, Soft Washing, Roof Cleaning, Driveway Cleaning, Concrete Cleaning, Steam On Wheels LLC" },
+      { property: "og:title", content: "Pressure Washing Huntersville, Davidson, Maiden & Lake Norman NC | Steam On Wheels" },
       {
         property: "og:description",
         content:
-          "Professional pressure washing, soft washing, roof cleaning, house washing & commercial exterior cleaning in Denver, Lake Norman & Lake Hickory, NC. 50-mile service radius. Call (704) 516-9509.",
+          "Residential & commercial pressure washing, soft washing, roof cleaning, house washing & concrete cleaning in Huntersville, Davidson, Maiden, Lincoln County, Mooresville & Lake Norman NC.",
       },
       { property: "og:type", content: "website" },
-      { property: "og:url", content: "https://steamonwheelsnc.com/" },
+      { property: "og:url", content: "https://www.steamonwheelsnc.com/" },
       { name: "twitter:card", content: "summary_large_image" },
     ],
-    links: [{ rel: "canonical", href: "https://steamonwheelsnc.com/" }],
+    links: [{ rel: "canonical", href: "https://www.steamonwheelsnc.com/" }],
   }),
   component: Index,
 });

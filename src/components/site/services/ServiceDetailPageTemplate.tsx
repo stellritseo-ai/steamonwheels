@@ -24,6 +24,15 @@ import {
 import { Nav } from "../Nav";
 import { Footer } from "../Footer";
 import { Breadcrumbs, BreadcrumbItem } from "../Breadcrumbs";
+import gallery1 from "@/assets/steam/gallery1.jpg";
+import gallery2 from "@/assets/steam/gallery2.jpg";
+import gallery3 from "@/assets/steam/gallery3.jpg";
+
+const serviceGalleryStrip = [
+  { src: gallery1, title: "Exterior Siding Soft Wash", alt: "Soft wash siding and home exterior cleaning in North Carolina" },
+  { src: gallery2, title: "Concrete Driveway & Sidewalk Cleaning", alt: "Rotary concrete and driveway pressure washing in North Carolina" },
+  { src: gallery3, title: "Roof Soft Wash Algae Removal", alt: "Low-pressure shingle roof cleaning removing black streaks" },
+];
 
 export interface ServiceDetailConfig {
   slug: string;
@@ -47,17 +56,18 @@ export interface ServiceDetailConfig {
 }
 
 const serviceAreas = [
-  { name: "Denver, NC", href: "/service-areas/denver-nc" },
-  { name: "Lake Norman, NC", href: "/service-areas/lake-norman-nc" },
-  { name: "Lake Hickory, NC", href: "/service-areas/lake-hickory-nc" },
-  { name: "Sherrills Ford, NC", href: "/service-areas/sherrills-ford-nc" },
-  { name: "Mooresville, NC", href: "/service-areas/mooresville-nc" },
-  { name: "Cornelius, NC", href: "/service-areas/cornelius-nc" },
-  { name: "Davidson, NC", href: "/service-areas/davidson-nc" },
   { name: "Huntersville, NC", href: "/service-areas/huntersville-nc" },
+  { name: "Davidson, NC", href: "/service-areas/davidson-nc" },
+  { name: "Maiden, NC", href: "/service-areas/maiden-nc" },
+  { name: "Lincoln County, NC", href: "/service-areas/lincoln-county-nc" },
+  { name: "Mooresville, NC", href: "/service-areas/mooresville-nc" },
+  { name: "Lake Norman, NC", href: "/service-areas/lake-norman-nc" },
+  { name: "Denver, NC", href: "/service-areas/denver-nc" },
+  { name: "Cornelius, NC", href: "/service-areas/cornelius-nc" },
+  { name: "Sherrills Ford, NC", href: "/service-areas/sherrills-ford-nc" },
+  { name: "Lake Hickory, NC", href: "/service-areas/lake-hickory-nc" },
   { name: "Troutman, NC", href: "/service-areas/troutman-nc" },
   { name: "Statesville, NC", href: "/service-areas/statesville-nc" },
-  { name: "Mount Mourne, NC", href: "/service-areas/mount-mourne-nc" },
 ];
 
 export function ServiceDetailPageTemplate({ config }: { config: ServiceDetailConfig }) {
@@ -72,14 +82,16 @@ export function ServiceDetailPageTemplate({ config }: { config: ServiceDetailCon
   const serviceJsonLd = {
     "@context": "https://schema.org",
     "@type": "Service",
+    "@id": `https://www.steamonwheelsnc.com${config.slug}#service`,
     "name": config.serviceName,
     "serviceType": config.serviceType,
     "description": config.metaDescription,
     "provider": {
+      "@id": "https://www.steamonwheelsnc.com/#business",
       "@type": "HomeAndConstructionBusiness",
-      "name": "Steam On Wheels",
+      "name": "Steam On Wheels LLC",
       "telephone": "+1-704-516-9509",
-      "url": "https://steamonwheelsnc.com",
+      "url": "https://www.steamonwheelsnc.com/",
       "address": {
         "@type": "PostalAddress",
         "streetAddress": "107 Kase Ct",
@@ -90,15 +102,16 @@ export function ServiceDetailPageTemplate({ config }: { config: ServiceDetailCon
       }
     },
     "areaServed": [
-      { "@type": "City", "name": "Denver, NC" },
-      { "@type": "Place", "name": "Lake Norman, NC" },
-      { "@type": "Place", "name": "Lake Hickory, NC" },
-      { "@type": "City", "name": "Hickory, NC" },
-      { "@type": "City", "name": "Sherrills Ford, NC" },
-      { "@type": "City", "name": "Mooresville, NC" },
-      { "@type": "City", "name": "Cornelius, NC" },
-      { "@type": "City", "name": "Davidson, NC" },
       { "@type": "City", "name": "Huntersville, NC" },
+      { "@type": "City", "name": "Davidson, NC" },
+      { "@type": "City", "name": "Maiden, NC" },
+      { "@type": "AdministrativeArea", "name": "Lincoln County, NC" },
+      { "@type": "City", "name": "Mooresville, NC" },
+      { "@type": "Place", "name": "Lake Norman, NC" },
+      { "@type": "City", "name": "Denver, NC" },
+      { "@type": "City", "name": "Cornelius, NC" },
+      { "@type": "City", "name": "Sherrills Ford, NC" },
+      { "@type": "Place", "name": "Lake Hickory, NC" },
       { "@type": "City", "name": "Troutman, NC" },
       { "@type": "City", "name": "Statesville, NC" }
     ],
@@ -130,6 +143,21 @@ export function ServiceDetailPageTemplate({ config }: { config: ServiceDetailCon
     }))
   };
 
+  const webPageJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "@id": `https://www.steamonwheelsnc.com${config.slug}#webpage`,
+    "url": `https://www.steamonwheelsnc.com${config.slug}`,
+    "name": config.metaTitle,
+    "description": config.metaDescription,
+    "isPartOf": {
+      "@id": "https://www.steamonwheelsnc.com/#website"
+    },
+    "mainEntity": {
+      "@id": `https://www.steamonwheelsnc.com${config.slug}#service`
+    }
+  };
+
   return (
     <div className="min-h-screen bg-slate-950 text-slate-100 selection:bg-sky-500 selection:text-white">
       {/* Schema Injection */}
@@ -140,6 +168,10 @@ export function ServiceDetailPageTemplate({ config }: { config: ServiceDetailCon
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageJsonLd) }}
       />
 
       <Nav />
@@ -288,10 +320,10 @@ export function ServiceDetailPageTemplate({ config }: { config: ServiceDetailCon
             <div className="lg:col-span-5 bg-slate-900/80 border border-slate-800 rounded-3xl p-7">
               <h3 className="text-lg font-bold text-white mb-4 flex items-center gap-2">
                 <MapPin className="h-5 w-5 text-sky-400" />
-                Proudly Serving Denver, Lake Norman &amp; Lake Hickory
+                Serving Huntersville, Davidson, Maiden, Lincoln County &amp; Lake Norman
               </h3>
               <p className="text-xs text-slate-400 mb-6">
-                We provide fast, reliable dispatch across Denver, Lake Norman, Lake Hickory, and all communities within a 50-mile radius:
+                Select your community for localized service details across Mecklenburg, Lincoln, Catawba, and Iredell counties:
               </p>
               <div className="grid grid-cols-2 gap-2.5">
                 {serviceAreas.map((area) => (
@@ -334,6 +366,45 @@ export function ServiceDetailPageTemplate({ config }: { config: ServiceDetailCon
                   </span>
                   <h3 className="text-base font-bold text-white mb-2">{step.title}</h3>
                   <p className="text-xs text-slate-400 leading-relaxed font-medium">{step.desc}</p>
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Genuine Project Photography Strip */}
+      <section className="py-16 bg-slate-950 border-t border-slate-800">
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
+            <div>
+              <span className="text-xs font-extrabold uppercase tracking-widest text-sky-400 block mb-2">
+                Recent Completed Projects
+              </span>
+              <h2 className="text-2xl sm:text-3xl font-extrabold text-white tracking-tight">
+                {config.serviceName} Results Across North Carolina
+              </h2>
+            </div>
+            <Link
+              to="/gallery"
+              className="inline-flex items-center gap-1.5 text-xs font-bold text-sky-400 hover:text-sky-300 transition-colors"
+            >
+              View Full Project Gallery <ArrowRight className="h-3.5 w-3.5" />
+            </Link>
+          </div>
+          <div className="grid sm:grid-cols-3 gap-6">
+            {serviceGalleryStrip.map((photo) => (
+              <div key={photo.title} className="rounded-2xl overflow-hidden bg-slate-900 border border-slate-800">
+                <div className="aspect-[4/3] overflow-hidden">
+                  <img
+                    src={photo.src}
+                    alt={photo.alt}
+                    loading="lazy"
+                    className="w-full h-full object-cover"
+                  />
+                </div>
+                <div className="p-4">
+                  <p className="text-xs font-bold text-white">{photo.title}</p>
                 </div>
               </div>
             ))}

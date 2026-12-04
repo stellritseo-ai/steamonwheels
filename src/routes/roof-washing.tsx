@@ -4,24 +4,24 @@ import { RoofWashingPage } from "@/components/site/RoofWashingPage";
 export const Route = createFileRoute("/roof-washing")({
   head: () => ({
     meta: [
-      { title: "Roof Soft Washing | Roof Cleaning Denver, Lake Norman & Lake Hickory NC" },
+      { title: "Soft Wash Roof Algae Removal | Huntersville, Davidson, Maiden & Lincoln County NC" },
       {
         name: "description",
         content:
-          "Safely remove black algae streaks (Gloeocapsa magma), moss & lichen from shingles with 100% shingle-safe soft wash roof cleaning in Denver, Lake Norman & Lake Hickory, NC. Call (704) 516-9509.",
+          "Safely remove black algae streaks (Gloeocapsa magma), moss & lichen with 100% shingle-safe soft wash roof cleaning in Huntersville, Davidson, Maiden, Lincoln County & Mooresville NC. (704) 516-9509.",
       },
-      { name: "keywords", content: "Roof Soft Washing Denver NC, Roof Cleaning Lake Norman, Roof Cleaning Lake Hickory NC, Shingle Algae Removal, Soft Wash Roof Cleaning" },
-      { property: "og:title", content: "Roof Soft Washing | Roof Cleaning Denver, Lake Norman & Lake Hickory NC" },
+      { name: "keywords", content: "Roof Soft Washing Huntersville NC, Roof Cleaning Davidson NC, Roof Washing Maiden NC, Lincoln County Roof Cleaning, Shingle Algae Removal" },
+      { property: "og:title", content: "Soft Wash Roof Algae Removal | Huntersville, Davidson, Maiden & Lincoln County NC" },
       {
         property: "og:description",
         content:
           "Protect your roof investment with 100% shingle-safe soft washing. Zero high-pressure damage. Call David Hudson: (704) 516-9509.",
       },
       { property: "og:type", content: "website" },
-      { property: "og:url", content: "https://steamonwheelsnc.com/roof-washing" },
+      { property: "og:url", content: "https://www.steamonwheelsnc.com/roof-washing" },
       { name: "twitter:card", content: "summary_large_image" },
     ],
-    links: [{ rel: "canonical", href: "https://steamonwheelsnc.com/roof-washing" }],
+    links: [{ rel: "canonical", href: "https://www.steamonwheelsnc.com/roof-washing" }],
   }),
   component: RoofWashingRoute,
 });

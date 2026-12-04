@@ -13,10 +13,10 @@ export const Route = createFileRoute("/service-areas/sherrills-ford-nc")({
       { property: "og:title", content: city.metaTitle },
       { property: "og:description", content: city.metaDescription },
       { property: "og:type", content: "website" },
-      { property: "og:url", content: `https://steamonwheelsnc.com${city.slug}` },
+      { property: "og:url", content: `https://www.steamonwheelsnc.com${city.slug}` },
       { name: "twitter:card", content: "summary_large_image" },
     ],
-    links: [{ rel: "canonical", href: `https://steamonwheelsnc.com${city.slug}` }],
+    links: [{ rel: "canonical", href: `https://www.steamonwheelsnc.com${city.slug}` }],
   }),
   component: SherrillsFordRoute,
 });

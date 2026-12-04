@@ -25,6 +25,8 @@ export function Hero() {
             loop
             muted
             playsInline
+            preload="metadata"
+            poster={heroImg}
             className="absolute inset-0 w-full h-full object-cover opacity-80"
           >
             <source src={heroVideo} type="video/mp4" />
@@ -50,7 +52,7 @@ export function Hero() {
               <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
               <span className="relative inline-flex rounded-full h-2 w-2 bg-emerald-500"></span>
             </span>
-             <span>#1 Pressure Washing in Denver, Lake Norman &amp; Lake Hickory</span>
+             <span>Huntersville • Davidson • Maiden • Lincoln County • Mooresville • Lake Norman</span>
           </motion.div>
 
           <h1
@@ -59,7 +61,7 @@ export function Hero() {
           >
             Professional Pressure Washing in{" "}
             <span className="text-transparent bg-clip-text bg-gradient-to-r from-sky-400 to-blue-500">
-              Denver, Lake Norman &amp; Lake Hickory, NC
+              Huntersville, Davidson, Maiden &amp; Lincoln County, NC
             </span>
           </h1>
 
@@ -71,7 +73,7 @@ export function Hero() {
             className="text-xs sm:text-sm md:text-base text-neutral-300 font-medium leading-relaxed max-w-2xl drop-shadow-[0_1px_4px_rgba(0,0,0,0.3)]"
             style={{ marginBottom: "20px" }}
           >
-            Steam On Wheels LLC is the trusted exterior cleaning specialist serving Denver, Lake Norman, and Lake Hickory, NC from our nearby headquarters at 107 Kase Ct. Led by founder David Hudson with over 15 years of hands-on expertise, we deliver commercial-grade hot-water power washing, gentle soft-wash house washing, and shingle-safe roof cleaning for residential and commercial properties. Fully licensed, $2M insured, and proudly serving a 50-mile radius with 100% free estimates.
+            Steam On Wheels LLC is your trusted exterior cleaning partner serving Huntersville, Davidson, Maiden, Lincoln County, Mooresville, and the Lake Norman region from 107 Kase Ct, Mooresville. Led by founder David Hudson with over 15 years of hands-on experience, we deliver gentle soft-wash house washing, shingle-safe roof cleaning, and commercial hot-water concrete cleaning. Fully licensed, $2M insured, and offering fast, free estimates across a 50-mile North Carolina service area.
           </motion.p>
 
           {/* Quick Actions */}
